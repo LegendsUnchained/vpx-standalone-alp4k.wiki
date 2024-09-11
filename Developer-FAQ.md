@@ -2,7 +2,7 @@
 
 ## I want to configure the nudge buttons as magnasave
 
-Rebind the left and right buttons using the following configuration in the ini:
+Rebind the left and right nudge buttons using the following configuration in the ini:
 ```
 [Player]
 JoyLTiltKey                     = 0

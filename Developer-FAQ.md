@@ -1,3 +1,17 @@
+# Table
+
+## I want to configure the nudge buttons as magnasave
+
+Rebind the left and right buttons using the following configuration in the ini:
+```
+[Player]
+JoyLTiltKey                     = 0
+JoyRTiltKey                     = 0
+JoyLMagnaSave                   = 14
+JoyRMagnaSave                   = 15
+```
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/Grand%20Lizard%20(Williams%201986).ini)
+
 # Backglass
 
 ## I want to display the backglass at the appropriate aspect ratio
@@ -10,6 +24,8 @@ B2SBackglassWidth = 1201
 ```
 
 Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/vpinball/b2s-designer)) to determine the correct sizes. Center the image using a `1920` width.
+
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-frontier/Frontier%20(Bally%201980).ini)
 
 ## Part of my backglass is missing
 

@@ -12,6 +12,15 @@ JoyRMagnaSave                   = 15
 ```
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/Grand%20Lizard%20(Williams%201986).ini)
 
+## Plunger is weak
+
+Adjust the strength of the plunger object in the script:
+```
+Plunger.MechStrength = 150
+```
+
+You may need a different name than `Plunger` depending on how the table is built. Look for the plunger object on the playfield.
+
 # Backglass
 
 ## I want to display the backglass at the appropriate aspect ratio

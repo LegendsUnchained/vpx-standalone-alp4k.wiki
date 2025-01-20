@@ -1,5 +1,5 @@
 # Welcome to VPX Standalone for the AtGames ALP 4KP!
-## This software is currently in closed beta and available by invitation only.
+This software is currently in closed beta and available by invitation only.
 
 ## Do Not Pay For This Software! 
 

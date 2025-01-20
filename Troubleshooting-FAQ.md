@@ -43,4 +43,4 @@ convertto-mono.ps1 will take in a vpx filename as a parameter, extract the table
 * Run ./converrto-mono.ps1 -table '.\mytable.vpx' (after -table start typing the name and tab should autocomplete the file name)
 * All done, copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
 
-Optionally, convert-all.ps1 will detect all present vpx files in a folder and convert them in a batch. Place it in the same folder as converrto-mono.ps1 and all the vpx files you'd like to convert, then execute convert-all.ps1 with no parameters. It will do the rest.
+Optionally, `convert-all.ps1` will detect all present vpx files in a folder and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.

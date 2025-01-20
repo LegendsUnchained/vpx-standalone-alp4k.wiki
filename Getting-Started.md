@@ -1,1 +1,1 @@
-If you have been accepted into the closed beta, please see the #getting-started channel on the Discord for instructions on getting up and runnign. 
+If you have been accepted into the closed beta, please see the #getting-started channel on the Discord for instructions on getting up and running. 

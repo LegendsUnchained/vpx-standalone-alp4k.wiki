@@ -1,9 +1,5 @@
 Welcome to VPX Standalone for the AtGames ALP 4KP! This software is currently in closed beta and available by invitation only.
 
-## Do Not Pay For This Software! 
-
-VPX Standalone and the Legends Unchained Launcher are free! If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
-
 ## USB Drive
 
 First, make sure you have a USB flash drive and that it is formatted as exFAT. This is important, as exFAT will be required for the upcoming VPX Storage container.

@@ -12,7 +12,7 @@ https://amzn.to/3Wws3t6 - Silicon Power 1TB DS72<br>
 
 ## Adding Tables From Repo
 
-The easiest way to get started is to download the entire config repository and copy it to your USB drive. You can add any tables you'd like and they'll show up on your 4KP once configured. Unconfigured tables will not show up.
+The easiest way to get started is to download the entire config repository and copy it to your USB drive. You can add any tables you like and they'll show up on your 4KP once configured. Unconfigured tables will not show up.
 
 
 

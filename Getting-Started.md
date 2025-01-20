@@ -10,7 +10,7 @@ https://amzn.to/3ymA382 - Samsung FIT 256GB Flash Drive<br>
 https://amzn.to/46uLC9M - Samsung FIT 512GB Flash Drive<br>
 https://amzn.to/3Wws3t6 - Silicon Power 1TB DS72<br>
 
-## Get Started!
+## Adding Tables From Repo
 
 The easiest way to get started is to download the entire config repository and copy it to your USB drive. You can add any tables you'd like and they'll show up on your 4KP once configured. Unconfigured tables will not show up.
 

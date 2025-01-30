@@ -59,7 +59,7 @@ NOTE: There may be tables where the coin door is already open when the table loa
 
 **Williams WPC Alpha tables:** Funhouse, Harley Davidson, The Machine: Bride of Pinbot
 
-**Williams WPC (Dot Matrix) tables:** Slugfest*, Gilligan’s Island, Terminator 2 – Judgment Day, Hurricane, Party Zone, Hot Shot
+**Williams WPC (Dot Matrix) tables:** Gilligan’s Island, Terminator 2 – Judgment Day, Hurricane, Party Zone, Hot Shot
 
 **Williams WPC (Fliptronics 1) tables:** Addams Family
 

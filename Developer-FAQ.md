@@ -43,3 +43,12 @@ Try turning on the b2s grill by adding the following to the ini:
 [Standalone]
 B2SHideGrill = 0
 ```
+
+## The DMD lags or doesn't update sometimes
+
+Try turning backglass threading off. It may impact performance, but can improve stability.
+
+```
+[Standalone]
+WindowRenderMode = 0
+```

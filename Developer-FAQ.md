@@ -52,3 +52,5 @@ Try turning backglass threading off. It may impact performance, but can improve 
 [Standalone]
 WindowRenderMode = 0
 ```
+
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/JP's%20Metallica%20Pro%20(Stern%202013).ini#L2)

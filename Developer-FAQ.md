@@ -44,9 +44,10 @@ Try turning on the b2s grill by adding the following to the ini:
 B2SHideGrill = 0
 ```
 
-## The DMD lags or doesn't update sometimes
+## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
 
-Try turning backglass threading off. It may impact performance, but can improve stability.
+For the DMD try turning backglass threading off. It may impact performance, but can improve stability.
+If the table has a PuP-Pack, enabling this option is essential; otherwise, the table may begin to stutter and hang.
 
 ```
 [Standalone]

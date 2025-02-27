@@ -10,7 +10,10 @@ The benefits are 2 fold:
 1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
+<br>
 
 ## Setting up my USB
 
-https://www.youtube.com/watch?v=ja3fkeV_woo
+![](https://i.ytimg.com/vi/ja3fkeV_woo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBFYhSood3X4lcX3gFaUeeyZKB6yA)
+
+[Youtube Tutorial (Dr Wraith)](https://www.youtube.com/watch?v=ja3fkeV_woo)

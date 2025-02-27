@@ -38,6 +38,8 @@ So for example: `!update-github-account TheOminousOsie`
 
 ### Duel Partition (VPX, and FDX/AtGames additional storage) 
 
+<br>
+
 [Wagners Guide - Duel Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
 

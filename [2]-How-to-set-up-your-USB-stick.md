@@ -24,6 +24,8 @@ The benefits are 2 fold:
 
 [Youtube Tutorial (Dr Wraith)](https://www.youtube.com/watch?v=ja3fkeV_woo)
 
+This is a basic step by step tutorial on how to set up the VPX Standalone app, on the AtGames 4k Pinball. For this video you need no prior experience with VPX.
+
 <br>
 
 ## Table Manager

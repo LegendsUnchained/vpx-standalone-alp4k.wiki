@@ -18,7 +18,8 @@ To create a table.yaml:
 - Add a new file in the vpx-table folder called 'table.yaml', open it up in the text editor of your choice
 - Copy an example yaml, see below, so that you can edit it to your specific table:
 
-<code>tableVPSId: P15WeTaO
+<code>\---
+tableVPSId: P15WeTaO
 vpxVPSId: QcOG228URt
 backglassVPSId: vpfZXF3x
 romVPSId: GhBaghhT

@@ -17,7 +17,7 @@ You can then get access to the beta via 2 ways:
 
 <br>
 
-2) Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
+2) #### Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up
    - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to claim a code!
@@ -32,7 +32,7 @@ Once you have claimed a code, you will be asked for your 4KP's UUID. This is a u
 
 There are 2 ways to get your UUID:
 
-1) Via ArcadeNet
+1) #### Via ArcadeNet
    - Visit [AtGames ArcadeNet](https://www.atgames.net/arcadenet) and log into your account
    - Click on your profile dropdown, and select `My Account`
    - <img src="https://i.imgur.com/KqhiLie.png" width="500">
@@ -43,7 +43,7 @@ There are 2 ways to get your UUID:
 
 <br>
 
-2) Via your 4KP settings
+2) #### Via your 4KP settings
    - Turn on your 4KP and navigate to the `Settings` tab
    - Go to `Device Info`
    - <img src="https://i.imgur.com/Eu6XW7r.jpeg" width="300"> 

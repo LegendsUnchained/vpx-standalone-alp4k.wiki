@@ -1,3 +1,14 @@
+**Table of Contents**
+- [How do I join the beta?](#how-do-i-join-the-beta)  
+   - [Code Drops](#code-drops)  
+   - [Participation Code](#participation-code)  
+- [Finding your 4KP UUID](#finding-your-4kp-uuid)  
+   - [Via ArcadeNet](#via-arcadenet)  
+   - [Via your 4KP Settings](#via-your-4kp-settings)  
+- [I'm on the beta, how do I get started?](#im-on-the-beta-how-do-i-get-started)  
+
+<br>
+
 ## How do I join the beta?
 
 The closed beta can be joined via the [Mox's Game Room](https://discord.gg/UMCCp7XZ) discord server.
@@ -16,7 +27,7 @@ You can then get access to the beta via 2 ways:
    - Only one person can claim one code, so they go _fast_! 
    - Please remember, do not be discouraged or rude if you miss one.
 
-2) #### Participation Code.
+2) #### Participation Code
    - Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up

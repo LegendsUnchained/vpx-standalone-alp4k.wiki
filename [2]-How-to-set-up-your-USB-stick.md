@@ -1,7 +1,5 @@
 
-## I'm on the beta, how do I get started?
-
-### Compatible USBs
+## Compatible USBs
 
 VPXSGL will work on most USB 3.0s, but it is highly recommended you use a USB specifically from the list of compatible USBs below:
 
@@ -12,5 +10,7 @@ The benefits are 2 fold:
 1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
+
+## Setting up my USB
 
 https://www.youtube.com/watch?v=ja3fkeV_woo

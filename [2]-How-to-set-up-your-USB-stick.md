@@ -18,6 +18,29 @@ The benefits are 2 fold:
 
 <br>
 
+## Linking my GitHub user to the Legends Unchained bot
+
+To link your GitHub user to the Legends Unchained bot, first get your username from your GitHub profile. It will be under your full name in the My Profile page.
+
+Next, in discord, go to your DMs, and in the 'start conversation' search bar start typing 'Legends Unchained VPXS' and start a conversation with that bot.
+
+In the conversation window, message them `!update-github-account [username]
+
+So for example: `!update-github-account TheOminousOsie`
+
+<br>
+
+## Partition USB for VPXSGL
+
+### Single Partition (Just VPX) 
+
+[Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
+
+### Duel Partition (VPX, and FDX/AtGames additional storage) 
+
+[Wagners Guide - Duel Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
+
+
 ## Setting up my USB
 
 ![](https://i.ytimg.com/vi/ja3fkeV_woo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBFYhSood3X4lcX3gFaUeeyZKB6yA)

@@ -15,8 +15,6 @@ You can then get access to the beta via 2 ways:
    - Only one person can claim one code, so they go _fast_! 
    - Please remember, do not be discouraged or rude if you miss one.
 
-<br>
-
 2) #### Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up
@@ -40,8 +38,6 @@ There are 2 ways to get your UUID:
    - <img src="https://i.imgur.com/AhF83IQ.png" width="500"> 
    - If you have multiple AtGames devices, your 4KP will be the one that starts with '9' 
    - <img src="https://i.imgur.com/eZ7YkHf.png" width="500"> 
-
-<br>
 
 2) #### Via your 4KP settings
    - Turn on your 4KP and navigate to the `Settings` tab

@@ -1,1 +1,1 @@
-[Mox's Game Room Discord](https://discord.gg/UMCCp7XZ)
+[Mox's Game Room Discord Invite](https://discord.gg/UMCCp7XZ)

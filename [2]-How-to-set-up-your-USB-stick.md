@@ -1,3 +1,7 @@
+**Table of Contents**
+- [Compatible USBs](#compatible-usbs) 
+- [Setting up my USB](#setting-up-my-usb)  
+- [Table Manager](#table-manager)  
 
 ## Compatible USBs
 

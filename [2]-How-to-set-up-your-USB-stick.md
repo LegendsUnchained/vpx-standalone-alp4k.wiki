@@ -3,6 +3,8 @@
 - [Setting up my USB](#setting-up-my-usb)  
 - [Table Manager](#table-manager)  
 
+<br>
+
 ## Compatible USBs
 
 VPXSGL will work on most USB 3.0s, but it is highly recommended you use a USB specifically from the list of compatible USBs below:
@@ -22,5 +24,6 @@ The benefits are 2 fold:
 
 [Youtube Tutorial (Dr Wraith)](https://www.youtube.com/watch?v=ja3fkeV_woo)
 
+<br>
 
 ## Table Manager

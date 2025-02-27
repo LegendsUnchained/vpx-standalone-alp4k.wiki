@@ -1,3 +1,16 @@
 
+## I'm on the beta, how do I get started?
+
+### Compatible USBs
+
+VPXSGL will work on most USB 3.0s, but it is highly recommended you use a USB specifically from the list of compatible USBs below:
+
+- Samsung FIT 256GB Flash Drive [Amazon US](https://amzn.to/3ymA382) | [Amazon UK](https://www.amazon.co.uk/dp/B07HPX38XC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://www.amazon.ca/dp/B07D7Q41PM?ref=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&ref_=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&social_share=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&starsLeft=1&th=1)
+- Samsung FIT 512GB Flash Drive [Amazon US](https://amzn.to/46uLC9M) | [Amazon UK](https://www.amazon.co.uk/dp/B0CY5GCGY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://www.amazon.ca/dp/B0CYMB3HG4?ref=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&ref_=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&social_share=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&starsLeft=1&th=1)
+
+The benefits are 2 fold:
+1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
+2) It helps eliminate one potential issue if you did have any problems running a table.
+
 
 https://www.youtube.com/watch?v=ja3fkeV_woo

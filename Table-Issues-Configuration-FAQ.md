@@ -12,6 +12,8 @@ JoyRMagnaSave                   = 15
 ```
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/Grand%20Lizard%20(Williams%201986).ini)
 
+<br>
+
 ## Plunger is weak
 
 Adjust the strength of the plunger object in the script:
@@ -20,6 +22,8 @@ Plunger.MechStrength = 150
 ```
 
 You may need a different name than `Plunger` depending on how the table is built. Look for the plunger object on the playfield.
+
+<br>
 
 # Backglass
 
@@ -38,6 +42,8 @@ Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/
 
 ## Part of my backglass is missing
 
+<br>
+
 Try turning on the b2s grill by adding the following to the ini:
 ```
 [Standalone]
@@ -45,6 +51,8 @@ B2SHideGrill = 0
 ```
 
 ## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
+
+<br>
 
 For the DMD try turning backglass threading off. It may impact performance, but can improve stability.
 If the table has a PuP-Pack, enabling this option is essential; otherwise, the table may begin to stutter and hang.

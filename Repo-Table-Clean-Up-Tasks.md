@@ -7,7 +7,7 @@ Next, copy that into the `/images` folder in the root of your local fork of the 
 
 Lastly, go into the README.md file in the vpx-table folder for this table and update the preview image link:
 
-`![Table Preview](../../images/vpx-[table]-preview.jpg)`
+`![Table Preview](../../images/vpx-[table]-preview.png)`
 
 
 ## Table .yaml file

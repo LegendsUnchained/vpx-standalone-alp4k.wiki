@@ -26,8 +26,6 @@ The benefits are 2 fold:
 
 ### Duel Partition (VPX, and FDX/AtGames additional storage) 
 
-<br>
-
 [Wagners Guide - Duel Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
 <br>

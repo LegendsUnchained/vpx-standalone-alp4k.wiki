@@ -24,6 +24,8 @@ You can then get access to the beta via 2 ways:
    - To claim your code, type `/vpx-invite` (no code needed)
    - Your server level can be found on [lurkr.gg/mox](https://lurkr.gg/levels/mox) (search page for your name)
 
+<br>
+
 ## Finding your 4KP UUID
 
 Once you have claimed a code, you will be asked for your 4KP's UUID. This is a unique code give to your individual 4KP. We need this value so we can grant your 4KP access to the VPX applications!

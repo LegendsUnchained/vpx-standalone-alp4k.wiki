@@ -7,7 +7,8 @@ Once you've joined the server, ensure you have the `VPX GL` channel role via `Ch
 <img src="https://i.imgur.com/FBa1D9B.png" width="550">
 
 You can then get access to the beta via 2 ways:
-1) #### You can claim a random code drop through-out the day
+1) #### Code Drops
+   - You can claim a random code drop through-out the day
    - Codes will be posted in the `#general-vpx-chat` channel, under the `——『 VPX GENERAL LOADER 』` category
    - They will look like this:
    - <img src="https://i.imgur.com/MffJ23z.png" width="300">
@@ -15,7 +16,8 @@ You can then get access to the beta via 2 ways:
    - Only one person can claim one code, so they go _fast_! 
    - Please remember, do not be discouraged or rude if you miss one.
 
-2) #### Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
+2) #### Participation Code.
+   - Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up
    - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to claim a code!
@@ -39,7 +41,7 @@ There are 2 ways to get your UUID:
    - If you have multiple AtGames devices, your 4KP will be the one that starts with '9' 
    - <img src="https://i.imgur.com/eZ7YkHf.png" width="500"> 
 
-2) #### Via your 4KP settings
+2) #### Via your 4KP Settings
    - Turn on your 4KP and navigate to the `Settings` tab
    - Go to `Device Info`
    - <img src="https://i.imgur.com/Eu6XW7r.jpeg" width="300"> 

@@ -52,6 +52,6 @@ There are 2 ways to get your UUID:
 
 
 
-## Next steps
+## I'm on the beta, how do I get started?
 
 If you have been accepted into the closed beta, please see the #getting-started channel on the Discord for instructions on getting up and running. 

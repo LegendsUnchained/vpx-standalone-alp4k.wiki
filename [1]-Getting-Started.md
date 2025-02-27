@@ -75,4 +75,6 @@ The benefits are 2 fold:
 1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
-If you have been accepted into the closed beta, please see the #getting-started channel on the Discord for instructions on getting up and running. 
+### Formatting your USB
+
+The USB stick you use **has** to be formatted as exFAT.

@@ -5,8 +5,6 @@
 - [Finding your 4KP UUID](#finding-your-4kp-uuid)  
    - [Via ArcadeNet](#via-arcadenet)  
    - [Via your 4KP Settings](#via-your-4kp-settings)  
-- [I'm on the beta, how do I get started?](#im-on-the-beta-how-do-i-get-started)  
-   - [Compatible USBs](#compatible-usbs)
 
 <br>
 

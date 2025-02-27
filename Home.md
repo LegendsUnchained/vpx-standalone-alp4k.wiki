@@ -4,8 +4,12 @@ Visit the [Mox's Game Room Discord](https://discord.gg/UMCCp7XZ) for beta access
 
 The goal of this wiki is to document knowledge ranging from the basics for casual users to development troubleshooting advice. It will be constantly under construction and likely a shambles for some time to come. If you have any ideas or requests for a wiki page, please let us know in the #beta-testers channel in Mox's Discord!
 
+<br>
+
 ## What is VPX Standalone for 4KP?
 VPX Standalone for 4KP (VPXSGL for short) is a community driven project to get VPX tables running directly on the AtGames Legends 4KP pinball machine, using only a USB drive!
+
+<br>
 
 ### How does it work?
 
@@ -13,6 +17,8 @@ AtGames Legends 4KP has a subset of features called 'Advanced Features'. One of 
 Alongside that, recently the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device.
 
 Leveraging the 4KP's external applications functionality, and VPX Standalone's ability to run on any device, we have found a way to get a VPX Standalone build running via a USB drive!
+
+<br>
 
 ### What security is in place to protect the VPX community?
 
@@ -25,9 +31,13 @@ Below are just a few of the ways we are taking security into consideration:
 - And future versions of the Table Manager will use the [Virtual Pinball Spreadsheet](https://virtual-pinball-spreadsheet.web.app/) to get even safer direct links
 - Table authors are given credit on every table added to the repository
 
+<br>
+
 ### Do I have to pay?
 
 <ins>**Do Not Pay For This Software!**</ins>
 
-VPX Standalone and the Legends Unchained Launcher are free! If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
+VPX Standalone and the Legends Unchained Launcher are free!
+
+If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
 

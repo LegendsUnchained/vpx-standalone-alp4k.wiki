@@ -4,7 +4,7 @@ The closed beta can be joined via the [Mox's Game Room](https://discord.gg/UMCCp
 
 Once you've joined the server, ensure you have the `VPX GL` channel role via `Channels & Roles` > `VPX GL`
 
-<img src="https://i.imgur.com/FBa1D9B.png" width="600">
+<img src="https://i.imgur.com/FBa1D9B.png" width="550">
 
 You can then get access to the beta via 2 ways:
 1) You can claim a random code drop through-out the day
@@ -14,7 +14,15 @@ You can then get access to the beta via 2 ways:
    - If you see an unclaimed code, type `/vpx-invite [code]`
    - Only one person can claim one code, so they go _fast_! 
    - Please remember, do not be discouraged or rude if you miss one.
-2) You can chat, and gain server levels
+
+<br>
+
+2) Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
+   - You gain server XP by chatting
+   - When you have gained enough XP, you level up
+   - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to claim a code!
+   - To claim your code, type `/vpx-invite` (no code needed)
+   - Your server level can be found on [lurkr.gg/mox](https://lurkr.gg/levels/mox) (search page for your name)
 
 <br>
 

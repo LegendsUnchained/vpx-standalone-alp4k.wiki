@@ -5,7 +5,7 @@ Once you've added a new table to your USB and tested it, this will help you in a
 
 ![](https://i.ytimg.com/vi/s6fZ3V03XS0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDNZGlkCiC9IpNDkj7MhOsZ8aGvkw)
 
-[YouTube Tutorial](https://youtu.be/s6fZ3V03XS0?si=WSKq7_FdahzWFwCh&t=0s)
+[YouTube Tutorial (Ominous Osie)](https://youtu.be/s6fZ3V03XS0?si=WSKq7_FdahzWFwCh&t=0s)
 
 <br>
 

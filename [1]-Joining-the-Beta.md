@@ -22,7 +22,7 @@ You can then get access to the beta via 2 ways:
    - Codes will be posted in the `#general-vpx-chat` channel, under the `——『 VPX GENERAL LOADER 』` category
    - They will look like this:
    - <img src="https://i.imgur.com/MffJ23z.png" width="300">
-   - If you see an unclaimed code, type `/vpx-invite [code]`, for the above the command would be `/vpx-invite fW4txDCbpXfWY7dn`
+   - If you see an unclaimed code, type `/vpx-invite [code]`. For the code above it would have been `/vpx-invite fW4txDCbpXfWY7dn`
    - Only one person can claim one code, so they go _fast_! 
    - Please remember, do not be discouraged or rude if you miss one.
 

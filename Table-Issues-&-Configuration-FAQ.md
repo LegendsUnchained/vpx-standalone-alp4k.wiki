@@ -40,9 +40,9 @@ Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/
 
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-frontier/Frontier%20(Bally%201980).ini)
 
-## Part of my backglass is missing
-
 <br>
+
+## Part of my backglass is missing
 
 Try turning on the b2s grill by adding the following to the ini:
 ```
@@ -50,9 +50,9 @@ Try turning on the b2s grill by adding the following to the ini:
 B2SHideGrill = 0
 ```
 
-## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
-
 <br>
+
+## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
 
 For the DMD try turning backglass threading off. It may impact performance, but can improve stability.
 If the table has a PuP-Pack, enabling this option is essential; otherwise, the table may begin to stutter and hang.
@@ -63,3 +63,5 @@ WindowRenderMode = 0
 ```
 
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/JP's%20Metallica%20Pro%20(Stern%202013).ini#L2)
+
+<br>

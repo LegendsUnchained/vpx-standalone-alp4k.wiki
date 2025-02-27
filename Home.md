@@ -21,7 +21,7 @@ Below are just a few of the ways we are taking security into consideration:
 - When you join the beta, your 4KPs UUID must be provided. This prevents reselling of the USB drives as they will not run on unauthorised machines.
 - The applications contain further DRM measures to further prevent reselling of USB drives.
 - Tables are added to the USB via a 'Table Manager' application that is ran directly from the 4KP. This means that the USB storage can be encrypted, and direct editing of the files via a PC prohibited .
-- Direct links, to safe trusted websites, are used for all table file download links
+- Direct links, to safe trusted websites, are used for all table file download links. And Hash sets are commonly provided for Rom files so you can confirm you have the correct file.
 - And future versions of the Table Manager will use the [Virtual Pinball Spreadsheet](https://virtual-pinball-spreadsheet.web.app/) to get even safer direct links
 - Table authors are given credit on every table added to the repository
 

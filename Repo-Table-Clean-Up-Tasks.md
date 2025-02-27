@@ -9,7 +9,7 @@ Lastly, go into the README.md file in the vpx-table folder for this table and up
 
 `![Table Preview](../../images/vpx-[table]-preview.png)`
 
-
+<br>
 
 ## Table .yaml file
 Tables added before ~ 25/02/25 will not have a table.yaml file automatically generated for them.

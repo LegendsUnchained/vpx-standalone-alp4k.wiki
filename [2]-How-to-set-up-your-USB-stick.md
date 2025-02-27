@@ -29,3 +29,6 @@ This is a basic step by step tutorial on how to set up the VPX Standalone app, o
 <br>
 
 ## Table Manager
+
+The Table Manager is an application that you run on your 4KP, that produces a URL for you to navigate too on your PC. 
+Once on the website, you will have all the functions you need to add/manage/remove tables from your USB!

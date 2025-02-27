@@ -20,13 +20,17 @@ The benefits are 2 fold:
 
 ## Partition USB for VPXSGL
 
-### Single Partition (Just VPX) 
+### Single Partition (Just VPXSGL) 
 
 [Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
 
-### Duel Partition (VPX, and FDX/AtGames additional storage) 
+### Duel Partition (VPXSGL, and FDX/AtGames additional storage) 
 
 [Wagners Guide - Duel Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
+
+### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
+
+Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
 <br>
 

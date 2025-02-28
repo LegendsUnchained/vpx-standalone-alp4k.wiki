@@ -7,7 +7,7 @@ The goal of this wiki is to document knowledge ranging from the basics for casua
 <br>
 
 ## What is VPX Standalone for 4KP?
-VPX Standalone for 4KP (VPXS for short) is a community driven project to get VPX tables running directly on the AtGames Legends 4KP pinball machine, using only a USB drive!
+VPX Standalone for 4KP (VPXs for short) is a community driven project to get VPX tables running directly on the AtGames Legends 4KP pinball machine, using only a USB drive!
 
 <br>
 

@@ -10,11 +10,11 @@ Once you've added a new table to your USB and tested it, this will help you in a
 <br>
 
 Git downloads:
-[Windows](https://git-scm.com/downloads/win)
+[Windows](https://git-scm.com/downloads/win) |
 [Mac](https://git-scm.com/downloads/mac)
 
 Git Desktop downloads:
-[Windows](https://desktop.github.com/download/)
+[Windows](https://desktop.github.com/download/) |
 [Mac (link at the bottom right)](https://desktop.github.com/download/)
 
 VPXs Git Repo:

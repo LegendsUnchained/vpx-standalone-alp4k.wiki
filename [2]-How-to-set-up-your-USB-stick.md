@@ -24,7 +24,7 @@ The benefits are 2 fold:
 
 [Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
 
-### Duel Partition (VPXs, and FDX/AtGames additional storage) 
+### Dual Partition (VPXs, and FDX/AtGames additional storage) 
 
 [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 

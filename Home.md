@@ -66,7 +66,7 @@ Below are just a few of the ways we are taking security into consideration:
 
 ### Do I have to pay?
 
-<ins>**Do Not Pay For This Software!**</ins>
+<ins>**Do not pay for this software!**</ins>
 
 VPX Standalone and the Legends Unchained Launcher are free!
 

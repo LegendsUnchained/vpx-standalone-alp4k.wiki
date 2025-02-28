@@ -45,7 +45,7 @@ You can find a tutorial on how to create your own General Loader app if you are 
 
 <u><b>Legends Unchained Table Manager</b></u> <br>
 Legends Unchained Table Manager, is a application that runs on the 4KP, that starts a local website on your home network. Navigating to the website on your own PC/Mobile gives you tools to edit files on your USB, add new VPX tables, and other utilities. <br>
-Table Manager is also developed by us!
+Table Manager is also developed by us! New features are being added constantly.
 
 
 

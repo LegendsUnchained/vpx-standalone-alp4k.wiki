@@ -44,6 +44,10 @@ In the conversation window, message them `!update-github-account [username]
 
 So for example: `!update-github-account TheOminousOsie`
 
+<br>
+
+<img src="https://github.com/user-attachments/assets/4a0226b7-6951-4167-bf8d-4ce8aea56ee4" width="400" />
+
 [YouTube Tutorial (Ominous Osie)](https://youtu.be/rx1DklK73FM?si=Y50AZwW60UOgomMx)
 
 <br>

@@ -40,7 +40,7 @@ To link your GitHub user to the Legends Unchained bot, first get your username f
 
 Next, in discord, go to your DMs, and in the 'start conversation' search bar start typing 'Legends Unchained VPXS' and start a conversation with that bot.
 
-In the conversation window, message them `!update-github-account [username]
+In the conversation window, message them `!update-github-account [username]`
 
 So for example: `!update-github-account TheOminousOsie`
 

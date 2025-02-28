@@ -10,7 +10,7 @@
 
 ## How do I join the beta?
 
-The closed beta can be joined via the [Mox's Game Room](https://discord.gg/UMCCp7XZ) discord server.
+The private beta can be joined via the [Mox's Game Room](https://discord.gg/UMCCp7XZ) discord server.
 
 Once you've joined the server, ensure you have the `VPX GL` channel role via `Channels & Roles` > `VPX GL`
 
@@ -25,21 +25,21 @@ You can then get access to the beta via 2 ways:
    - If you see an unclaimed code, type `/vpx-invite [code]`. 
    - For the code above it would have been `/vpx-invite fW4txDCbpXfWY7dn`
    - Only one person can claim one code, so they go _fast_! 
-   - Please remember, do not be discouraged or rude if you miss one.
+   - Please remember, do not be discouraged or disrespectful if you miss one.
 
 2) #### Participation Code
-   - Automatic codes are give to those server members who reach the 'Apprentice' server participation role.
+   - Automatic access is given to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up
-   - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to claim a code!
-   - To claim your code, type `/vpx-invite` (no code needed)
+   - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta!
+   - To gain access, simply type `/vpx-invite` (no code needed)
    - Your server level can be found on [lurkr.gg/mox](https://lurkr.gg/levels/mox) (search page for your name)
 
 <br>
 
 ## Finding your 4KP UUID
 
-Once you have claimed a code, you will be asked for your 4KP's UUID. This is a unique code give to your individual 4KP. We need this value so we can grant your 4KP access to the VPX applications!
+Once you have been granted access to the bot, you will be asked for your 4KP's UUID. This is a unique code give to your individual 4KP. We need this value so we can grant your 4KP access to the VPX applications!
 
 There are 2 ways to get your UUID:
 

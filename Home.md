@@ -20,6 +20,37 @@ Leveraging the 4KP's external applications functionality, and VPX Standalone's a
 
 <br>
 
+### So what exactly are we building here?
+
+There are 3 components to VPXs on the 4KP:
+- VPX Standalone
+- Legends Unchained Launcher
+- Legends Unchained Table Manager
+
+<br>
+
+<u><b>VPX Standalone</b></u> <br>
+VPX Standalone, as mentioned earlier, is a version of VPX that can run on any device. It can be found here: [VPXS GitHub](https://github.com/vpinball/vpinball/tree/master/standalone). <br>
+**VPXS is <u>not</u> developed by us.** <br>
+We take no credit for this application, we are simply using what the talented developers over at VPX have made!
+
+<br>
+
+<u><b>Legends Unchained Launcher</b></u> <br>
+Legends Unchained Launcher, is a application that runs on the 4KP, and effectively tells the 4KP to start VPX. <br>
+This application was developed by us! <br>
+You can find a tutorial on how to create your own General Loader app if you are curious here: [Wagner Tutorial](https://wagnerstechtalk.com/algl/)
+
+<br>
+
+<u><b>Legends Unchained Table Manager</b></u> <br>
+Legends Unchained Table Manager, is a application that runs on the 4KP, that starts a local website on your home network. Navigating to the website on your own PC/Mobile gives you tools to edit files on your USB, add new VPX tables, and other utilities. <br>
+Table Manager is also developed by us!
+
+
+
+<br>
+
 ### What security is in place to protect the VPX community?
 
 The safety of the VPX community is taken extremely seriously within this project.

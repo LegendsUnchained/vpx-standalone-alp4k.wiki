@@ -44,6 +44,8 @@ In the conversation window, message them `!update-github-account [username]
 
 So for example: `!update-github-account TheOminousOsie`
 
+[YouTube Tutorial (Ominous Osie)](https://youtu.be/rx1DklK73FM?si=Y50AZwW60UOgomMx)
+
 <br>
 
 ## Setting up my USB

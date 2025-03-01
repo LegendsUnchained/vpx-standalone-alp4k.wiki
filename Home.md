@@ -72,3 +72,15 @@ VPX Standalone and the Legends Unchained Launcher are free!
 
 If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
 
+<br>
+
+### Can this replace my OTG PC?
+
+VPXS does not run VPX tables as well as a dedicated gaming PC will. <br>
+A lot of tables run great, but the 4KP does not have the power that a gaming PC will have, and VPXS is a new software with its own quirks. 
+
+If you want a prefect full VPX experience, and every table playable and running over 60FPS... VPXS will not be able to replace your full PC.
+
+This project is for those that want to get fun tables added to their 4KP without needing the technical knowledge, or hardware, that setting up a OTG PC VPX would need. <br>
+Running VPXS from the USB is really convenient, the table manager makes adding tables really easy, and there are hundreds of tables that run really well. <br>
+This is the 'everyman' solution to VPX gameplay on the 4KP.

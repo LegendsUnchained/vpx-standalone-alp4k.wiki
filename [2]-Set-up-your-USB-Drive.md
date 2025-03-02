@@ -56,11 +56,7 @@ So for example: `!update-github-account TheOminousOsie`
 
 ### Video Tutorial 
 
-<u><b>Warning: Some of the below video is out of date, please supplement the information with Wiki articles. A new video is in production.</b></u>
-
-![](https://i.ytimg.com/vi/ja3fkeV_woo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBFYhSood3X4lcX3gFaUeeyZKB6yA)
-
-[Youtube Tutorial (Dr Wraith)](https://www.youtube.com/watch?v=ja3fkeV_woo)
+[Youtube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
 
 This is a basic step by step tutorial on how to set up the VPX Standalone app, on the AtGames 4k Pinball. For this video you need no prior experience with VPX.
 

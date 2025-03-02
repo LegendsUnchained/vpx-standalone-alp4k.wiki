@@ -83,19 +83,24 @@ Unplug your USB from your PC and now plug it into the 4KP, once mounted, you sho
 
 ### Connecting to the Table Manager 
 
-Run the `Table Manager` app on your 4KP. After a moment to load, you should see a URL on the screen. Something like `http://168.1.0.240:9999` 
+Run the `Table Manager` app on your 4KP. After a moment to load, you should see a URL on the screen. An example URL might look something like this: `http://168.1.0.240:9999` 
 
-Keep this app running on your 4KP, and navigate to that URL on your PC/Mobile.
+Keep this app running on your 4KP, and navigate to that URL on your PC/mobile.
 
 Once the website loads, you will need to log in. You can find the username and password on Nixs post on #getting-started in the discord.
 
 You should now be in the Table Manager! 
 
+Troubleshooting:
+- Make sure the app is still running on your 4KP while you are trying to access the website
+- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http...` to the `:9999`, you do not need `(WLAN)` in the URL. 
+- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
+
 ### Updating your files using Table Manager 
 
-On initial set up of your USB, your drive will be missing both the `launcher` file, and the `bundle` file.  
+On initial set up of your USB, your drive will be missing both the `launcher` file and the `bundle` file.  
 
-To download these, log into the Table Manager, and click on `Updates` on the left hand size nav menu. 
+To download the files, log into the Table Manager, and click on `Updates` on the left hand side nav menu. 
 
 Once in the update menu, there will be 3 tabs: `bundle`, `launcher`, and `table manager`. 
 

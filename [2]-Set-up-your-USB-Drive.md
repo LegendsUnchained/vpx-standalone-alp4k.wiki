@@ -69,6 +69,8 @@ This is a basic step by step tutorial on how to set up the VPX Standalone app, o
 The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate too on your PC. 
 Once on the website, you will have all the functions you need to add/manage/remove tables from your USB!
 
+<br>
+
 ### How do I add the Table Manager to my USB? 
 
 Once on the beta, go to Max's Game Room Discord, and visit the #getting-started channel.
@@ -80,6 +82,8 @@ Next plug your USB directly into your PC, navigate to your exFat partition drive
 Make sure your drive has an `external` folder on the root, and then copy the `lu-tablemanager` folder from within the `lu-tablemanager-[version].zip` extracted files.
 
 Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
+
+<br>
 
 ### Connecting to the Table Manager 
 
@@ -95,6 +99,8 @@ Troubleshooting:
 - Make sure the app is still running on your 4KP while you are trying to access the website
 - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL. 
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
+
+<br>
 
 ### Updating your files using Table Manager 
 

@@ -64,5 +64,43 @@ This is a basic step by step tutorial on how to set up the VPX Standalone app, o
 
 ## Table Manager
 
+### What is the Table Manager?
+
 The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate too on your PC. 
 Once on the website, you will have all the functions you need to add/manage/remove tables from your USB!
+
+### How do I add the Table Manager to my USB? 
+
+Once on the beta, go to Max's Game Room Discord, and visit the #getting-started channel.
+
+One of the messages there by Nix contains a zip folder named `lu-tablemanager-[version].zip`. Download that file and extract it on your PC. 
+
+Next plug your USB directly into your PC, navigate to your exFat partition drive on the PCs file browser. 
+
+Make sure your drive has an `external` folder on the root, and then copy the `lu-tablemanager` folder from within the `lu-tablemanager-[version].zip` extracted files.
+
+Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
+
+### Connecting to the Table Manager 
+
+Run the `Table Manager` app on your 4KP. After a moment to load, you should see a URL on the screen. Something like `http://168.1.0.240:9999` 
+
+Keep this app running on your 4KP, and navigate to that URL on your PC/Mobile.
+
+Once the website loads, you will need to log in. You can find the username and password on Nixs post on #getting-started in the discord.
+
+You should now be in the Table Manager! 
+
+### Updating your files using Table Manager 
+
+On initial set up of your USB, your drive will be missing both the `launcher` file, and the `bundle` file.  
+
+To download these, log into the Table Manager, and click on `Updates` on the left hand size nav menu. 
+
+Once in the update menu, there will be 3 tabs: `bundle`, `launcher`, and `table manager`. 
+
+Click on `bundle` and it should ask if you want to install it, click yes. 
+
+This may take a little while, please be patient.
+
+Once done, do the same for the `launcher` tab. 

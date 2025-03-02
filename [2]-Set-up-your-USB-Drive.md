@@ -93,7 +93,7 @@ You should now be in the Table Manager!
 
 Troubleshooting:
 - Make sure the app is still running on your 4KP while you are trying to access the website
-- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http...` to the `:9999`, you do not need `(WLAN)` in the URL. 
+- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL. 
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
 
 ### Updating your files using Table Manager 

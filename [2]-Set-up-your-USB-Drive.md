@@ -54,6 +54,8 @@ So for example: `!update-github-account TheOminousOsie`
 
 ## Setting up my USB
 
+<u><b>Warning: Some of the below video is out of date, please supplement the information with Wiki articles. A new video is in production.</b></u>
+
 ![](https://i.ytimg.com/vi/ja3fkeV_woo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBFYhSood3X4lcX3gFaUeeyZKB6yA)
 
 [Youtube Tutorial (Dr Wraith)](https://www.youtube.com/watch?v=ja3fkeV_woo)

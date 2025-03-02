@@ -73,7 +73,7 @@ Once on the website, you will have all the functions you need to add/manage/remo
 
 Once on the beta, go to Max's Game Room Discord, and visit the #getting-started channel.
 
-One of the messages there by Nix contains a zip folder named `lu-tablemanager-[version].zip`. Download that file and extract it on your PC. 
+One of the messages there by Nix contains a zip folder named `lu-tablemanager-[version].zip` (the version number will be updated over time). Download that file and extract it on your PC. 
 
 Next plug your USB directly into your PC, navigate to your exFat partition drive on the PCs file browser. 
 

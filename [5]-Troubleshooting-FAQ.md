@@ -9,6 +9,8 @@ in external is vpx-table then the required files are:
 
 Using the Table Manager to add new tables avoids this issue. The Add Table functionality automatically names all the files appropriately.
 
+<br>
+
 ## I added a new table and there is no backglass
 
 If you downloaded a .direct2bs file, it needs to be renamed to **_exactly_** match the .vpx file.
@@ -22,23 +24,33 @@ If your .direct2bs file is named anything else, VPX Standalone will not load it!
 
 Using the Table Manager to add new tables avoids this issue. The Add Table functionality automatically names all the files appropriately.
 
+<br>
+
 ## I added a new table, it loads and I can add a coin but I cannot start the game and there are no lights.
 
 Please check that you downloaded the correct ROM for the table. ROMs go in the pinmame/roms folder inside the table folder. _**DO NOT**_ unzip ROMs.
 
 Using the Table Manager to add new tables avoids this issue. The Add Table functionality automatically places the files in the proper location.
 
+<br>
+
 ## The Legends Unchained Launcher just exits after the instructions screen
 
 There are a few reasons for this. Most will be explained in the vpinball.log which gets created in the table folder.
+
+<br>
 
 ## My table is missing sounds or I see BASS errors in the vpinball.log file
 
 This is caused by stereo sounds that we need to re-encode to mono, and you are likely to encounter this on most tables. A series of scripts can be used to address and resolve this.
 
+<br>
+
 ### Table Manager
 
 Browse to the table folder and select the .vpx file. Click the VPX Tools icon in the header bar and select Fix BASS errors.
+
+<br>
 
 ### Windows
 
@@ -54,6 +66,8 @@ convertto-mono.ps1 will take in a vpx filename as a parameter, extract the table
 * All done, copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
 
 Optionally, `convert-all.ps1` will detect all present vpx files in a folder and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
+
+<br>
 
 ## The Volume on my table is too low
 

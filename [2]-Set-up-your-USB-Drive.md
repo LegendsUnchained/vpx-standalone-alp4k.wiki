@@ -5,7 +5,7 @@
 - [Text Guides](#Text-Guides)
    - [Compatible USBs](#compatible-usbs) 
    - [Partition USB for VPXS](#Partition-USB-for-VPXs)  
-      - [Single Partition [Just VPXs]](#single-partition-just-vpxs)
+      - [Single Partition [Just VPXS]](#single-partition-just-vpxs)
       - [Dual Partition [VPXS, and FDX/AtGames additional storage]](#dual-partition-vpxs-and-fdxatgames-additional-storage)
       - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
    - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot-1)

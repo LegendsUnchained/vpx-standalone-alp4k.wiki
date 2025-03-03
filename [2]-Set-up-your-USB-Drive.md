@@ -1,9 +1,45 @@
 **Table of Contents**
-- [Compatible USBs](#compatible-usbs) 
-- [Setting up my USB](#setting-up-my-usb)  
-- [Table Manager](#table-manager)  
+- [Video Guides](#Video-Guides)
+   - [Setting up my USB - Start to Finish](#setting-up-my-usb---start-to-finish) 
+   - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot)
+- [Text Guides](#Text-Guides)
+   - [Compatible USBs](#compatible-usbs) 
+   - [Partition USB for VPXs](#Partition-USB-for-VPXs)  
+      - [Single Partition [Just VPXs]](#single-partition-just-vpxs)
+      - [Dual Partition [VPXs, and FDX/AtGames additional storage]](#dual-partition-vpxs-and-fdxatgames-additional-storage)
+      - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
+   - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot-1)
+   - [Table Manager](#table-manager)  
+      - [What is the Table Manager?](#what-is-the-table-manager)
+      - [How do I add the Table Manager to my USB?](#how-do-i-add-the-table-manager-to-my-usb)
+      - [Connecting to the Table Manager](#connecting-to-the-table-manager)
+      - [Updating your files using Table Manager](#updating-your-files-using-table-manager)
 
 <br>
+
+# Video Guides
+
+## Setting up my USB - Start to Finish
+
+<img src="https://i.ytimg.com/vi/w0v87rA1UD0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBnKUjVe3enNqcOqpANW2Yy_0MDfg" width="400" />
+
+[YouTube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
+
+This is a basic step by step tutorial on how to set up the VPX Standalone app, on the AtGames 4k Pinball. For this video you need no prior experience with VPX.
+
+<br>
+
+## Linking my GitHub user to the Legends Unchained bot
+
+<img src="https://github.com/user-attachments/assets/4a0226b7-6951-4167-bf8d-4ce8aea56ee4" width="400" />
+
+[YouTube Tutorial (Ominous Osie)](https://youtu.be/rx1DklK73FM?si=Y50AZwW60UOgomMx)
+
+<br>
+
+<br>
+
+# Text Guides
 
 ## Compatible USBs
 
@@ -20,13 +56,17 @@ The benefits are 2 fold:
 
 ## Partition USB for VPXs
 
-### Single Partition (Just VPXs) 
+### Single Partition [Just VPXs] 
 
 [Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
 
-### Dual Partition (VPXs, and FDX/AtGames additional storage) 
+<br>
+
+### Dual Partition [VPXs, and FDX/AtGames additional storage]
 
 [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
+
+<br>
 
 ### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
 
@@ -43,22 +83,6 @@ Next, in discord, go to your DMs, and in the 'start conversation' search bar sta
 In the conversation window, message them `!update-github-account [username]`
 
 So for example: `!update-github-account TheOminousOsie`
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/4a0226b7-6951-4167-bf8d-4ce8aea56ee4" width="400" />
-
-[YouTube Tutorial (Ominous Osie)](https://youtu.be/rx1DklK73FM?si=Y50AZwW60UOgomMx)
-
-<br>
-
-## Setting up my USB
-
-### Video Tutorial 
-
-[Youtube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
-
-This is a basic step by step tutorial on how to set up the VPX Standalone app, on the AtGames 4k Pinball. For this video you need no prior experience with VPX.
 
 <br>
 
@@ -115,3 +139,5 @@ Click on `bundle` and it should ask if you want to install it, click yes.
 This may take a little while, please be patient.
 
 Once done, do the same for the `launcher` tab. 
+
+<br>

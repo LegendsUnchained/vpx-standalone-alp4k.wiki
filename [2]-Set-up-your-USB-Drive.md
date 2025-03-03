@@ -90,7 +90,11 @@ Yes! All those folders can continue to exist on the same partition as the VPXS t
 
 To link your GitHub user to the Legends Unchained bot, first get your username from your GitHub profile. It will be under your full name in the My Profile page.
 
+<img src="https://github.com/user-attachments/assets/9de81c95-4071-47b9-82c1-d1e3dd8a1935" width=600 />
+
 Next, in discord, go to your DMs, and in the 'start conversation' search bar start typing 'Legends Unchained VPXS' and start a conversation with that bot.
+
+<img src="https://github.com/user-attachments/assets/7af948eb-cd25-4af0-a063-981443e423ed" width=600 />
 
 In the conversation window, message them `!update-github-account [username]`
 

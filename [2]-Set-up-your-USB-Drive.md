@@ -148,12 +148,19 @@ On initial set up of your USB, your drive will be missing both the `launcher` fi
 
 To download the files, log into the Table Manager, and click on `Updates` on the left hand side nav menu. 
 
+<img src="https://github.com/user-attachments/assets/4f4847de-0497-4f39-a685-89fb074346ef" width=400 />
+
 Once in the update menu, there will be 3 tabs: `bundle`, `launcher`, and `table manager`. 
 
+<img src="https://github.com/user-attachments/assets/7009dff1-0b0d-4fce-9f70-5d176f67208e" width=400 />
+
 Click on `bundle` and it should ask if you want to install it, click yes. 
+
+<img src="https://github.com/user-attachments/assets/c132e6b0-6259-4f46-a88a-edf80b74adfc" width=400 />
 
 This may take a little while, please be patient.
 
 Once done, do the same for the `launcher` tab. 
+
 
 <br>

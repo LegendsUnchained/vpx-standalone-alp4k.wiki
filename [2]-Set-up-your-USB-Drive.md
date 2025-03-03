@@ -4,9 +4,9 @@
    - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot)
 - [Text Guides](#Text-Guides)
    - [Compatible USBs](#compatible-usbs) 
-   - [Partition USB for VPXs](#Partition-USB-for-VPXs)  
+   - [Partition USB for VPXS](#Partition-USB-for-VPXs)  
       - [Single Partition [Just VPXs]](#single-partition-just-vpxs)
-      - [Dual Partition [VPXs, and FDX/AtGames additional storage]](#dual-partition-vpxs-and-fdxatgames-additional-storage)
+      - [Dual Partition [VPXS, and FDX/AtGames additional storage]](#dual-partition-vpxs-and-fdxatgames-additional-storage)
       - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
    - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot-1)
    - [Table Manager](#table-manager)  
@@ -66,15 +66,15 @@ The benefits are 2 fold:
 
 <br>
 
-## Partition USB for VPXs
+## Partition USB for VPXS
 
-### Single Partition [Just VPXs] 
+### Single Partition [Just VPXS] 
 
 [Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
 
 <br>
 
-### Dual Partition [VPXs, and FDX/AtGames additional storage]
+### Dual Partition [VPXS, and FDX/AtGames additional storage]
 
 [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 

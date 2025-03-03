@@ -25,7 +25,17 @@
 
 [YouTube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
 
-This is a basic step by step tutorial on how to set up the VPX Standalone app, on the AtGames 4k Pinball. For this video you need no prior experience with VPX.
+Want to set up VPX Standalone on your AtGames Legends Pinball 4K? This guide will walk you through the complete process, updated for the latest version of Legends Unchained. From formatting your drive, to installing Table Manager, to grabbing the latest files — this is everything you need to know to get your machine ready for virtual pinball greatness.
+
+What This Video Covers:
+
+- Formatting your flash drive to exFAT (required for everything to work smoothly)
+- Downloading the latest Legends Unchained files from GitHub
+- Getting the newest Table Manager from Mox's Game Room Discord
+- Moving files to the right folders on your drive
+- Launching Table Manager directly from your ALP 4K
+- Logging in and preparing to add your tables
+- Basic troubleshooting tips — including how to apply BASS fixes and upload logs to get help if something goes wrong
 
 <br>
 
@@ -34,6 +44,8 @@ This is a basic step by step tutorial on how to set up the VPX Standalone app, o
 <img src="https://github.com/user-attachments/assets/4a0226b7-6951-4167-bf8d-4ce8aea56ee4" width="400" />
 
 [YouTube Tutorial (Ominous Osie)](https://youtu.be/rx1DklK73FM?si=Y50AZwW60UOgomMx)
+
+Short video tutorial specifically for linking your GitHub user to Mox's discord and the Legends Unchained Bot!
 
 <br>
 

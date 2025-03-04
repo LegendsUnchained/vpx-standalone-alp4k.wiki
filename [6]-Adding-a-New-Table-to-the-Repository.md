@@ -1,8 +1,8 @@
 ## Video Tutorial
 
-![](https://i.ytimg.com/vi/s6fZ3V03XS0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDNZGlkCiC9IpNDkj7MhOsZ8aGvkw)
+<img src="https://github.com/user-attachments/assets/c22b8062-e359-4949-86cf-3cad2857cf0d" width=400/>
 
-[YouTube Tutorial (Ominous Osie)](https://youtu.be/s6fZ3V03XS0?si=WSKq7_FdahzWFwCh&t=0s)
+[YouTube Tutorial (Ominous Osie)](https://www.youtube.com/watch?v=rnUl-BSVHa4&t=0s)
 
 This tutorial is for slightly more advanced users of the VPXs 4KP beta.
 Once you've added a new table to your USB and tested it, this will help you in adding that table to the main repository!
@@ -17,5 +17,9 @@ Git Desktop downloads:
 [Windows](https://desktop.github.com/download/) |
 [Mac (link at the bottom right)](https://desktop.github.com/download/)
 
+
 VPXs Git Repo:
 [Repo](https://github.com/LegendsUnchained/vpx-standalone-alp4k)
+
+Spreadsheet:
+[Google Docs](https://docs.google.com/spreadsheets/d/1YBW6Nih8Bsv3ItOTvjND4qxfh6YR3Wzx6FlUenbT660/edit?usp=sharing)

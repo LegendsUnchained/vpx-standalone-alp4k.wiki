@@ -6,6 +6,17 @@ The goal of this wiki is to document knowledge ranging from the basics for casua
 
 <br>
 
+**Table of Contents**
+- [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
+   - [How does it work?](#how-does-it-work)  
+   - [So what exactly are we building here?](#so-what-exactly-are-we-building-here)  
+   - [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  
+   - [Do I have to pay?](#do-i-have-to-pay)  
+   - [Can this replace my OTG PC?](#can-this-replace-my-otg-pc)  
+
+
+<br>
+
 ## What is VPX Standalone for 4KP?
 VPX Standalone for 4KP (VPXs for short) is a community driven project to get VPX tables running directly on the AtGames Legends 4KP pinball machine, using only a USB drive!
 

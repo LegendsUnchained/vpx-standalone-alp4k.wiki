@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/c22b8062-e359-4949-86cf-3cad2857cf0d" width=400/>
 
-[YouTube Tutorial (Ominous Osie)](https://youtu.be/ngTW_oqcLY0&t=0s)
+<a href="https://youtu.be/ngTW_oqcLY0&t=0s" target="_blank">YouTube Tutorial (Ominous Osie)</a>
 
 This tutorial is for slightly more advanced users of the VPXs 4KP beta.
 Once you've added a new table to your USB and tested it, this will help you in adding that table to the main repository!

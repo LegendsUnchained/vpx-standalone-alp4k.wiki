@@ -100,6 +100,8 @@ In the conversation window, message them `!update-github-account [username]`
 
 So for example: `!update-github-account TheOminousOsie`
 
+<img src="https://github.com/user-attachments/assets/e631d505-957f-426d-9b42-f178cef63d87" width=400 />
+
 <br>
 
 ## Table Manager

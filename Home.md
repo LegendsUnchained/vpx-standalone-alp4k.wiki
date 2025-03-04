@@ -2,7 +2,7 @@
 
 Visit the [Mox's Game Room Discord](https://discord.gg/UMCCp7XZ) for beta access, and live up-to-date information. 
 
-The goal of this wiki is to document knowledge ranging from the basics for casual users to development troubleshooting advice. It will be constantly under construction, and will take a little while to fully flesh out. If you have any ideas or requests for a wiki page, please let us know in the #beta-testers channel in Mox's Discord!
+_The goal of this wiki is to document knowledge ranging from the basics for casual users to development troubleshooting advice. It will be constantly under construction, and will take a little while to fully flesh out. If you have any ideas or requests for a wiki page, please let us know in the #beta-testers channel in Mox's Discord!_
 
 <br>
 

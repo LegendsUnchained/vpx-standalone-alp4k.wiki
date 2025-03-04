@@ -121,6 +121,8 @@ Next plug your USB directly into your PC, navigate to your exFat partition drive
 
 Make sure your drive has an `external` folder on the root, and then copy the `lu-tablemanager` folder from within the `lu-tablemanager-[version].zip` extracted files.
 
+<img src="https://github.com/user-attachments/assets/c07d63b8-fc0e-442c-99c0-94cc4ea176f7" width=300 />
+
 Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
 
 <br>

@@ -25,6 +25,10 @@ You may need a different name than `Plunger` depending on how the table is built
 
 <br>
 
+## How do I add altsound / altcolor?
+
+Alts, sound and color, always go: vpx-tablename/pinmame/alt(color/sound)/romname
+
 # Backglass
 
 ## I want to display the backglass at the appropriate aspect ratio

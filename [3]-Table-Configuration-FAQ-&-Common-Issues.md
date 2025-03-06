@@ -71,6 +71,24 @@ B2SHideGrill = 0
 
 <br>
 
+## FullDMD is not working
+
+Try adding the following to the ini:
+```
+[Standalone]
+B2SHideB2SDMD              = 0
+B2SHideB2SBackglass        = 0
+B2SHideDMD                 = 0
+B2SDMDRotation             = 1
+PinMAMEWindow              = 0
+```
+
+The key here is PinMAMEWindow = 0
+That's what's been hiding the B2SDMD
+The last 2 lines are 100% required
+
+<br>
+
 ## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
 
 For the DMD try turning backglass threading off. It may impact performance, but can improve stability.

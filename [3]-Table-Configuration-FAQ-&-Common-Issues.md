@@ -83,8 +83,9 @@ B2SDMDRotation             = 1
 PinMAMEWindow              = 0
 ```
 
-The key here is PinMAMEWindow = 0
-That's what's been hiding the B2SDMD
+The key here is PinMAMEWindow = 0.
+That's what's been hiding the B2SDMD.
+
 The last 2 lines are 100% required
 
 <br>

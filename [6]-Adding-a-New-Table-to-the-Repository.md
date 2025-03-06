@@ -1,4 +1,6 @@
-## Video Tutorial
+# Video Tutorials
+
+## Adding a table to the repository - Start to Finish
 
 <img src="https://github.com/user-attachments/assets/c22b8062-e359-4949-86cf-3cad2857cf0d" width=400/>
 
@@ -23,3 +25,11 @@ VPXs Git Repo:
 
 Spreadsheet:
 [Google Docs](https://docs.google.com/spreadsheets/d/1YBW6Nih8Bsv3ItOTvjND4qxfh6YR3Wzx6FlUenbT660/edit?usp=sharing)
+
+<br>
+
+# Text Guides
+
+## Finding a table image wheel
+
+[Pre-made GL Wheel images (MEGA)](https://mega.nz/folder/K0x3iBYL#lWAAxZfJ0aA_8PLbIcVIkQ)

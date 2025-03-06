@@ -1,6 +1,17 @@
+**Table of Contents**
+- [Table](#table)  
+   - [Configure nudge buttons as magnasave](#configure-nudge-buttons-as-magnasave)  
+   - [Plunger is weak](#plunger-is-weak)  
+   - [How do I add altsound / altcolor?](#how-do-i-add-altsound--altcolor)  
+- [Backglass](#backglass)  
+   - [I want to display the backglass at the appropriate aspect ratio](#i-want-to-display-the-backglass-at-the-appropriate-aspect-ratio)  
+   - [Part of my backglass is missing](#part-of-my-backglass-is-missing)  
+   - [The DMD lags or doesn't update sometimes or if the table has a PuP-Pack](#the-dmd-lags-or-doesnt-update-sometimes-or-if-the-table-has-a-pup-pack)
+
+
 # Table
 
-## I want to configure the nudge buttons as magnasave
+## Configure nudge buttons as magnasave
 
 Rebind the left and right nudge buttons using the following configuration in the ini:
 ```

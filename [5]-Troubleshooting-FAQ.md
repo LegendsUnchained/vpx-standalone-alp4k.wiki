@@ -73,6 +73,8 @@ Optionally, `convert-all.ps1` will detect all present vpx files in a folder and 
 
 As well as the below guides, there is also a list of guides on altering the volume on different tables here: [vpforum tutorials](https://www.vpforums.org/index.php?app=tutorials&cat=9)
 
+<br>
+
 **Here is the procedure to adjust the volume on all Bally/Midway/Williams WPC tables:**
 
 1\. Press END key to open coin door.

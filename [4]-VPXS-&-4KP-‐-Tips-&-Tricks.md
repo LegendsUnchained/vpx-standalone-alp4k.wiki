@@ -8,7 +8,7 @@ There a number of reasons a table may crash when putting it together. However, t
 
 ## I don't want my 4KP to update 
 
-You can block all the domains used by AtGames to prevent your 4KP from updating.
+If your router has a firewall, you can block all the known domains used by AtGames to prevent your 4KP from updating. This list is accurate as of firmware version 6.0.28.
 
 Below is the list of domains:
 
@@ -37,3 +37,5 @@ live-malibu.direct2drive.com
 live-malibu-ws.direct2drive.com
 stage-malibu-ws.direct2drive.com
 ```
+
+We will not be providing support or instructions for doing this. The list is provided for your convenience. DO NOT ask for help blocking firmware updates. There is no guarantee that blocking these domains will prevent all updates.

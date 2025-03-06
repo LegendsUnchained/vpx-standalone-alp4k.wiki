@@ -1,1 +1,0 @@
-Alts, sound and color, always go: vpx-tablename/pinmame/alt(color/sound)/romname

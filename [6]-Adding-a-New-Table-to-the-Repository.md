@@ -1,4 +1,12 @@
-# Video Tutorials
+**Table of Contents**
+- [Video Guides](#Video-Guides)
+   - [Adding a table to the repository - Start to Finish](#adding-a-table-to-the-repository---start-to-finish) 
+- [Text Guides](#Text-Guides)
+   - [Finding a table image wheel](#finding-a-table-image-wheel) 
+
+<br>
+
+# Video Guides
 
 ## Adding a table to the repository - Start to Finish
 
@@ -32,4 +40,7 @@ Spreadsheet:
 
 ## Finding a table image wheel
 
+There is a massive list of pre-made VPX table wheel images that can be found here:
 [Pre-made GL Wheel images (MEGA)](https://mega.nz/folder/K0x3iBYL#lWAAxZfJ0aA_8PLbIcVIkQ)
+
+<br>

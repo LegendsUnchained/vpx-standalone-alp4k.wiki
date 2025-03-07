@@ -10,7 +10,7 @@
 
 ## Adding a table to the repository - Start to Finish
 
-<img src="https://github.com/user-attachments/assets/c22b8062-e359-4949-86cf-3cad2857cf0d" width=400/>
+<img src="https://github.com/user-attachments/assets/a38f8e2c-fb05-4867-8a73-ddf1cd95deb8" width=400/>
 
 <a href="https://youtu.be/ngTW_oqcLY0&t=0s" target="_blank">YouTube Tutorial (Ominous Osie)</a>
 
@@ -31,8 +31,19 @@ Git Desktop downloads:
 VPXs Git Repo:
 [Repo](https://github.com/LegendsUnchained/vpx-standalone-alp4k)
 
+
 Spreadsheet:
 [Google Docs](https://docs.google.com/spreadsheets/d/1YBW6Nih8Bsv3ItOTvjND4qxfh6YR3Wzx6FlUenbT660/edit?usp=sharing)
+
+<br>
+
+## How to Branch - Make Multiple PRs At Once
+
+<img src="https://github.com/user-attachments/assets/2b78b1a8-ea60-4972-ab77-2623b8e98c6f" width=400/>
+
+<a href="https://www.youtube.com/watch?v=jSyuO22nOUE&t=0s" target="_blank">YouTube Tutorial (Ominous Osie)</a>
+
+This tutorial is for slightly more advanced users of the VPXS 4KP beta, this one goes through branching - so that you can add multiple tables at once!
 
 <br>
 

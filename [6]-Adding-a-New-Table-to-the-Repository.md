@@ -1,6 +1,7 @@
 **Table of Contents**
 - [Video Guides](#Video-Guides)
    - [Adding a table to the repository - Start to Finish](#adding-a-table-to-the-repository---start-to-finish) 
+   - [How to Branch - Make Multiple PRs At Once](#how-to-branch---make-multiple-prs-at-once) 
 - [Text Guides](#Text-Guides)
    - [Finding a table image wheel](#finding-a-table-image-wheel) 
 

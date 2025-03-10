@@ -18,11 +18,15 @@
 | #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
 | #9 | **NVRAM File:** | .nram file | `[EMPTY]` | README Links 
 
+<br>
+
 #### [#1] - General Loader Name:
 
 This is the name of the vpx folder in the repository. Only type the part after `vpx-`. 
 
 For `vpx-aerosmith` I would enter `aerosmith`.
+
+<br>
 
 #### [#2] - General Loader Table Name:
 

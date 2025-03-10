@@ -24,21 +24,20 @@
 
 This is the name of the vpx folder in the repository. Only type the part after `vpx-`. 
 
-For `vpx-aerosmith` I would enter `aerosmith`.
+For `vpx-aerosmith` you would input `aerosmith`.
 
 <br>
 
 #### [#2] - General Loader Table Name:
 
-This is the friendly name of the table.
-You can get this from opening the table `.xml` file in the repo files.
-For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\vpx-aerosmith.xml` contains:
+This is the friendly name of the table and what shows up in the AtGames UI. Tables are sorted according to this name.
+
+This naming is user preference. If you want to use the official name of the table, you can get this from the README in the repo files.
+For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\README.md` contains:
 ```
-<root>
-    <name>Aerosmith (Pro) (Stern/Tribute 2017)</name>
-</root>
+Aerosmith (Pro) (Stern/Tribute 2017)
 ```
 
-For `vpx-aerosmith` I would put in `Aerosmith (Pro) (Stern/Tribute 2017)`.
+For `vpx-aerosmith` you can input `Aerosmith (Pro) (Stern/Tribute 2017)`.
 
 <br>

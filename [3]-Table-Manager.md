@@ -16,7 +16,7 @@
 | #6 | **Ini File:** | .ini file |`Aerosmith (Original 2021) 1.01.ini` | Repo Files 
 | #7 | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
 | #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
-| #9 | **NVRAM File:** | .nram file | `[EMPTY]` | README Links 
+| #9 | **NVRAM File:** | .nvram file | `[EMPTY]` | README Links 
 
 <br>
 

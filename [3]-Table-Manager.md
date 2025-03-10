@@ -35,4 +35,4 @@ For example, in the repo, file `external\vpx-aerosmith\vpx-aerosmith.xml` contai
 </root>
 ```
 
-For **General Loader Table Name:** I would put in `Aerosmith (Pro) (Stern/Tribute 2017)`.
+For `vpx-aerosmith` I would put in `Aerosmith (Pro) (Stern/Tribute 2017)`.

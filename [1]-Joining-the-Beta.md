@@ -61,4 +61,10 @@ There are 2 ways to get your UUID:
    - The UUID will be second from the top 
    - <img src="https://i.imgur.com/QPBJc9S.png" width="300"> 
 
+<br>
+
+## What Can I Do To Prepare?
+
+
+
 

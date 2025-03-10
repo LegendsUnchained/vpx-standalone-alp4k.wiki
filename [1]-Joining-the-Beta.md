@@ -6,7 +6,7 @@
    - [Via ArcadeNet](#via-arcadenet)  
    - [Via your 4KP Settings](#via-your-4kp-settings)  
 - [What Can I Do To Prepare For The Beta?](#what-can-i-do-to-prepare-for-the-beta)
-   - [Purchase Compatible USBs](#purchase-compatible-usbs)
+   - [Purchase Compatible USB](#purchase-compatible-usb)
    - [Partition USB for VPXS](#partition-usb-for-vpxs)
    - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
 
@@ -70,7 +70,7 @@ There are 2 ways to get your UUID:
 ## What Can I Do To Prepare For The Beta?
 
 
-### Purchase Compatible USBs
+### Purchase Compatible USB
 
 You can purchase your USB so you are ready!
 

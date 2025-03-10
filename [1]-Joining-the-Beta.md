@@ -5,6 +5,10 @@
 - [Finding your 4KP UUID](#finding-your-4kp-uuid)  
    - [Via ArcadeNet](#via-arcadenet)  
    - [Via your 4KP Settings](#via-your-4kp-settings)  
+- [What Can I Do To Prepare?](#what-can-i-do-to-prepare)
+   - [Compatible USBs](#compatible-usbs)
+   - [Partition USB for VPXS](#partition-usb-for-vpxs)
+   - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
 
 <br>
 
@@ -68,6 +72,8 @@ There are 2 ways to get your UUID:
 
 ### Compatible USBs
 
+You can purchase your USB so you are ready!
+
 VPXs will work on most USB 3.0 drives, but it is highly recommended you use a USB drive specifically from the list of compatible USBs below:
 
 - Samsung FIT 256GB Flash Drive [Amazon US](https://amzn.to/3ymA382) | [Amazon UK](https://www.amazon.co.uk/dp/B07HPX38XC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://www.amazon.ca/dp/B07D7Q41PM?ref=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&ref_=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&social_share=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&starsLeft=1&th=1)
@@ -80,6 +86,8 @@ The benefits are 2 fold:
 <br>
 
 ### Partition USB for VPXS
+
+Once you have your USB, you need to format/partition it!
 
 Option 1) Single Partition [Just VPXS] 
 

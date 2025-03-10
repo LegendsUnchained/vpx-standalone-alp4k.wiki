@@ -22,7 +22,6 @@
 
 This is the name of the vpx folder in the repository. Only type the part after `vpx-`. So for `vpx-aerosmith` I would enter `aerosmith`.
 
-<br>
 
 #### [#2] - General Loader Table Name:
 

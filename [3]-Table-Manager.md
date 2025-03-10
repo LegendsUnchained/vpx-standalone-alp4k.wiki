@@ -28,7 +28,7 @@ For `vpx-aerosmith` I would enter `aerosmith`.
 
 This is the friendly name of the table.
 You can get this from opening the table `.xml` file in the repo files.
-For example, in the repo, file `external\vpx-aerosmith\vpx-aerosmith.xml` contains:
+For example, for `vpx-aerosmith in the repo, file `external\vpx-aerosmith\vpx-aerosmith.xml` contains:
 ```
 <root>
     <name>Aerosmith (Pro) (Stern/Tribute 2017)</name>

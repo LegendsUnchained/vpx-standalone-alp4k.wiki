@@ -5,7 +5,7 @@
 - [Finding your 4KP UUID](#finding-your-4kp-uuid)  
    - [Via ArcadeNet](#via-arcadenet)  
    - [Via your 4KP Settings](#via-your-4kp-settings)  
-- [What Can I Do To Prepare?](#what-can-i-do-to-prepare)
+- [What Can I Do To Prepare For The Beta?](#what-can-i-do-to-prepare-for-the-beta)
    - [Compatible USBs](#compatible-usbs)
    - [Partition USB for VPXS](#partition-usb-for-vpxs)
    - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
@@ -67,7 +67,7 @@ There are 2 ways to get your UUID:
 
 <br>
 
-## What Can I Do To Prepare?
+## What Can I Do To Prepare For The Beta?
 
 
 ### Compatible USBs
@@ -87,7 +87,7 @@ The benefits are 2 fold:
 
 ### Partition USB for VPXS
 
-Once you have your USB, you need to format/partition it!
+Once you have your USB, you need to format/partition it.
 
 Option 1) Single Partition [Just VPXS] 
 

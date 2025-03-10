@@ -20,8 +20,9 @@
 
 #### [#1] - General Loader Name:
 
-This is the name of the vpx folder in the repository. Only type the part after `vpx-`. So for `vpx-aerosmith` I would enter `aerosmith`.
+This is the name of the vpx folder in the repository. Only type the part after `vpx-`. 
 
+For `vpx-aerosmith` I would enter `aerosmith`.
 
 #### [#2] - General Loader Table Name:
 
@@ -33,4 +34,5 @@ For example, in the repo, file `external\vpx-aerosmith\vpx-aerosmith.xml` contai
     <name>Aerosmith (Pro) (Stern/Tribute 2017)</name>
 </root>
 ```
-So for **General Loader Table Name:** I would put in `Aerosmith (Pro) (Stern/Tribute 2017)`.
+
+For **General Loader Table Name:** I would put in `Aerosmith (Pro) (Stern/Tribute 2017)`.

@@ -8,8 +8,8 @@
 
 | Ref | Field Name | Type |  Example (from `vpx-aerosmith`) | Found from 
 |-----------|-----------|-----------|----------|-----------|
-| #1 | **General Loader Name** | Text | `vpx-` `aerosmith` | Typed In 
-| #2 | **General Loader Table Name:** | Text | `Aerosmith (Pro) (Stern/Tribute 2017)` | Typed In
+| [#1](#1---general-loader-name) | **General Loader Name** | Text | `vpx-` `aerosmith` | Typed In (found in repo README)
+| [#2](#2---general-loader-table-name) | **General Loader Table Name:** | Text | `Aerosmith (Pro) (Stern/Tribute 2017)` | Typed In (found in repo README)
 | #3 | **General Loader Image:** | .png file | `vpx-aerosmith.png` | Repo Files 
 | #4 | **VPX File:** | .vpx file | `Aerosmith (Original 2021) 1.01.vpx` | README Links 
 | #5 | **VBS File:** | .vbs file |`Aerosmith (Original 2021) 1.01.vbs` | Repo Files 
@@ -18,6 +18,20 @@
 | #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
 | #9 | **NVRAM File:** | .nram file | `[EMPTY]` | README Links 
 
-**[#1] - General Loader Name:**
+#### [#1] - General Loader Name:
 
-This is the name of the vpx folder in the repository
+This is the name of the vpx folder in the repository. Only type the part after `vpx-`. So for `vpx-aerosmith` I would enter `aerosmith`.
+
+<br>
+
+#### [#2] - General Loader Table Name:
+
+This is the friendly name of the table.
+You can get this from opening the table `.xml` file in the repo files.
+For example, in the repo, file `external\vpx-aerosmith\vpx-aerosmith.xml` contains:
+```
+<root>
+    <name>Aerosmith (Pro) (Stern/Tribute 2017)</name>
+</root>
+```
+So for **General Loader Table Name:** I would put in `Aerosmith (Pro) (Stern/Tribute 2017)`.

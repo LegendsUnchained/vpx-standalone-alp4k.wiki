@@ -14,7 +14,7 @@
 | [#4](#4---vpx-file) | **VPX File:** | .vpx file | `Aerosmith (Original 2021) 1.01.vpx` | README Links 
 | [#5](#5---vbs-file) | **VBS File:** | .vbs file | `table.vbs` | Repo Files 
 | [#6](#6---ini-file) | **Ini File:** | .ini file | `table.ini` | Repo Files 
-| #7 | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
+| [#7](#7---directb2s-file) | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
 | #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
 | #9 | **NVRAM File:** | .nvram file | `[EMPTY]` | README Links 
 
@@ -79,3 +79,15 @@ This file also is not required, but if one exists in the repo then you should up
 This may sometimes be referred to as the tables 'POV', because this file sets the table view.
 
 In the repo, the .ini files will always be named `table.ini`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.ini` 
+
+<br>
+
+#### [#7] - DirectB2S File:
+
+The .directb2s file is one that cannot be stored on the repo, you need to download that file yourself. 
+
+If the table needs one, then a download link will be found in the README.md file for that table folder. Read very carefully as some tables need a specific version to work.
+
+For example, for `vpx-aerosmith` you would click on the link in the README.md and upload file `Aerosmith (Stern 2017) full dmd.directb2s` 
+
+

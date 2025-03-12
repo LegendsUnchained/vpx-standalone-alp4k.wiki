@@ -139,7 +139,9 @@ Then click on the `.vpx` file, and on the top right there will be a 'fixes' butt
 
 Click on the button and a drop down will appear. Select 'Fix BASS errors' 
 
-This will then take a moment. Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
+This will then take a moment. 
+
+Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
 You can test the new .vpx file with the old one still in the folder.
 Once you are happy, you can delete the old renamed file to save USB space.
 

@@ -54,18 +54,20 @@ Browse to the table folder and select the .vpx file. Click the VPX Tools icon in
 
 ### Windows
 
-download-apps.ps1 will download the required vpxtool.exe and ffmpeg.exe and unpack them for you. This is optional if you prefer to download yourself.
+Download the Powershell scripts found [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/scripts/Windows/audio) to your computer. 
+
+download-apps.ps1 will download the required vpxtool.exe and ffmpeg.exe and unpack them for you. 
 
 convertto-mono.ps1 will take in a vpx filename as a parameter, extract the table, and convert any stereo table audio to mono. The original file will be renamed with extension '.original' and the new fixed file will be renamed correctly. 
 
-* Make a new directory and copy both scripts.
+* Make a new directory and copy in both scripts.
 * Copy the vpx file you want to convert to the directory
-* Open a powershell terminal and go to the directory
+* Open a powershell terminal and navigate to the directory
 * Run ./download-apps.ps1 to download the required apps
 * Run ./converrto-mono.ps1 -table '.\mytable.vpx' (after -table start typing the name and tab should autocomplete the file name)
-* All done, copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
+* All done! Copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
 
-Optionally, `convert-all.ps1` will detect all present vpx files in a folder and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
+Optionally, `convert-all.ps1` will detect all present vpx files in a directory and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
 
 <br>
 

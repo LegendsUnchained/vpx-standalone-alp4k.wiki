@@ -61,7 +61,13 @@ For example, `vpx-pirateslife` requires version 2.0, which has to be downloaded 
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/81eaee97-e998-4409-a49f-960b88e32bc9" />
 
-
+<br>
 <br>
 
 #### [#5] - VBS File:
+
+This file is not required, but if there is one for the table in the repo then you do have to upload it as it often contains bug fixes.
+
+In the repo, the .vbs files will always be named `table.vbs`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.vbs` 
+
+<br>

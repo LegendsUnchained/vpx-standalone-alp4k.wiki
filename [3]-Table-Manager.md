@@ -66,8 +66,16 @@ For example, `vpx-pirateslife` requires version 2.0, which has to be downloaded 
 
 #### [#5] - VBS File:
 
-This file is not required, but if there is one for the table in the repo then you do have to upload it as it often contains bug fixes.
+This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often contains bug fixes.
 
 In the repo, the .vbs files will always be named `table.vbs`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.vbs` 
 
 <br>
+
+#### [#6] - Ini File:
+
+This file also is not required, but if one exists in the repo then you should upload it. 
+
+This may sometimes be referred to as the tables 'POV', because this file sets the table view.
+
+In the repo, the .ini files will always be named `table.ini`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.ini` 

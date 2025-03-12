@@ -15,8 +15,8 @@
 | [#5](#5---vbs-file) | **VBS File:** | .vbs file | `table.vbs` | Repo Files 
 | [#6](#6---ini-file) | **Ini File:** | .ini file | `table.ini` | Repo Files 
 | [#7](#7---directb2s-file) | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
-| #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
-| #9 | **NVRAM File:** | .nvram file | `[EMPTY]` | README Links 
+| [#8](#8---rom-file) | **ROM File:** | .zip file | `[EMPTY]` | README Links 
+| [#9](#9---nvram-file) | **NVRAM File:** | .nv file | `[EMPTY]` | README Links 
 
 <br>
 
@@ -90,4 +90,24 @@ If the table needs one, then a download link will be found in the README.md file
 
 For example, for `vpx-aerosmith` you would click on the link in the README.md and upload file `Aerosmith (Stern 2017) full dmd.directb2s` 
 
+<br>
 
+#### [#8] - ROM File:
+
+The ROM zip file is one that cannot be stored on the repo, you need to download that file yourself. 
+
+If the table needs one, then a download link will be found in the README.md file for that table folder. Read very carefully as some tables have additional steps needed to get the ROM set up.
+
+<u>ROM files must *always* be zipped. DO NOT unzip them!</u>
+
+For example, for `vpx-24` you would click on the link in the README.md and upload file `twenty4_150.zip`  
+
+<br>
+
+#### [#9] - NVRAM File:
+
+This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often fixes start up issues on the table.
+
+In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the repo, it would be `external\vpx-24\nvram.nv` 
+
+<br>

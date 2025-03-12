@@ -13,7 +13,7 @@
 | [#3](#3---general-loader-image) | **General Loader Image:** | .png file | `launcher.png` | Repo Files 
 | [#4](#4---vpx-file) | **VPX File:** | .vpx file | `Aerosmith (Original 2021) 1.01.vpx` | README Links 
 | [#5](#5---vbs-file) | **VBS File:** | .vbs file | `table.vbs` | Repo Files 
-| #6 | **Ini File:** | .ini file | `table.ini` | Repo Files 
+| [#6](#6---ini-file) | **Ini File:** | .ini file | `table.ini` | Repo Files 
 | #7 | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
 | #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
 | #9 | **NVRAM File:** | .nvram file | `[EMPTY]` | README Links 

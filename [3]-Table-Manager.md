@@ -33,6 +33,7 @@ For `vpx-aerosmith` you would input `aerosmith`.
 This is the friendly name of the table and what shows up in the AtGames UI. Tables are sorted according to this name.
 
 This naming is user preference. If you want to use the official name of the table, you can get this from the README in the repo files.
+
 For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\README.md` contains `Aerosmith (Pro) (Stern/Tribute 2017)` at the very top of the file.
 
 <br>

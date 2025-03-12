@@ -140,6 +140,7 @@ Then click on the `.vpx` file, and on the top right there will be a 'fixes' butt
 Click on the button and a drop down will appear. Select 'Fix BASS errors' 
 
 This will then take a moment. Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
-You can delete it if you want, but you are also fine to leave it as it is.
+The old table will not load, so you can test the new .vpx file with the old one still in the folder.
+Once you are happy, and have tested the new .vpx file does not have the BASS issues, you can delete the old renamed file.
 
 <br>

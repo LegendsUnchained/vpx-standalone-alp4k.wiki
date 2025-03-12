@@ -11,6 +11,7 @@
       - [DirectB2S File](#7---directb2s-file) 
       - [ROM File](#8---rom-file) 
       - [NVRAM File](#9---nvram-file)
+      - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
    - [BASS Fix Table](#bass-fix-table)
 
 <br>
@@ -124,6 +125,18 @@ For example, for `vpx-24` you would click on the link in the README.md and uploa
 This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often fixes start up issues on the table.
 
 In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the repo, it would be `external\vpx-24\nvram.nv` 
+
+<br>
+
+#### Additional Files (Music / UltraDMD etc):
+
+Sometimes additional files will be needed for a table to work. These will all be referenced in the 'Instructions' section in the README.md file of each table.
+
+If the table required extra files, continue the above table add method as normal, and click 'ADD' at the bottom right.
+
+Once that is done, click 'GO TO TABLE', and the table manager will navigate to the relevant folder.
+
+From there, you can add the files/folders you need!
 
 <br>
 

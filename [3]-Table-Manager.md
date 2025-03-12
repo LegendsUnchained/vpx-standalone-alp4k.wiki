@@ -20,6 +20,10 @@
 
 ### Add Table - Manual
 
+<img width="1000" alt="Screenshot 2025-03-12 163313" src="https://github.com/user-attachments/assets/1a926e9b-de01-4a63-beee-a55a12152cfd" />
+
+<br>
+<br>
 
 | Ref | Field Name | Type |  Example (from `vpx-aerosmith`) | Found from 
 |-----------|-----------|-----------|----------|-----------|
@@ -150,12 +154,36 @@ To do so, open the `external` folder, and select your tables `vpx-table` folder.
 
 Then click on the `.vpx` file, and on the top right there will be a 'fixes' button. 
 
+<img width="443" alt="Screenshot 2025-03-12 163459" src="https://github.com/user-attachments/assets/1c559949-63f7-4d34-919a-3427a999211b" />
+
+<br>
+<br>
+
+<img width="376" alt="Screenshot 2025-03-12 163546" src="https://github.com/user-attachments/assets/22eb34a8-0768-4834-927a-dfc3e35d908c" />
+
 Click on the button and a drop down will appear. Select 'Fix BASS errors' 
 
+<img width="401" alt="Screenshot 2025-03-12 163639" src="https://github.com/user-attachments/assets/a4c3be96-c322-400a-81f2-4737cf5ca68d" />
+
+<br>
+<br>
+
 This will then take a moment. 
+
+<img width="314" alt="Screenshot 2025-03-12 163820" src="https://github.com/user-attachments/assets/e37296e5-68be-4400-afef-873d5855bbec" />
+
+<br>
+
+<img width="311" alt="Screenshot 2025-03-12 163829" src="https://github.com/user-attachments/assets/3b1bcf7d-efac-4b41-bb89-2e5d046cf0f2" />
+
+<br>
+<br>
 
 Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
 You can test the new .vpx file with the old one still in the folder.
 Once you are happy, you can delete the old renamed file to save USB space.
+
+<img width="419" alt="Screenshot 2025-03-12 163844" src="https://github.com/user-attachments/assets/b6ae2031-72eb-4286-b6c7-c90000e4d0a9" />
+
 
 <br>

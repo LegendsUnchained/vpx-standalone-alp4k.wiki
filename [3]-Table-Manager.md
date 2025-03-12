@@ -132,9 +132,9 @@ In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the 
 
 Sometimes additional files will be needed for a table to work. These will all be referenced in the 'Instructions' section in the README.md file of each table.
 
-If the table required extra files, continue the above table add method as normal, and click 'ADD' at the bottom right.
+If the table required extra files, continue the above table add method as normal, and click `ADD` at the bottom right.
 
-Once that is done, click 'GO TO TABLE', and the table manager will navigate to the relevant folder.
+Once that is done, click `GO TO TABLE`, and the table manager will navigate to the relevant folder.
 
 From there, you can add the files/folders you need!
 

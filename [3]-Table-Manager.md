@@ -11,6 +11,7 @@
       - [DirectB2S File](#7---directb2s-file) 
       - [ROM File](#8---rom-file) 
       - [NVRAM File](#9---nvram-file)
+   - [BASS Fix Table](#bass-fix-table)
 
 <br>
 
@@ -123,5 +124,22 @@ For example, for `vpx-24` you would click on the link in the README.md and uploa
 This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often fixes start up issues on the table.
 
 In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the repo, it would be `external\vpx-24\nvram.nv` 
+
+<br>
+
+### BASS Fix Table
+
+Occasionally, a table will have 'BASS' errors (seen in the vpinball.log file). This wont stop the table from playing, but it does cause sounds to drop out randomly during gameplay.
+
+We have a tool built into the Table Manager that will fix the VPX file of a table to remove BASS errors. 
+
+To do so, open the `external` folder, and select your tables `vpx-table` folder.
+
+Then click on the `.vpx` file, and on the top right there will be a 'fixes' button. 
+
+Click on the button and a drop down will appear. Select 'Fix BASS errors' 
+
+This will then take a moment. Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
+You can delete it if you want, but you are also fine to leave it as it is.
 
 <br>

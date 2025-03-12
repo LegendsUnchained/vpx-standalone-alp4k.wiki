@@ -10,10 +10,10 @@
 |-----------|-----------|-----------|----------|-----------|
 | [#1](#1---general-loader-name) | **General Loader Name** | Text | `vpx-` `aerosmith` | Typed In (found in repo README)
 | [#2](#2---general-loader-table-name) | **General Loader Table Name:** | Text | `Aerosmith (Pro) (Stern/Tribute 2017)` | Typed In (found in repo README)
-| #3 | **General Loader Image:** | .png file | `vpx-aerosmith.png` | Repo Files 
-| #4 | **VPX File:** | .vpx file | `Aerosmith (Original 2021) 1.01.vpx` | README Links 
-| #5 | **VBS File:** | .vbs file |`Aerosmith (Original 2021) 1.01.vbs` | Repo Files 
-| #6 | **Ini File:** | .ini file |`Aerosmith (Original 2021) 1.01.ini` | Repo Files 
+| [#3](#3---general-loader-image) | **General Loader Image:** | .png file | `launcher.png` | Repo Files 
+| [#4](#4---vpx-file) | **VPX File:** | .vpx file | `Aerosmith (Original 2021) 1.01.vpx` | README Links 
+| [#5](#5---vbs-file) | **VBS File:** | .vbs file | `table.vbs` | Repo Files 
+| #6 | **Ini File:** | .ini file | `table.ini` | Repo Files 
 | #7 | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
 | #8 | **ROM File:** | .zip file | `[EMPTY]` | README Links 
 | #9 | **NVRAM File:** | .nvram file | `[EMPTY]` | README Links 
@@ -33,11 +33,35 @@ For `vpx-aerosmith` you would input `aerosmith`.
 This is the friendly name of the table and what shows up in the AtGames UI. Tables are sorted according to this name.
 
 This naming is user preference. If you want to use the official name of the table, you can get this from the README in the repo files.
-For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\README.md` contains:
-```
-Aerosmith (Pro) (Stern/Tribute 2017)
-```
-
-For `vpx-aerosmith` you can input `Aerosmith (Pro) (Stern/Tribute 2017)`.
+For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\README.md` contains `Aerosmith (Pro) (Stern/Tribute 2017)` at the very top of the file.
 
 <br>
+
+#### [#3] - General Loader Image:
+
+This is image that will be displayed on your 4KP table selection page. It must be a wheel image.
+
+In the repo, we have a `launcher.png` in every table folder. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\launcher.png` 
+
+<br>
+
+#### [#4] - VPX File:
+
+The VPX file is one that cannot be stored on the repo, you need to download that file yourself. 
+
+Download links can be found in the README.md file in every table folder. Read very carefully as some tables need a specific version to work.
+
+
+Some tables versions will still be found within the regular download button, like `vpx-aerosmith` says to use version `1.01`:
+
+<img width="609" alt="image2" src="https://github.com/user-attachments/assets/95025d66-ad3a-4eb4-b538-92ad7f09f568" />
+
+And some tables will require you to look back through the table version history to get the right version.
+For example, `vpx-pirateslife` requires version 2.0, which has to be downloaded from the vpx post history:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/81eaee97-e998-4409-a49f-960b88e32bc9" />
+
+
+<br>
+
+#### [#5] - VBS File:

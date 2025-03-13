@@ -1257,3 +1257,15 @@ ReflectionEnabled =
 VPinball = 
 
 ```
+
+
+
+<br>
+<br>
+
+<hr>
+
+[Back to the top](#resolution-settings)
+
+<br>
+<br>

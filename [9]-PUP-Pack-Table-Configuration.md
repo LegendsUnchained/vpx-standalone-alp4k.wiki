@@ -1,8 +1,8 @@
 ## Basics
 
-To try a pup pack, you need to put the puppack folder (same name as the rom) in a 'pupvideos' folder in the tables external / vpx-table folder
+To try a pup pack, you need to put the puppack folder (same name as the rom) in a `pupvideos` folder in the tables `external/vpx-table` folder
 
-Then you need to update the VBS file to enable pup packs
+You'll also likely need to update the VBS file to set 'use pup packs' to true
 
 <!--  
 

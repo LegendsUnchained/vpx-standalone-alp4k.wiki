@@ -35,3 +35,10 @@ We will not be providing support or instructions for doing this. The list is pro
 
 <br>
 
+## I get glare from my blackglass
+
+![hqdefault](https://github.com/user-attachments/assets/5effc648-249a-4b97-b07f-cafff27ceadb)
+
+[YouTube (Billy Woods Mods](https://www.youtube.com/watch?v=b6Am5fVnIsQ)
+
+Product links in the description!

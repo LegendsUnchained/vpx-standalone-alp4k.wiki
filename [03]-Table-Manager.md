@@ -1,6 +1,7 @@
 
 **Table of Contents**
 - [Features](#features)
+   - [Updates](#updates)
    - [Add Table - Manual](#add-table---manual)
       - [General Loader Name](#1---general-loader-name) 
       - [General Loader Table Name](#2---general-loader-table-name) 
@@ -17,9 +18,37 @@
 
 <br>
 
-## Features
+# Features
 
-### Add Table - Manual
+## Updates
+
+All updates to the launchers, VPXS bundle, and the Table Manager itself, are done through the Table Manager!
+
+First, open the Table Manager on your 4KP and navigate to it on your PC / mobile. 
+
+Then click `Updates` on the left hand side nav bar.
+
+<img width="733" alt="Screenshot 2025-03-13 152641" src="https://github.com/user-attachments/assets/bf24bdd2-f704-4e0f-9d2e-0d2856b331b9" />
+
+<br>
+<br>
+
+Once there, you can select what object you'd like to update using the top nav menu:
+
+<img width="617" alt="Screenshot 2025-03-13 152705" src="https://github.com/user-attachments/assets/bdc39b9a-6155-4aa4-a1f4-6a9b6f29bc2f" />
+
+<br>
+<br>
+
+- [1] Bundle - This is the VPXS Standalone bundle
+- [2] Launcher - These are the individual `.elf` files in each table. Updating these will update each table's launcher to the latest version
+- [3] Table Manager - This is the Table Manager itself. Updating this will give you the latest features developed for the Table Manager
+
+<br>
+<hr>
+
+
+## Add Table - Manual
 
 <img width="1000" alt="Screenshot 2025-03-12 163313" src="https://github.com/user-attachments/assets/1a926e9b-de01-4a63-beee-a55a12152cfd" />
 
@@ -158,7 +187,7 @@ From there, you can add the files/folders you need!
 <hr>
 <br>
 
-### BASS Fix Table
+## BASS Fix Table
 
 Occasionally, a table will have 'BASS' errors (seen in the vpinball.log file). This wont stop the table from playing, but it does cause sounds to drop out randomly during gameplay.
 

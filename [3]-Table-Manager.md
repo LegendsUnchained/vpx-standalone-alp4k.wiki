@@ -143,6 +143,8 @@ Once that is done, click `GO TO TABLE`, and the table manager will navigate to t
 From there, you can add the files/folders you need!
 
 <br>
+<hr>
+<br>
 
 ### BASS Fix Table
 

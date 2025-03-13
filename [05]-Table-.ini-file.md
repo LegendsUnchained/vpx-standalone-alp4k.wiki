@@ -15,6 +15,8 @@ FXAA = 1
 
 If left empty, or at 1, it will display in 4K. 0.5 is the default we use for VPX standalone.
 
+Setting this to 0.4 or 0.45 is a really good way to squeeze a couple extra FPS without sacrificing too much on the visuals.
+
 <br>
 
 `MaxTexDimension` is the maximum resolution at which textures will display. 2048 and 4096 are also valid settings, but things start getting pretty fuzzy at 2048. This doesn't have a huge impact directly on performance, but setting it below 4096 does seem to improve frame consistency, and will get some tables to run without locking up which would otherwise. 

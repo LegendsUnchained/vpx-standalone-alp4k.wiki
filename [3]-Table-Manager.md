@@ -138,7 +138,7 @@ In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the 
 
 This file is not required, and can only be added if you are also uploading a ROM file.
 
-This file makes the DMD colour, links to the file can be found in the README.md file.
+This file makes the DMD full colour, links to the file can be found in the README.md file.
 
 If you would like to add a serum file yourself, you can find them all here: [vpuniverse - serum colorizations](https://vpuniverse.com/files/category/173-serum-dmd-colorizations/)
 

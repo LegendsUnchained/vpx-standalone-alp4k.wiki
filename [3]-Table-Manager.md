@@ -11,6 +11,7 @@
       - [DirectB2S File](#7---directb2s-file) 
       - [ROM File](#8---rom-file) 
       - [NVRAM File](#9---nvram-file)
+      - [Serum File](#10---serum-file)
       - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
    - [BASS Fix Table](#bass-fix-table)
 
@@ -36,6 +37,7 @@
 | [#7](#7---directb2s-file) | **DirectB2S File:** | .directb2s file | `Aerosmith (Stern 2017) full dmd.directb2s` | README Links 
 | [#8](#8---rom-file) | **ROM File:** | .zip file | `[EMPTY]` | README Links 
 | [#9](#9---nvram-file) | **NVRAM File:** | .nv file | `[EMPTY]` | README Links 
+| [#10](#10---serum-file) | **Serum File:** | .cRZ file | `[EMPTY]` | README Links 
 
 <br>
 
@@ -129,6 +131,16 @@ For example, for `vpx-24` you would click on the link in the README.md and uploa
 This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often fixes start up issues on the table.
 
 In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the repo, it would be `external\vpx-24\nvram.nv` 
+
+<br>
+
+#### [#10] - Serum File:
+
+This file is not required, and can only be added if you are also uploading a ROM file.
+
+This file makes the DMD colour, links to the file can be found in the README.md file.
+
+If you would like to add a serum file yourself, you can find them all here: [vpuniverse - serum colorizations](https://vpuniverse.com/files/category/173-serum-dmd-colorizations/)
 
 <br>
 

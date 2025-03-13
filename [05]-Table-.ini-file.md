@@ -32,6 +32,8 @@ Setting this to 0.4 or 0.45 is a really good way to squeeze a couple extra FPS w
 - 5 - Standard DLLA
 - 6 - Quality SMAA
 
+Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So make sure to double check which setting is the fastest on the table you are testing.
+
 <br>
 
 # Example full table .ini

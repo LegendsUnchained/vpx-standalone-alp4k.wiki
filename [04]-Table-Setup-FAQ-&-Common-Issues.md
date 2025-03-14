@@ -23,7 +23,7 @@ JoyRTiltKey                     = 0
 JoyLMagnaSave                   = 14
 JoyRMagnaSave                   = 15
 ```
-[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/Grand%20Lizard%20(Williams%201986).ini)
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/table.ini)
 
 <br>
 

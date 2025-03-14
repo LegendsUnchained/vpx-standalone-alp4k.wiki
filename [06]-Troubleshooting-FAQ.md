@@ -2,7 +2,7 @@
 
 There are 4 files required before a table will show up in the launcher. For example, if the folder
 in external is vpx-table then the required files are:
-* vpx-table.elf (_this file needs to be copied and renamed_)
+* vpx-table.elf
 * vpx-table.ini
 * vpx-table.xml
 * vpx-table.png

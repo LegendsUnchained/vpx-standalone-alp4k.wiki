@@ -1,3 +1,17 @@
+
+**Table of Contents**
+- [I added a new table and it's not showing up in the launcher](#i-added-a-new-table-and-its-not-showing-up-in-the-launcher)
+- [I'm putting together a table, but it keeps crashing](#im-putting-together-a-table-but-it-keeps-crashing)
+- [I added a new table and there is no backglass](#i-added-a-new-table-and-there-is-no-backglass)
+- [I added a new table, it loads and I can add a coin but I cannot start the game and there are no lights.](#i-added-a-new-table-it-loads-and-i-can-add-a-coin-but-i-cannot-start-the-game-and-there-are-no-lights)
+- [The Legends Unchained Launcher just exits after the instructions screen](#the-legends-unchained-launcher-just-exits-after-the-instructions-screen)
+- [My table is missing sounds or I see BASS errors in the vpinball.log file](#my-table-is-missing-sounds-or-i-see-bass-errors-in-the-vpinballlog-file)
+   - [Table Manager](#table-manager)
+   - [Windows](#windows)
+- [The Volume on my table is too low](#the-volume-on-my-table-is-too-low)
+
+<br>
+
 ## I added a new table and it's not showing up in the launcher
 
 There are 4 files required before a table will show up in the launcher. For example, if the folder

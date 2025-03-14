@@ -57,7 +57,7 @@ B2SBackglassWidth = 1201
 
 Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/vpinball/b2s-designer)) to determine the correct sizes. Center the image using a `1920` width.
 
-[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-frontier/Frontier%20(Bally%201980).ini)
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-frontier/table.ini)
 
 <br>
 
@@ -100,7 +100,7 @@ If the table has a PuP-Pack, enabling this option is essential; otherwise, the t
 WindowRenderMode = 0
 ```
 
-[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/JP's%20Metallica%20Pro%20(Stern%202013).ini#L2)
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/table.ini#L2)
 
 <br>
 

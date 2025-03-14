@@ -100,7 +100,7 @@ If the table has a PuP-Pack, enabling this option is essential; otherwise, the t
 WindowRenderMode = 0
 ```
 
-[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/external/vpx-jpmetallica/table.ini)
+[Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/JP's%20Metallica%20Pro%20(Stern%202013).ini#L2)
 
 <br>
 

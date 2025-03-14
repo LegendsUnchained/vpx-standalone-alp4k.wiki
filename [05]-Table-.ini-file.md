@@ -36,6 +36,88 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 <br>
 
+# Button mapping settings
+
+The standard buttons used by the 4KP while in a VPXS table can be remapped, by adding the below lines to your tables `.ini` file.
+
+ALP 4KP button id's are as follows:
+- Left Flipper: 10
+- Left Nudge: 14
+- Right Flipper: 11
+- Right Nudge: 15
+- DPad Up: 6
+- DPad Down: 3
+- DPad Left: 8
+- DPad Right: 9
+- Front Nudge: 12
+- Start Button: 2
+- AtGames Button: 1
+- Rewind Button: 13
+- A: 
+- X: 12
+- B: 4
+- Y:
+- C: 15
+- Z: 11
+
+To remap an existing button, set the current mapping to 0 then assign the button elsewhere.
+
+For example, to remap the left and right nudge buttons to left and right magnasave you need to unmap the current mapping of `JoyLTiltKey` and `JoyRTiltKey` in order to move the mapping to `JoyLMagnaSave` and `JoyRMagnaSave`.
+
+```
+[Player]
+JoyLTiltKey = 0
+JoyRTiltKey = 0
+JoyLMagnaSave = 14
+JoyRMagnaSave = 15
+```
+
+Below is a full list of joykey settings:
+
+```
+[Player]
+JoyLFlipKey = 
+JoyRFlipKey = 
+JoyStagedLFlipKey = 
+JoyStagedRFlipKey = 
+JoyPlungerKey = 
+JoyAddCreditKey = 
+JoyAddCredit2Key = 
+JoyLMagnaSave = 
+JoyRMagnaSave = 
+JoyStartGameKey = 
+JoyFrameCount = 
+JoyVolumeUp = 
+JoyVolumeDown = 
+JoyLTiltKey = 
+JoyCTiltKey = 
+JoyRTiltKey = 
+JoyMechTiltKey = 
+JoyDebugKey = 
+JoyDebuggerKey = 
+JoyCustom1 = 
+JoyCustom2 =  
+JoyCustom3 =  
+JoyCustom4 =  
+JoyPMBuyIn =  
+JoyPMCoin3 =  
+JoyPMCoin4 =  
+JoyPMCoinDoor = 
+JoyPMCancel = 
+JoyPMDown = 
+JoyPMUp = 
+JoyPMEnter =  
+JoyLockbarKey = 
+JoyTableRecenterKey = 
+JoyTableUpKey = 
+JoyTableDownKey = 
+JoyPauseKey = 
+JoyTweakKey = 
+JoyExitGameKey = 
+```
+
+<br>
+
 # Example full table .ini
 
 The below is an example of all (or most) available fields in a tables .ini file.
@@ -59,46 +141,40 @@ This might not be 100% accurate as changes are being made constantly, but it wil
 ; #######################################################
 ; # Standalone
 [Standalone]
-BackBufferScale = 0.5
 LaunchTable = 
+HighDPI = 0
+BackBufferScale = 0.5
 VPRegPath = 
-# Path to the PinMAME folder. (Default is ~/.pinmame)
-PinMAMEPath = 
-# 0 turns DMD window off, 1 turns DMD window on (Default is 1)
+PinMAMEPath = pinmame/
 PinMAMEWindow = 
-PinMAMEWindowX = 
-PinMAMEWindowY = 
-PinMAMEWindowWidth = 
-PinMAMEWindowHeight = 
-PinMAMEWindowRotation = 
+PinMAMEWindowX = 3840
+PinMAMEWindowY = 0
+PinMAMEWindowWidth = 1200
+PinMAMEWindowHeight = 380
+PinMAMEWindowRotation = 1
 AltSound = 
 AltColor = 
 FlexDMDWindow = 
-FlexDMDWindowX = 
-FlexDMDWindowY = 
-FlexDMDWindowWidth = 
-FlexDMDWindowHeight = 
-FlexDMDWindowRotation = 
-# 0 to show grill (if it exists), 1 to hide grill
+FlexDMDWindowX = 3840
+FlexDMDWindowY = 0
+FlexDMDWindowWidth = 1200
+FlexDMDWindowHeight = 380
+FlexDMDWindowRotation = 1
 B2SHideGrill = 
-# 0 to show extra DMD frame (if it exists), 1 to hide extra DMD frame
-B2SHideB2SDMD = 
-# 0 to show backglass, 1 to hide backglass
+B2SHideB2SDMD = 1
 B2SHideB2SBackglass = 
-
-B2SHideDMD = 
+B2SHideDMD = 1
 B2SDualMode = 
-# 0 to hide all the B2S windows (grill, DMD frame, backglass), 1 to show them according to the other settings
 B2SWindows = 
-B2SBackglassX = 
-B2SBackglassY = 
-B2SBackglassWidth = 
-B2SBackglassHeight = 
+B2SBackglassX = 5040
+B2SBackglassY = 0
+B2SBackglassWidth = 1920
+B2SBackglassHeight = 1080
 B2SBackglassRotation = 
-B2SDMDX = 
-B2SDMDY = 
-B2SDMDWidth = 
-B2SDMDHeight = 
+B2SDMDX = 3840
+B2SDMDY = 0
+B2SDMDWidth = 1920
+B2SDMDHeight = 1200
 B2SDMDRotation = 
 B2SDMDFlipY = 
 B2SPlugins = 
@@ -114,17 +190,17 @@ PUPTopperWindowHeight =
 PUPTopperWindowRotation = 
 PUPBackglassScreen = 
 PUPBackglassWindow = 
-PUPBackglassWindowX = 
-PUPBackglassWindowY = 
-PUPBackglassWindowWidth = 
-PUPBackglassWindowHeight = 
+PUPBackglassWindowX = 5040
+PUPBackglassWindowY = 0
+PUPBackglassWindowWidth = 1920
+PUPBackglassWindowHeight = 1080
 PUPBackglassWindowRotation = 
-PUPDMDScreen = 
+PUPDMDScreen = 0
 PUPDMDWindow = 
-PUPDMDWindowX = 
-PUPDMDWindowY = 
-PUPDMDWindowWidth = 
-PUPDMDWindowHeight = 
+PUPDMDWindowX = 3840
+PUPDMDWindowY = 0
+PUPDMDWindowWidth = 1920
+PUPDMDWindowHeight = 1200
 PUPDMDWindowRotation = 
 PUPPlayfieldScreen = 
 PUPPlayfieldWindow = 
@@ -133,25 +209,24 @@ PUPPlayfieldWindowY =
 PUPPlayfieldWindowWidth = 
 PUPPlayfieldWindowHeight = 
 PUPPlayfieldWindowRotation = 
-PUPFullDMDScreen = 
+PUPFullDMDScreen = 0
 PUPFullDMDWindow = 
-PUPFullDMDWindowX = 
-PUPFullDMDWindowY = 
-PUPFullDMDWindowWidth = 
-PUPFullDMDWindowHeight = 
+PUPFullDMDWindowX = 3840
+PUPFullDMDWindowY = 0
+PUPFullDMDWindowWidth = 1920
+PUPFullDMDWindowHeight = 1080
 PUPFullDMDWindowRotation = 
-DOFPlugin = 
-WindowRenderMode = 
-ZeDMD = 
+DOFPlugin = 0
+WindowRenderer = 1
+WindowRenderMode = 1
+ZeDMD = 0
 ZeDMDDevice = 
 ZeDMDDebug = 
+ZeDMDRGBOrder = 
 ZeDMDBrightness = 
-ZeDMDWiFi = 
-ZeDMDWiFiAddr = 
-Pixelcade = 
+ZeDMDSaveSettings = 
+Pixelcade = 0
 PixelcadeDevice = 
-DumpDMDTxt = 
-DumpDMDRaw = 
 FindDisplays = 
 DMDServer = 
 DMDServerAddr = 
@@ -160,67 +235,17 @@ WebServer =
 WebServerAddr = 
 WebServerPort = 
 WebServerDebug = 
-RenderingModeOverride = 
-; Mobile specific settings
-TableListMode = 
-TableListSort = 
-Haptics = 
-LiveUIOverride = 
-TouchOverlay = 
-TouchInstructions = 
-ResetLogOnPlay = 
-
-; #######################################################
-; # Plugin settings
-
-[Plugin.PinMAME]
-Enable = 
-PinMAMEPath = 
-
-[Plugin.FlexDMD]
-Enable = 
-
-[Plugin.Serum]
-Enable = 
-
-; #######################################################
-; # DMD settings
-
-[DMD]
-DMDFullScreen = 
-; Output mode
-; 0 - Disabled
-; 1 - Embedded in another output
-; 2 - Native system window (maybe a window, exclusive fullscreen, VR headset,...)
-DMDOutput = 
-DMDWndX = 
-DMDWndY = 
-DMDWidth = 
-DMDHeight = 
 
 ; #######################################################
 ; # Player settings
 [Player]
 ; Main audio settings
-;  3D mode
-;   0 - Standard 2 channel (default)
-;   1 - Surround (All effects to rear channels)
-;   2 - Surround (Front is rear of cab)
-;   3 - Surround (Front is front of cab)
-;   4 - 7.1 Surround (Front is rear, back is side, backbox is front)
-;   5 - 7.1 Surround Sound Feedback (SSF) (This exaggerates the positional feel of the playfield sound effects when played in a cabinet with exciter pairs positioned at each end of the cabinet)
-Sound3D = 
-;  Main sound device. Use "VPinballX -listsnd" to get the id's.
+Sound3D = 0
 SoundDevice = 
-;  Optional secondary sound device for backglass. Use "VPinballX -listsnd" to get the id's.
 SoundDeviceBG = 
-;  Play Music
 PlayMusic = 
-;  Music Volume (0 - 100)
 MusicVolume = 
-;  Play Sound Effects
 PlaySound = 
-;  Sound Effects Volume (0 - 100)
 SoundVolume = 
 
 ; Nudge
@@ -237,20 +262,16 @@ PBWAccelGainX =
 PBWAccelGainY = 
 PBWAccelMaxX = 
 PBWAccelMaxY = 
+TiltSensCB = 
+TiltSensValue = 
 EnableNudgeFilter = 
 EnableLegacyNudge = 
 LegacyNudgeStrength = 
-AccelVelocityInput = 
-
-; Tilt plumb
-TiltSensCB = 
-TiltSensValue = 
-TiltInertia = 
 
 ; Plunger
-PlungerAxis = 
+PlungerAxis = 5
 ReversePlungerAxis = 
-DeadZone = 
+DeadZone = 0
 PlungerRetract = 
 
 ; Behavior while playing
@@ -290,12 +311,45 @@ TableDownKey =
 EscapeKey = 
 PauseKey = 
 TweakKey = 
-JoyCustom1Key = 
+; For keyboard codes to use with JoyCustom$Key:
+; https://github.com/vpinball/vpinball/blob/standalone/standalone/README.md#keyboard
+JoyCustom1Key = 28
 JoyCustom2Key = 
 JoyCustom3Key = 
 JoyCustom4Key = 
 
 ; Joystick input mappings
+;
+; ALP 4KP button id's are as follows:
+; Left Flipper: 10
+; Left Nudge: 14
+; Right Flipper: 11
+; Right Nudge: 15
+; DPad Up: 6
+; DPad Down: 3
+; DPad Left: 8
+; DPad Right: 9
+; Front Nudge: 12
+; Start Button: 2
+; AtGames Button: 1
+; Rewind Button: 13
+; A: 
+; X: 12
+; B: 4
+; Y:
+; C: 15
+; Z: 11
+;
+; To remap an existing button, set the current mapping to 0 then assign the button elsewhere.
+;
+; For example, to remap the left and right nudge buttons to left and right magnasave you need
+; to unmap the current mapping of JoyLTiltKey and JoyRTilt key in order to move the mapping
+; to JoyLMagnaSave and JoyRMagnaSave.
+;
+; JoyLTiltKey = 0
+; JoyRTiltKey = 0
+; JoyLMagnaSave = 14
+; JoyRMagnaSave = 15
 JoyLFlipKey = 
 JoyRFlipKey = 
 JoyStagedLFlipKey = 
@@ -306,7 +360,8 @@ JoyAddCredit2Key =
 JoyLMagnaSave = 
 JoyRMagnaSave = 
 JoyStartGameKey = 
-JoyExitGameKey = 
+; Map rewind to JoyExitGameKey
+JoyExitGameKey = 13
 JoyFrameCount = 
 JoyVolumeUp = 
 JoyVolumeDown = 
@@ -316,18 +371,19 @@ JoyRTiltKey =
 JoyMechTiltKey = 
 JoyDebugKey = 
 JoyDebuggerKey = 
-JoyCustom1 = 
-JoyCustom2 = 
-JoyCustom3 = 
-JoyCustom4 = 
-JoyPMBuyIn = 
-JoyPMCoin3 = 
-JoyPMCoin4 = 
+; Map dpadUp to JoyCustom1Key
+JoyCustom1 = 6
+JoyCustom2 =  
+JoyCustom3 =  
+JoyCustom4 =  
+JoyPMBuyIn =  
+JoyPMCoin3 =  
+JoyPMCoin4 =  
 JoyPMCoinDoor = 
 JoyPMCancel = 
 JoyPMDown = 
 JoyPMUp = 
-JoyPMEnter = 
+JoyPMEnter =  
 JoyLockbarKey = 
 JoyTableRecenterKey = 
 JoyTableUpKey = 
@@ -339,120 +395,48 @@ JoyTweakKey =
 RumbleMode = 
 
 ; Video options
-;   Playfield window
-PlayfieldDisplay = 
-PlayfieldFullScreen = 
-PlayfieldWndX = 
-PlayfieldWndY = 
-PlayfieldWidth = 
-PlayfieldHeight = 
-PlayfieldRender10Bit = 
-PlayfieldColorDepth = 
-PlayfieldRefreshRate = 
-;   VR Preview window
-PreviewDisplay = 
-PreviewFullScreen = 
-PreviewWndX = 
-PreviewWndY = 
-PreviewWidth = 
-PreviewHeight = 
-PreviewRender10Bit = 
-PreviewColorDepth = 
-PreviewRefreshRate = 
+Display = 
+FullScreen = 
+WindowPosX = 
+WindowPosY = 
+Width = 
+Height = 
+Render10Bit = 
+ColorDepth = 32
 ; Defines the view mode used when running a table
 ; 0 - Desktop (default)
 ; 1 - Fullscreen: Gives you a top-down view on the playfield. For cabinet use or multi-window on desktop.
 ; 2 - Full Single Screen (FSS): Tries to show the whole machine including backglass if set up by the tabledesigner. Falls back to desktop view.
-BGSet = 
+BGSet = 1
+RefreshRate = 
 ; Sync the frame rate with the refresh rate of your monitor
 ; 0 - None: No synchronization.
 ; 1 - Vertical Sync: Synchronize on video sync which avoids video tearing, but has higher input latency.
 ; 2 - Adaptive Sync: Synchronize on video sync, except for late frames (below target FPS), also has higher input latency.
 ; 3 - Frame Pacing (default): Targets real time simulation with low input- and video-latency (also dynamically adjusts framerate).
-SyncMode = 
-; Maximum frame rate. Will influence input latency unless frame pacing is configured.
-; Defaults to the playfield display refresh rate.
-; Use 0 for unbound frame rate. (also requires setting SyncMode to 0)
-; Will apply a minimum of 24fps.
-MaxFramerate = 
+SyncMode = 0
+MaxFramerate =
 MaxPrerenderedFrames = 
-; Anti-aliasing
-; 0 - Disabled
-; 1 - Fast FXAA
-; 2 - Standard FXAA
-; 3 - Quality FXAA
-; 4 - Fast NFAA
-; 5 - Standard DLLA
-; 6 - Quality SMAA
-FXAA = 
-; Sharpen
-; 0 - Disabled
-; 1 - CAS
-; 2 - Bilateral CAS
-Sharpen = 
+FXAA = 1
+Sharpen = 0
 ScaleFXDMD = 
-; Ambient Occlusion
-; 0 = Enabled
-; 1 = Disabled
-DisableAO = 
-; Ambient Occlusion Settings
-; 0 = Static
-; 1 = Dynamic
-DynamicAO = 
-; Screen Space Reflections
-; 0 - Disable screen space reflections
-; 1 - Enable screen space reflections
-SSRefl = 
-; Playfield Reflection
-; 0 = Disable reflections (default?)
-; 1 = Balls only
-; 2 = Static only
-; 3 = Static and balls
-; 4 = Static and unsynced dynamics
-; 5 = Dynamic
-PFReflection = 
-; Max Texture Dimension
-; 0 - Unlimited (default)
-MaxTexDimension = 
-; Anti-aliasing Supersampling
-; 0.00 to 2.00
+DisableAO = 1
+DynamicAO = 0
+SSRefl = 0
+PFReflection = 0
+MaxTexDimension = 3072
 AAFactor = 
-; MSAA Samples
-; 0 - None
-; 4 - 4 samples
-; 6 - 6 samples
-; 8 - 8 samples
 MSAASamples = 
-DisableDWM = 
+DisableDWM = 1
 UseNVidiaAPI = 
-HDRDisableToneMapper = 
-HDRGlobalExposure = 
-; Bloom Effects
-; 0 - Enabled
-; 1 - Disabled
-ForceBloomOff = 
-; Ball Motion Blur
-; 0 - Enabled
-; 1 - Disabled
-ForceMotionBlurOff = 
-; Anisotropic Texture Filtering
-; 0 - Disabled
-; 1 - Enabled
-ForceAnisotropicFiltering = 
+ForceBloomOff = 1
+ForceAnisotropicFiltering = 0
 CompressTextures = 
-SoftwareVertexProcessing = 
-; BGFX build only
-;   BGFX graphics backend
-;     Valid values are: Noop, Agc, Direct3D11, Direct3D12, Gnm, Metal, Nvn, OpenGLES, OpenGL, Vulkan, Default
-;     Defaults to:
-;       OpenGLES on Android
-;       Metal on Apple devices
-;       Vulkan for everything else
-GfxBackend = 
+SoftwareVertexProcessing = 0
 
 ; Stereo rendering (VR have its own dedicated section)
-Stereo3D = 
-Stereo3DEnabled = 
+Stereo3D = 0
+Stereo3DEnabled = 0
 Stereo3DFake = 
 ; Anaglyph settings
 Stereo3DBrightness = 
@@ -467,17 +451,17 @@ Stereo3DMaxSeparation =
 Stereo3DZPD = 
 
 ; Ball options
-DisableLightingForBalls = 
+DisableLightingForBalls = 1
 BallAntiStretch = 
 OverwriteBallImage = 
 BallImage = 
 DecalImage = 
-BallTrail = 
-BallTrailStrength = 
+BallTrail = 0
+BallTrailStrength = 0.392157
 
 ; Replace table's scene lighting emission scale setup, eventually based on automatic Day/Night computed from geographic position
-OverrideTableEmissionScale = 
-EmissionScale = 
+OverrideTableEmissionScale = 0
+EmissionScale =
 DynamicDayNight = 
 Latitude = 
 Longitude = 
@@ -486,7 +470,7 @@ Longitude =
 NudgeStrength = 
 
 ; Level of detail for ball and ramps
-AlphaRampAccuracy = 
+AlphaRampAccuracy = 10
 
 ; External application capture options
 CaptureExternalDMD = 
@@ -495,7 +479,7 @@ CapturePUP =
 BGSource = 
 
 ; Counters decremented after each run
-NumberOfTimesToShowTouchMessage = 
+NumberOfTimesToShowTouchMessage = 0
 
 ; Show the touch overlay
 TouchOverlay = 
@@ -507,9 +491,9 @@ CacheMode =
 ScreenWidth = 
 ScreenHeight = 
 ScreenInclination = 
-ScreenPlayerX = 
-ScreenPlayerY = 
-ScreenPlayerZ = 
+ScreenPlayerX = 0.000000
+ScreenPlayerY = 0.000000
+ScreenPlayerZ = 70.000000
 BAMHeadTracking = 
 
 ; #######################################################
@@ -544,7 +528,6 @@ FSSScaleZ =
 [TableOverride]
 Difficulty =
 ToneMapper =
-Exposure =
 
 ; Desktop POV
 ViewDTMode =
@@ -564,17 +547,17 @@ ViewDTWindowTop =
 ViewDTWindowBot =
 
 ; Cabinet POV
-ViewCabMode =
-ViewCabScaleX =
-ViewCabScaleY =
-ViewCabScaleZ =
-ViewCabPlayerX =
-ViewCabPlayerY =
-ViewCabPlayerZ =
-ViewCabLookAt =
-ViewCabRotation =
-ViewCabFOV =
-ViewCabLayback =
+ViewCabMode = 0
+ViewCabScaleX = 0.818596
+ViewCabScaleY = 1.037503
+ViewCabScaleZ = 0.904995
+ViewCabPlayerX = -48.500000
+ViewCabPlayerY = -0.000000
+ViewCabPlayerZ = -340.000000
+ViewCabLookAt = 5.000000
+ViewCabRotation = 90.000000
+ViewCabFOV = 42.999908
+ViewCabLayback = 48.000000
 ViewCabHOfs =
 ViewCabVOfs =
 ViewCabWindowTop =
@@ -603,18 +586,13 @@ ViewFSSWindowBot =
 [PlayerVR]
 ; VR device setting
 AskToTurnOn = 
-
-; OpenXR settings
-ResFactor = 
-
-; OpenVR settings
 ScaleToFixedWidth = 
 ScaleAbsolute = 
 ScaleRelative = 
 NearPlane = 
 EyeFBFormat = 
 
-; Table position
+; Table settings
 Slope = 
 Orientation = 
 TableX = 
@@ -973,7 +951,7 @@ ReflectionEnabled =
 GateType = 
 
 [DefaultProps\HitTarget]
-; Phsyics
+; Physics
 Elasticity = 
 ElasticityFalloff = 
 Friction = 
@@ -994,10 +972,6 @@ Orientation =
 Image = 
 HitEvent = 
 HitThreshold = 
-Elasticity = 
-ElasticityFalloff = 
-Friction = 
-Scatter = 
 TargetType = 
 Collidable = 
 DisableLighting = 
@@ -1110,10 +1084,6 @@ Image =
 NormalMap = 
 HitEvent = 
 HitThreshold = 
-Elasticity = 
-ElasticityFalloff = 
-Friction = 
-Scatter = 
 AddBlend = 
 Opacity = 
 Color = 
@@ -1198,10 +1168,8 @@ Elasticity =
 ElasticityFallOff = 
 Friction = 
 Scatter = 
-
 Width = 
 Length = 
-
 TimerEnabled = 
 TimerInterval = 
 HitEvent = 
@@ -1217,10 +1185,6 @@ HeightTop =
 DisplayTexture = 
 SlingshotForce = 
 SlingshotAnimation = 
-Elasticity = 
-ElasticityFallOff = 
-Friction = 
-Scatter = 
 Visible = 
 SideVisible = 
 Collidable = 
@@ -1262,7 +1226,8 @@ ReflectionEnabled =
 ; #######################################################
 ; # Version of tables and application used
 [Version]
-VPinball = 
+VPinball =
+
 
 ```
 

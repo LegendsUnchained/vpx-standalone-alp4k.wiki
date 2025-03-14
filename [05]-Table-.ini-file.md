@@ -1,3 +1,11 @@
+
+**Table of Contents**
+- [Resolution settings](#resolution-settings)
+- [Button mapping settings](#button-mapping-settings)
+- [Example full table .ini](#example-full-table-ini)
+
+<br>
+
 # Resolution settings
 
 The below fields controls the resolution of the table. 

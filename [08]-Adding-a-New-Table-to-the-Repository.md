@@ -18,6 +18,24 @@
 This tutorial is for slightly more advanced users of the VPXs 4KP beta.
 Once you've added a new table to your USB and tested it, this will help you in adding that table to the main repository!
 
+
+The repo has specific naming requirements in order to work with the Legends Unchained Table Manager.
+
+Please ensure your files are named:
+
+| File Name | Required | Description |
+|:---------:|:--------:|:-----------:|
+| launcher.png | :white_check_mark: | The image used by the AtGames Launcher UI |
+| table.yml | :white_check_mark: | Wizard config YAML |
+| backglass.png | :x: | Backglass image to use during loading |
+| dmd.png | :x: | DMD image to use during loading and as a static image for tables without a DMD |
+| launcher.cfg | :x: | Any launcher configs like button labels |
+| nvram.nv | :x: | NVRAM file needed for the table to initialize (should not have high-scores from play) |
+| playfield.png | :x: | Playfield image to use during loading |
+| table.ini | :x: | VPX settings to overried to use the table |
+| table.vbs | :x: | VBS file to use instead of the one built-in to the VPX |
+| VPReg.ini | :x: | Registry emulation file. If high scores are in the file, ensure the following initials are used JSM, CTH, NIX, VPX |
+
 <br>
 
 Git downloads:

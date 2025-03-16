@@ -21,6 +21,13 @@ FXAA = 1
 
 `BackBufferScale` is the field that scales up or down the total resolution displayed. 
 
+- 0.833333 = 3200x1800
+- 0.666666 = 2560x1440
+- 0.500000 = 1920x1080
+- 0.416666 = 1600x900
+- 0.355729 = 1366x768
+- 0.333333 = 1280x720
+
 If left empty, or at 1, it will display in 4K. 0.5 is the default we use for VPX standalone.
 
 Setting this to 0.4 or 0.45 is a really good way to squeeze a couple extra FPS without sacrificing too much on the visuals.

@@ -30,7 +30,7 @@ FXAA = 1
 
 If left empty, or at 1, it will display in 4K. 0.5 is the default we use for VPX standalone.
 
-Setting this to 0.4 or 0.45 is a really good way to squeeze a couple extra FPS without sacrificing too much on the visuals.
+Setting this to one of the above values below 0.5 is a really good way to gain additional FPS.
 
 <br>
 

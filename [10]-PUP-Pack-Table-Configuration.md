@@ -33,4 +33,6 @@ None, this pup is completely created/run from the table script. Problem was the 
 
 Technically you could placed the removed screens on the backglass, but thats get really crowded and kills the performance and after a while you probally run out of resources.  The two most important screens are there (backglass and ultradmd). You probably missing some sounds from the removed screens, but it is what it is.
 
+Small tip for puppacks. I see more people trying to get puppacks to work but if it is a puppack that also need b2s (backglass) for scoring it aint going to work and you waste your time (there are several of these). The problem is that the pupscreen must be an overlay on the b2s with a transparent background (alpha blending) and this is not supported in the current pupscreen implementation in standalone. The end result is a disco screen (causing an epileptic seizure). For instance: Star tours is a much requested table but at the moment it is not going to work because it is a combination
+
 -->

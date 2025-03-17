@@ -171,7 +171,7 @@ DMDRightOffset = 0
 <br>
 <br>
 
-This will make your DMD image start 10 pixels further to the left. 
+This will make your DMD image start 10 pixels further to the right. 
 
 Edit this value until you are happy on your machine!
 

@@ -66,6 +66,8 @@ Keep in mind: A simple puppack you can get mostly running, but the for most pupp
 
 **A puppack will impact the framerate, depending on the complexity it can be from 5 fps to around 15 fps.**
 
+<br>
+
 ### General
 The system is very flexible and has a lot of options and therefore it is complex. If an option or feature is not implemented a message is logged in the table log file. Look for the text "Not implemented" in the log what is not implemented. This will give you an idea how much functionality you are missing and if it worth your time to get it to work.
 

@@ -1,6 +1,9 @@
 
 **Table of Contents**
 - [Resolution settings](#resolution-settings)
+   - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
+   - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
+   - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing)
 - [Button mapping settings](#button-mapping-settings)
 - [Example full table .ini](#example-full-table-ini)
 

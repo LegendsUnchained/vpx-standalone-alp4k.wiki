@@ -115,7 +115,7 @@ WindowRenderMode = 0
 
 First, you will need to edit the VBS file. So if you haven't got one yet for this table - make sure to extract it via the [Extract VBS file tool](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B03%5D-Table-Manager#extract-vbs-file)
 
-Next, open the VBS file, search for ``Table1_Init` (or similar)
+Next, open the VBS file, search for `Table1_Init` (or similar)
 
 And add the line `.hidden = 1` to the list of settings for that tables initialization. 
 

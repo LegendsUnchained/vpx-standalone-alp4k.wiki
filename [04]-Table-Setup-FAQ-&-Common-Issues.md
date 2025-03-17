@@ -150,7 +150,7 @@ _Examples:_
 
 First of all, you need a `Default_VPinballX.ini` in the root of your USB drive.
 
-You can find the default example in the repository, named the same [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/Default_VPinballX.ini).
+You can find the default example in the repository, named the same, [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/Default_VPinballX.ini).
 
 <img width="600" alt="Screenshot 2025-03-17 130122" src="https://github.com/user-attachments/assets/bbbb41fb-7ff4-41c4-a79d-c3cfc4ba42a5" />
 

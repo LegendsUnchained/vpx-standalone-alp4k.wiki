@@ -138,7 +138,7 @@ The `dmd.png` image must be:
 
 Be sure to check the repo folders for a `dmd.png` file you can add to your table!
 
-Examples:
+_Examples:_
 
 ![20250315_205202](https://github.com/user-attachments/assets/ef202cfa-a561-46f3-a400-292db7214389)
 

@@ -161,19 +161,22 @@ Once you have your default ini, add the below lines to the top of the file, dire
 
 ```
 [Standalone]
-DMDLeftOffset = 35
+DMDLeftOffset = 15
 DMDRightOffset = 0
 ```
 
-<img width="800" alt="Screenshot 2025-03-17 164624" src="https://github.com/user-attachments/assets/7fcdd138-104f-43bc-be21-e571fba86085" />
+<img width="800" alt="Screenshot 2025-03-17 172447" src="https://github.com/user-attachments/assets/97211490-c2eb-4475-89b2-cc95e9019324" />
 
 <br>
 <br>
 <br>
 
-This will make your DMD image start 35 pixels further to the right. 
+This will make your DMD image start 15 pixels further to the right. 
 
 Edit this value until you are happy on your machine!
+
+
+<!--
 
 <br>
 
@@ -187,4 +190,5 @@ The left side number will give you your `DMDLeftOffset`, and the right will give
 
 ![dmd_alignment](https://github.com/user-attachments/assets/bae83641-0bab-40ec-b40a-5e3a1a9694d9)
 
+--!>
 <br>

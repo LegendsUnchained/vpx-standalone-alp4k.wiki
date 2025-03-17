@@ -37,7 +37,9 @@ FXAA = 1
 | 0.333333 | 1280x720 | Worst Graphics | Best Performance |
 
 
-If left empty, or at 1, it will display in 4K. 0.5 is the default we use for VPX standalone.
+If set to 1, then tables will display in 4K. 
+
+0.5 is the default we use for VPX standalone.
 
 _Setting this setting, to one of the values above that is below 0.5, is a really good way to gain additional FPS._
 

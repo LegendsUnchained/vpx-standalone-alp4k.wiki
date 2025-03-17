@@ -9,6 +9,7 @@
    - [The DMD lags or doesn't update sometimes or if the table has a PuP-Pack](#the-dmd-lags-or-doesnt-update-sometimes-or-if-the-table-has-a-pup-pack)
 - [DMD](#dmd)
    - [I want to hide the DMD as it is duplicated on the backglass](#i-want-to-hide-the-dmd-as-it-is-duplicated-on-the-backglass)
+   - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)
    
 
 <br>
@@ -120,3 +121,22 @@ Next, open the VBS file, search for `Table1_Init` (or similar)
 And add the line `.hidden = 1` to the list of settings for that tables initialization. 
 
 <img width="843" alt="Screenshot_2025-03-16_at_10 03 26_PM" src="https://github.com/user-attachments/assets/97efcf8f-46eb-404c-b663-7fd6d2dc6204" />
+
+<br>
+<br>
+
+## How to add a custom DMD image to an empty DMD
+
+If your DMD is empty (i.e. the table uses backglass scoring) then you will see the default 'Legends Unchained' logo as the image.
+
+If you would like to replace this with another image, just add a `dmd.png` file to your `external/vpx-table` folder!
+
+The `dmd.png` image must be:
+- Lowercase
+- Ideally an image size of 1920 x 1200
+- Not in a folder, it lives right on the `vpx-table` folder root: `external/vpx-table/dmd.png`
+
+Be sure to check the repo folders for a `dmd.png` file you can add to your table!
+
+<br>
+ 

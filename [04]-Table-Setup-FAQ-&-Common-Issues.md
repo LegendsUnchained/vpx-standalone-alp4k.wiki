@@ -144,3 +144,30 @@ _Examples:_
 
 <br>
  
+## My DMD is cut off on the left side
+
+`DMDLeftOffset` and `DMDRightOffset` can be defined under `[Standalone]` with pixel values.
+
+First of all, you need a `Default_VPinballX.ini` in the root of your USB drive.
+
+You can find the default example in the repository, named the same.
+
+<img width="600" alt="Screenshot 2025-03-17 130122" src="https://github.com/user-attachments/assets/bbbb41fb-7ff4-41c4-a79d-c3cfc4ba42a5" />
+
+<br>
+<br>
+
+Once you have your default ini, add the below lines to the top of the file, directly under `[Standalone]`
+
+```
+DMDLeftOffset = 10
+DMDRightOffset = 0
+```
+
+<img width="355" alt="Screenshot 2025-03-17 130143" src="https://github.com/user-attachments/assets/399baeb8-fbdc-47de-8209-ed5e8bd013d9" />
+
+This will make your DMD image start 10 pixels further to the left. 
+
+Edit this value until you are happy on your machine!
+
+<br>

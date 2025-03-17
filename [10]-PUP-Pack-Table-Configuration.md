@@ -108,7 +108,7 @@ A trigger on a screen which is turned off, is sometimes still played. For instan
 <br>
 
 ### Conflict vbscript/screens file
-Sometimes there is a screens.pup file but the same screens numbers are also created from the script. This gives in standalone a conflict and is handled wrong. The script should overrule the screens.pup. Workaround is the remove the screen definitions from the screens.pup file. 
+Sometimes there is a screens.pup file but the same screens numbers are also created from the script. This gives in standalone a conflict and is handled wrong. The script should overrule the screens.pup. Workaround is to conbine the options from the script in the screens.pup file and remove the script calls. 
 
 <br>
 

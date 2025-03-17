@@ -7,6 +7,9 @@
    - [I want to display the backglass at the appropriate aspect ratio](#i-want-to-display-the-backglass-at-the-appropriate-aspect-ratio)  
    - [Part of my backglass is missing](#part-of-my-backglass-is-missing)  
    - [The DMD lags or doesn't update sometimes or if the table has a PuP-Pack](#the-dmd-lags-or-doesnt-update-sometimes-or-if-the-table-has-a-pup-pack)
+- [DMD](#dmd)
+   - [I want to hide the DMD as it is duplicated on the backglass](#i-want-to-hide-the-dmd-as-it-is-duplicated-on-the-backglass)
+   
 
 <br>
 
@@ -104,3 +107,16 @@ WindowRenderMode = 0
 
 <br>
 
+# DMD
+
+## I want to hide the DMD as it is duplicated on the backglass
+
+**Note: This will not work on every table. If it doesn't work then there's nothing you can do.**
+
+First, you will need to edit the VBS file. So if you haven't got one yet for this table - make sure to extract it via the [Extract VBS file tool](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B03%5D-Table-Manager#extract-vbs-file)
+
+Next, open the VBS file, search for ``Table1_Init` (or similar)
+
+And add the line `.hidden = 1` to the list of settings for that tables initialization. 
+
+<img width="843" alt="Screenshot_2025-03-16_at_10 03 26_PM" src="https://github.com/user-attachments/assets/97efcf8f-46eb-404c-b663-7fd6d2dc6204" />

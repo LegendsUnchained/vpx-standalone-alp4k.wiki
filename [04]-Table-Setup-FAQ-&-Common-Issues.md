@@ -165,7 +165,11 @@ DMDLeftOffset = 10
 DMDRightOffset = 0
 ```
 
-<img width="355" alt="Screenshot 2025-03-17 130143" src="https://github.com/user-attachments/assets/399baeb8-fbdc-47de-8209-ed5e8bd013d9" />
+<img width="800" alt="Screenshot 2025-03-17 130143" src="https://github.com/user-attachments/assets/a55619b4-a646-4f98-95ea-c337c9e92bd5" />
+
+<br>
+<br>
+<br>
 
 This will make your DMD image start 10 pixels further to the left. 
 

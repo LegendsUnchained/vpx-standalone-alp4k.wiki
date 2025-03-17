@@ -10,7 +10,7 @@
 - [DMD](#dmd)
    - [I want to hide the DMD as it is duplicated on the backglass](#i-want-to-hide-the-dmd-as-it-is-duplicated-on-the-backglass)
    - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)
-   
+   - [My DMD is cut off on the left side](#my-dmd-is-cut-off-on-the-left-side)
 
 <br>
 

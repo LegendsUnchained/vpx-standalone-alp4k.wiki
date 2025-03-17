@@ -176,3 +176,15 @@ This will make your DMD image start 10 pixels further to the right.
 Edit this value until you are happy on your machine!
 
 <br>
+
+If you would like to know the exact values to set these settings to, you can download the below image `dmd_alignment.png`
+
+Add this file to a table that doesn't have a DMD (Hardbody, Robocop, Mousin' Around etc), making sure to rename it to exactly `dmd.png`.
+
+Use the line position (not the number text) to find the nearest line to the edge that isn't cutoff.
+
+The left side number will give you your `DMDLeftOffset`, and the right will give you your `DMDRightOffset`
+
+![dmd_alignment](https://github.com/user-attachments/assets/bae83641-0bab-40ec-b40a-5e3a1a9694d9)
+
+<br>

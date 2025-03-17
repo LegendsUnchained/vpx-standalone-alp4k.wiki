@@ -15,6 +15,7 @@
       - [Serum File](#10---serum-file)
       - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
    - [BASS Fix Table](#bass-fix-table)
+   - [Extract VBS File](#extract-vbs-file)
 
 <br>
 
@@ -228,6 +229,14 @@ Once you are happy, you can delete the old renamed file to save USB space.
 
 <img width="419" alt="Screenshot 2025-03-12 163844" src="https://github.com/user-attachments/assets/b6ae2031-72eb-4286-b6c7-c90000e4d0a9" />
 
+
+<br>
+<hr>
+<br>
+
+## Extract VBS File
+
+You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
 
 <br>
 <br>

@@ -165,7 +165,7 @@ DMDLeftOffset = 35
 DMDRightOffset = 0
 ```
 
-<img width="800" alt="Screenshot 2025-03-17 130143" src="https://github.com/user-attachments/assets/a55619b4-a646-4f98-95ea-c337c9e92bd5" />
+<img width="800" alt="Screenshot 2025-03-17 164624" src="https://github.com/user-attachments/assets/7fcdd138-104f-43bc-be21-e571fba86085" />
 
 <br>
 <br>

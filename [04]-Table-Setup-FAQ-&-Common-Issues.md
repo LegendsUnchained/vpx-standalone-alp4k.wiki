@@ -150,7 +150,7 @@ _Examples:_
 
 First of all, you need a `Default_VPinballX.ini` in the root of your USB drive.
 
-You can find the default example in the repository, named the same, [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/Default_VPinballX.ini).
+In the Table Manager, create a new file called `Default_VPinballX.ini` directly in the root of the drive.
 
 <img width="600" alt="Screenshot 2025-03-17 130122" src="https://github.com/user-attachments/assets/bbbb41fb-7ff4-41c4-a79d-c3cfc4ba42a5" />
 
@@ -160,6 +160,7 @@ You can find the default example in the repository, named the same, [here](https
 Once you have your default ini, add the below lines to the top of the file, directly under `[Standalone]`
 
 ```
+[Standalone]
 DMDLeftOffset = 10
 DMDRightOffset = 0
 ```

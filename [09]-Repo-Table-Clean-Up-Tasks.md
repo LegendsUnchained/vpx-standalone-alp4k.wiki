@@ -1,3 +1,27 @@
+**Table of Contents**
+- [Table Preview Image is Broken](#table-preview-image-is-broken)  
+- [How to Create a Table .yml File](#how-to-create-a-table-yml-file)  
+   - [Step 1) Install quickhash](#step-1-install-quickhash)
+   - [Step 2) Find a table in our spreadsheet](#step-2-find-a-table-in-our-spreadsheet)
+   - [Step 3) Open the repo page, and find the table in VPS](#step-3-open-the-repo-page-and-find-the-table-in-vps)
+   - [Step 4) Write the table.yml file](#step-4-write-the-tableyml-file)
+      - [mainNotes](#1---backglassvpsid)
+      - [tableNotes](#2---backglassChecksum) 
+      - [vpxChecksum](#3---backglassNotes)
+      - [vpxVPSId](#4---coloredROMVPSId)
+      - [testers](#5---coloredROMChecksum) 
+      - [tagline](#6---fps) 
+      - [tableVPSId](#7---romVPSId)
+      - [romChecksum](#8---romChecksum)
+      - [romVPSId](#9---tableVPSId)
+      - [fps ](#10---tagline)
+      - [coloredROMChecksum](#11---testers)
+      - [coloredROMVPSId](#12---vpxVPSId) 
+      - [backglassNotes](#13---vpxChecksum)
+      - [backglassChecksum](#14---tableNotes)
+      - [backglassvpsid](#15---mainNotes)
+   - [Step 5) Create the GitHub Release](#step-5-create-the-github-release)
+
 ## Table Preview Image is Broken
 Some tables were added before we had the `/images` folder in the root of the repo, and so their preview images linked to external files that are now not available. 
 
@@ -67,10 +91,17 @@ Clicking it will open up the full details. This is where we are going to get the
 
 In the `vpx-table` folder on your local repo cloned files, add a `table.yml` file.
 
-
 <img width="350" alt="Screenshot 2025-03-19 142804" src="https://github.com/user-attachments/assets/e026f106-df52-4692-a911-b4249599b592" />
 
 <br>
+<br>
+
+Make sure that you have the below line in your `.gitignore`:
+
+```
+!/external/*/table.yml
+```
+
 <br>
 
 Here is an example of every field possible:
@@ -392,6 +423,14 @@ Example:
 mainNotes: "Go to the VPX table download page, and use the download link in the 'About This File' section to get the PupPack. Copy the contents of the music folder from the PupPack into external/vpx-aerosmith/Music/Aerosmith/"
 ```
 
+
+<br>
+<br>
+<br>
+<br>
+
+### Step 5) Create the GitHub Release
+<br>
 
 
 

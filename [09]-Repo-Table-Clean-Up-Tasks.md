@@ -201,12 +201,16 @@ backglassNotes: "Download version 1.01"
 
 ### #4 - coloredROMVPSId:
 
-This is 
+The VPU Id for the colored rom you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
+
+<img width="839" alt="Screenshot 2025-03-19 152708" src="https://github.com/user-attachments/assets/94c0d118-d15e-4073-b432-3bb59b247512" />
+<br>
+<br>
 
 Example:
 
 ```
-coloredROMVPSId: 
+coloredROMVPSId: aIWgsQ7Po0
 ```
 
 <br>
@@ -215,12 +219,12 @@ coloredROMVPSId:
 
 ### #5 - coloredROMChecksum:
 
-This is 
+Take the `.cRZ` file downloaded above (make sure its not zipped), and get its checksum using the same steps as [#2 backglassChecksum](#2---backglassChecksum) 
 
 Example:
 
 ```
-coloredROMChecksum: 
+coloredROMChecksum: 14EBF1B2B346AECDADB8314170535E20
 ```
 
 <br>

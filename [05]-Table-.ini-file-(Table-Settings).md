@@ -5,6 +5,7 @@
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
    - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing)
 - [Button mapping settings](#button-mapping-settings)
+- [Make Table DMD Fullscreen](#make-table-dmd-fullscreen)
 - [Example full table .ini](#example-full-table-ini)
 
 <br>
@@ -144,6 +145,20 @@ JoyTableDownKey =
 JoyPauseKey = 
 JoyTweakKey = 
 JoyExitGameKey = 
+```
+
+<br>
+
+# Make Table DMD Fullscreen
+
+You can edit the size of the DMD screen by using the `FlexDMDWindowWidth` and `FlexDMDWindowHeight` settings.
+
+If you want the DMD to be fullscreen, set the width to `1920` and the height to `1200`. Just a warning though, it will stretch the image.
+
+```
+[Standalone]
+FlexDMDWindowWidth = 1920
+FlexDMDWindowHeight = 1200
 ```
 
 <br>

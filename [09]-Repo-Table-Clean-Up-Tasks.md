@@ -510,7 +510,7 @@ Thats it!
 
 it will take a minute to build all the files it needs. You can see the progress in the `Actions` tab.
 
-To use the release, open the Table Manager, and in the root add a new file called `settings.json` and enter your repo info:
+To use the release, open the Table Manager, and the `external/lu-tablemanager/` folder, add a new file called `settings.json` and enter your repo info:
 
 ```
 {

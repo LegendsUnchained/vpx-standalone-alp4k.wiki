@@ -505,9 +505,19 @@ Just select the previous release! (ignore if its the first release!)
 
 <br>
 <br>
+
+Then hit the `Publish release` button to submit it!
+
+<img width="806" alt="Screenshot 2025-03-19 180914" src="https://github.com/user-attachments/assets/8af41fc2-f066-4ab4-8388-84b561baf1a5" />
+
+
+<br>
+<br>
 <br>
 
 Thats it! 
+
+it will take a minute to build all the files it needs. You can see the progress in the `Actions` tab.
 
 To use the release, open the Table Manager, and in the root add a new file called `settings.json` and enter your repo info:
 

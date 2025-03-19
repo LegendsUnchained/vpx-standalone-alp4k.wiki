@@ -102,17 +102,17 @@ mainNotes:
 | [#2](#2---backglassChecksum) | backglassChecksum | `9342233E172907FB4AA7F21E4E3CE48C` |
 | [#3](#3---backglassNotes) | backglassNotes | `"Download version 1.01"` |
 | [#4](#4---coloredROMVPSId) | coloredROMVPSId | `` |
-| [#5](#---coloredROMChecksum ) | coloredROMChecksum | `` |
-| [#6](#---fps ) | fps | `` | 
-| [#7](#---romVPSId ) | romVPSId | `` |
-| [#8](#---romChecksum ) | romChecksum | `` | 
-| [#9](#---tableVPSId) | tableVPSId | `` | 
-| [#10](#---tagline ) | tagline | `` | 
-| [#11](#---testers ) | testers | `` |
-| [#12](#---vpxVPSId ) | vpxVPSId | `` | 
-| [#13](#---vpxChecksum) | vpxChecksum | `` | 
-| [#14](#---tableNotes ) | tableNotes | `` | 
-| [#15](#---mainNotes ) | mainNotes | `` | 
+| [#5](#5---coloredROMChecksum ) | coloredROMChecksum | `` |
+| [#6](#6---fps ) | fps | `` | 
+| [#7](#7---romVPSId ) | romVPSId | `` |
+| [#8](#8---romChecksum ) | romChecksum | `` | 
+| [#9](#9---tableVPSId) | tableVPSId | `` | 
+| [#10](#10---tagline ) | tagline | `` | 
+| [#11](#11---testers ) | testers | `` |
+| [#12](#12---vpxVPSId ) | vpxVPSId | `` | 
+| [#13](#13---vpxChecksum) | vpxChecksum | `` | 
+| [#14](#14---tableNotes ) | tableNotes | `` | 
+| [#15](#15---mainNotes ) | mainNotes | `` | 
 
 <br>
 <hr>

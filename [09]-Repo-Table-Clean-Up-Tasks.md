@@ -101,19 +101,20 @@ mainNotes:
 | [#1](#1---backglassvpsid) | backglassVPSId | `vpfZXF3x` |
 | [#2](#2---backglassChecksum) | backglassChecksum | `9342233E172907FB4AA7F21E4E3CE48C` |
 | [#3](#3---backglassNotes) | backglassNotes | `"Download version 1.01"` |
-| [#4](#4---coloredROMVPSId) | coloredROMVPSId | `` |
-| [#5](#5---coloredROMChecksum ) | coloredROMChecksum | `` |
-| [#6](#6---fps ) | fps | `` | 
-| [#7](#7---romVPSId ) | romVPSId | `` |
-| [#8](#8---romChecksum ) | romChecksum | `` | 
-| [#9](#9---tableVPSId) | tableVPSId | `` | 
-| [#10](#10---tagline ) | tagline | `` | 
-| [#11](#11---testers ) | testers | `` |
-| [#12](#12---vpxVPSId ) | vpxVPSId | `` | 
-| [#13](#13---vpxChecksum) | vpxChecksum | `` | 
-| [#14](#14---tableNotes ) | tableNotes | `` | 
-| [#15](#15---mainNotes ) | mainNotes | `` | 
+| [#4](#4---coloredROMVPSId) | coloredROMVPSId | `aIWgsQ7Po0` |
+| [#5](#5---coloredROMChecksum ) | coloredROMChecksum | `14EBF1B2B346AECDADB8314170535E20` |
+| [#6](#6---fps ) | fps | `60` | 
+| [#7](#7---romVPSId ) | romVPSId | `GhBaghhT` |
+| [#8](#8---romChecksum ) | romChecksum | `B8E13521877C048CD8F198A3CBA105F8` | 
+| [#9](#9---tableVPSId) | tableVPSId | `P15WeTaO` | 
+| [#10](#10---tagline ) | tagline | `"The following takes place between 6 A.M. and 7 A.M"` | 
+| [#11](#11---testers ) | testers | `- OminousOsie` |
+| [#12](#12---vpxVPSId ) | vpxVPSId | `6T98rAIp` | 
+| [#13](#13---vpxChecksum) | vpxChecksum | `8DC5DDF640BC04608094D9A0EC76FFD5` | 
+| [#14](#14---tableNotes ) | tableNotes | `"Download version 1.02"` | 
+| [#15](#15---mainNotes ) | mainNotes | `"Download the music from the link on the vpx page, and place it in folder 'external/vpx-table/music'"` | 
 
+<br>
 <br>
 <hr>
 
@@ -140,6 +141,7 @@ So we just need to copy the id for that file:
 
 <br>
 <br>
+<br>
 
 Example:
 
@@ -147,6 +149,7 @@ Example:
 backglassVPSId: 4b-T8NNrY_
 ```
 
+<br>
 <br>
 <hr>
 
@@ -179,6 +182,7 @@ backglassChecksum: edc1c8de8f0e9338b81a0798e125c75a
 ```
 
 <br>
+<br>
 <hr>
 
 ### #3 - backglassNotes:
@@ -191,6 +195,7 @@ Example:
 backglassNotes: "Download version 1.01"
 ```
 
+<br>
 <br>
 <hr>
 
@@ -205,6 +210,7 @@ coloredROMVPSId:
 ```
 
 <br>
+<br>
 <hr>
 
 ### #5 - coloredROMChecksum:
@@ -218,18 +224,20 @@ coloredROMChecksum:
 ```
 
 <br>
+<br>
 <hr>
 
 ### #6 - fps:
 
-This is 
+The FPS specified in the repo table readme.
 
 Example:
 
 ```
-fps: 
+fps: 60
 ```
 
+<br>
 <br>
 <hr>
 
@@ -243,6 +251,7 @@ Example:
 romVPSId: 
 ```
 
+<br>
 <br>
 <hr>
 
@@ -258,6 +267,7 @@ romChecksum:
 
 
 <br>
+<br>
 <hr>
 
 ### #9 - tableVPSId:
@@ -271,31 +281,36 @@ tableVPSId:
 ```
 
 <br>
+<br>
 <hr>
 
 ### #10 - tagline:
 
-This is 
+This is the fun line found at the bottom of the repo instructions!
 
 Example:
 
 ```
-tagline: 
+tagline: "Baywatch will be right back!"
 ```
 
+<br>
 <br>
 <hr>
 
 ### #11 - testers:
 
-This is 
+This is an array of beta testers who have got the table added. You can have multiple underneath each other.
 
 Example:
 
 ```
 testers: 
+- OminousOsie
+- Nix
 ```
 
+<br>
 <br>
 <hr>
 
@@ -310,6 +325,7 @@ vpxVPSId:
 ```
 
 <br>
+<br>
 <hr>
 
 ### #13 - vpxChecksum:
@@ -323,29 +339,31 @@ vpxChecksum:
 ```
 
 <br>
+<br>
 <hr>
 
 ### #14 - tableNotes:
 
-This is 
+Use this file to specify the `.vpx` file if there are multiple files or versions in the single download
 
 Example:
 
 ```
-tableNotes: 
+tableNotes: "Download Aerosmith (Original 2021) 1.01.zip"
 ```
 
+<br>
 <br>
 <hr>
 
 ### #15 - mainNotes:
 
-This is 
+Use this to note any additional steps to getting the table running, like adding music etc
 
 Example:
 
 ```
-mainNotes: 
+mainNotes: "Go to the VPX table download page, and use the download link in the 'About This File' section to get the PupPack. Copy the contents of the music folder from the PupPack into external/vpx-aerosmith/Music/Aerosmith/"
 ```
 
 

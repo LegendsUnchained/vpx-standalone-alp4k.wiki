@@ -322,6 +322,8 @@ testers:
 - OminousOsie
 ```
 
+Or multiple like:
+
 ```
 testers: 
 - OminousOsie

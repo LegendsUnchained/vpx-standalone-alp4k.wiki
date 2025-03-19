@@ -131,6 +131,8 @@ Unplug your USB from your PC and now plug it into the 4KP, once mounted, you sho
 
 ### Connecting to the Table Manager 
 
+First things first, on your 4KP go to Settings > Attract Mode and DISABLE the attract mode in-table option. 
+
 Run the `Table Manager` app on your 4KP. After a moment to load, you should see a URL on the screen. An example URL might look something like this: `http://168.1.0.240:9999` 
 
 Keep this app running on your 4KP, and navigate to that URL on your PC/mobile.
@@ -140,6 +142,7 @@ Once the website loads, you will need to log in. You can find the username and p
 You should now be in the Table Manager! 
 
 Troubleshooting:
+- Verify you have completely disabled In-table Attract Mode on your 4KP
 - Make sure the app is still running on your 4KP while you are trying to access the website
 - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL. 
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.

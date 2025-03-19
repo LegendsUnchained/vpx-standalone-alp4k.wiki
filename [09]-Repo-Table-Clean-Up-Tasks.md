@@ -255,7 +255,7 @@ The VPS Id for the rom you are using. If you cannot see this id, you aren't usin
 Example:
 
 ```
-romVPSId: 
+romVPSId: GhBaghhT
 ```
 
 <br>
@@ -315,12 +315,18 @@ tagline: "Baywatch will be right back!"
 
 This is an array of beta testers who have got the table added. You can have multiple underneath each other.
 
-Example:
+Examples:
+
+```
+testers: 
+- OminousOsie
+```
 
 ```
 testers: 
 - OminousOsie
 - Nix
+- Bla1ze
 ```
 
 <br>

@@ -497,15 +497,6 @@ When ready, click the button underneath the text box.
 <br>
 <br>
 
-Almost there! The last setting to change is the `previous tag`. This is automatic, but lets set it to be sure. 
-
-Just select the previous release! (ignore if its the first release!)
-
-<img width="676" alt="Screenshot 2025-03-19 175942" src="https://github.com/user-attachments/assets/e38d7345-cb10-4b9b-a2af-fdc7743a35e5" />
-
-<br>
-<br>
-
 Then hit the `Publish release` button to submit it!
 
 <img width="806" alt="Screenshot 2025-03-19 180914" src="https://github.com/user-attachments/assets/8af41fc2-f066-4ab4-8388-84b561baf1a5" />

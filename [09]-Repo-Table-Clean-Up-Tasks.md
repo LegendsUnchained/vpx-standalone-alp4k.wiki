@@ -432,7 +432,111 @@ mainNotes: "Go to the VPX table download page, and use the download link in the 
 ### Step 5) Create the GitHub Release
 <br>
 
+First of all, we need to make sure your repo has actions enabled.
 
+
+On your repository fork, click settings
+
+<img width="692" alt="Screenshot 2025-03-19 174100" src="https://github.com/user-attachments/assets/89169db6-3504-4c74-90ba-fd83db88a04f" />
+
+<br>
+<br>
+
+Then click on 'Actions' > 'General'
+
+<img width="590" alt="Screenshot 2025-03-19 174424" src="https://github.com/user-attachments/assets/d19404aa-2c24-40b2-a4c4-8c4d2f738d77" />
+
+<br>
+<br>
+
+And ensure that both `Actions permissions` and `Workflow permissions` are set to their 'enabled' state, underlined below:
+
+<img width="663" alt="Screenshot 2025-03-19 174653" src="https://github.com/user-attachments/assets/c587a5c2-ea47-445b-9b3b-94c2b3efd60a" />
+
+<br>
+
+<img width="656" alt="Screenshot 2025-03-19 174914" src="https://github.com/user-attachments/assets/bb30ccfe-1cf0-4524-92e8-339e1c154a2b" />
+
+<br>
+<br>
+<br>
+
+Once that is sorted, you can go back to your yml files and commit them. Its best to commit these under `main`.
+
+<br>
+
+Once committed, go back to your repo fork and on the right hand side click `Create a new Release` (or `+ (x) Releases` if you've previously made a release)
+
+<img width="1058" alt="Screenshot 2025-03-19 175613" src="https://github.com/user-attachments/assets/01c31742-fa4f-4863-8b1e-6837143cfdb1" />
+
+<br>
+
+<img width="1056" alt="Screenshot 2025-03-19 175749" src="https://github.com/user-attachments/assets/f14bf165-5fc4-42a2-9220-12d5d5626a84" />
+
+<br>
+<br>
+
+Then click `Draft a new release`
+
+<img width="1060" alt="Screenshot 2025-03-19 175843" src="https://github.com/user-attachments/assets/31b3e5ee-2bcb-47b9-8d17-7067a3da5640" />
+
+<br>
+<br>
+
+On this page, we need to give the release a name. Click the `create tag` button, and in the text box enter a name. Something like `something-n`, so that you can increment the number each release. I called mine `wizard-testing-n`
+
+<img width="620" alt="Screenshot 2025-03-19 175902" src="https://github.com/user-attachments/assets/faaa96c0-a3e3-41f9-bff4-f4b8fee85f45" />
+
+<br>
+
+When ready, click the button underneath the text box.
+
+<img width="358" alt="Screenshot 2025-03-19 175920" src="https://github.com/user-attachments/assets/1eac6418-89c2-43b4-aeab-30389f1d6105" />
+
+
+<br>
+<br>
+
+Almost there! The last setting to change is the `previous tag`. This is automatic, but lets set it to be sure. 
+
+Just select the previous release! (ignore if its the first release!)
+
+<img width="676" alt="Screenshot 2025-03-19 175942" src="https://github.com/user-attachments/assets/e38d7345-cb10-4b9b-a2af-fdc7743a35e5" />
+
+<br>
+<br>
+<br>
+
+Thats it! 
+
+To use the release, open the Table Manager, and in the root add a new file called `settings.json` and enter your repo info:
+
+```
+{
+  "configrepo": "n-i-x/vpx-standalone-alp4k"
+}
+```
+
+so for me, its:
+
+```
+{
+  "configrepo": "TheOminousOsie/vpx-standalone-alp4k"
+}
+```
+
+You can see that name in `Your Profile`, its the same name you sent to the Legends Unchained bot, and its the name in the repo fork url!
+
+<br>
+<br>
+<br>
+
+<hr>
+
+[Back to the top](#table-preview-image-is-broken) 
+
+<br>
+<br>
 
 
 

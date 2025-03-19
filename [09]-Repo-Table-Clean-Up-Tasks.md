@@ -201,7 +201,7 @@ backglassNotes: "Download version 1.01"
 
 ### #4 - coloredROMVPSId:
 
-The VPU Id for the colored rom you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
+The VPS Id for the colored rom you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
 
 <img width="839" alt="Screenshot 2025-03-19 152708" src="https://github.com/user-attachments/assets/94c0d118-d15e-4073-b432-3bb59b247512" />
 <br>
@@ -247,8 +247,11 @@ fps: 60
 
 ### #7 - romVPSId:
 
-This is 
+The VPS Id for the rom you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
 
+<img width="851" alt="Screenshot 2025-03-19 153054" src="https://github.com/user-attachments/assets/3b2d6f59-e854-456d-80c7-3ed2abbce462" />
+<br>
+<br>
 Example:
 
 ```
@@ -257,16 +260,17 @@ romVPSId:
 
 <br>
 <br>
+
 <hr>
 
 ### #8 - romChecksum:
 
-This is 
+Take the rom `.zip` file downloaded above, and get its checksum using the same steps as [#2 backglassChecksum](#2---backglassChecksum) 
 
 Example:
 
 ```
-romChecksum: 
+romChecksum: B8E13521877C048CD8F198A3CBA105F8
 ```
 
 
@@ -276,12 +280,17 @@ romChecksum:
 
 ### #9 - tableVPSId:
 
-This is 
+This value does not relate to a file, but rather the whole table in VPS. This is the id of the table itself in VPS.
+
+<img width="850" alt="Screenshot 2025-03-19 153224" src="https://github.com/user-attachments/assets/c0912025-c6c1-480f-a186-43ff05fd358b" />
+
+<br>
+<br>
 
 Example:
 
 ```
-tableVPSId: 
+tableVPSId: P15WeTaO
 ```
 
 <br>
@@ -320,26 +329,31 @@ testers:
 
 ### #12 - vpxVPSId:
 
-This is 
+The VPS Id for the `.vpx` you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
+
+<img width="860" alt="Screenshot 2025-03-19 153357" src="https://github.com/user-attachments/assets/e507064a-b3d6-42e4-ade4-e96b3e5b98f3" />
+<br>
+<br>
 
 Example:
 
 ```
-vpxVPSId: 
+vpxVPSId: 6T98rAIp
 ```
 
 <br>
 <br>
 <hr>
 
+
 ### #13 - vpxChecksum:
 
-This is 
+Take the `.vpx` file downloaded above (make sure its not zipped), and get its checksum using the same steps as [#2 backglassChecksum](#2---backglassChecksum) 
 
 Example:
 
 ```
-vpxChecksum: 
+vpxChecksum: 8DC5DDF640BC04608094D9A0EC76FFD5
 ```
 
 <br>

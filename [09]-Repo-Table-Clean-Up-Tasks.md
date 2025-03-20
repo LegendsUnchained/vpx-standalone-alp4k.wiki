@@ -5,21 +5,21 @@
    - [Step 2) Find a table in our spreadsheet](#step-2-find-a-table-in-our-spreadsheet)
    - [Step 3) Open the repo page, and find the table in VPS](#step-3-open-the-repo-page-and-find-the-table-in-vps)
    - [Step 4) Write the table.yml file](#step-4-write-the-tableyml-file)
-      - [mainNotes](#1---backglassvpsid)
-      - [tableNotes](#2---backglassChecksum) 
-      - [vpxChecksum](#3---backglassNotes)
-      - [vpxVPSId](#4---coloredROMVPSId)
-      - [testers](#5---coloredROMChecksum) 
-      - [tagline](#6---fps) 
-      - [tableVPSId](#7---romVPSId)
+      - [backglassvpsid](#1---backglassvpsid)
+      - [backglassChecksum](#2---backglassChecksum) 
+      - [backglassNotes](#3---backglassNotes)
+      - [coloredROMVPSId](#4---coloredROMVPSId)
+      - [coloredROMChecksum](#5---coloredROMChecksum) 
+      - [fps](#6---fps) 
+      - [romVPSId](#7---romVPSId)
       - [romChecksum](#8---romChecksum)
-      - [romVPSId](#9---tableVPSId)
-      - [fps ](#10---tagline)
-      - [coloredROMChecksum](#11---testers)
-      - [coloredROMVPSId](#12---vpxVPSId) 
-      - [backglassNotes](#13---vpxChecksum)
-      - [backglassChecksum](#14---tableNotes)
-      - [backglassvpsid](#15---mainNotes)
+      - [tableVPSId](#9---tableVPSId)
+      - [tagline](#10---tagline)
+      - [testers](#11---testers)
+      - [vpxVPSId](#12---vpxVPSId) 
+      - [vpxChecksum](#13---vpxChecksum)
+      - [tableNotes](#14---tableNotes)
+      - [mainNotes](#15---mainNotes)
    - [Step 5) Create the GitHub Release](#step-5-create-the-github-release)
 
 ## Table Preview Image is Broken
@@ -177,7 +177,7 @@ So we just need to copy the id for that file:
 Example:
 
 ```
-backglassVPSId: 4b-T8NNrY_
+backglassVPSId: "4b-T8NNrY_"
 ```
 
 <br>
@@ -209,7 +209,7 @@ Use the 'Select File' button to select your `.directb2s` file, and the checksum 
 Example:
 
 ```
-backglassChecksum: edc1c8de8f0e9338b81a0798e125c75a
+backglassChecksum: "edc1c8de8f0e9338b81a0798e125c75a"
 ```
 
 <br>
@@ -241,7 +241,7 @@ The VPS Id for the colored rom you are using. If you cannot see this id, you are
 Example:
 
 ```
-coloredROMVPSId: aIWgsQ7Po0
+coloredROMVPSId: "aIWgsQ7Po0"
 ```
 
 <br>
@@ -255,7 +255,7 @@ Take the `.cRZ` file downloaded above (make sure its not zipped), and get its ch
 Example:
 
 ```
-coloredROMChecksum: 14EBF1B2B346AECDADB8314170535E20
+coloredROMChecksum: "14EBF1B2B346AECDADB8314170535E20"
 ```
 
 <br>
@@ -286,7 +286,7 @@ The VPS Id for the rom you are using. If you cannot see this id, you aren't usin
 Example:
 
 ```
-romVPSId: GhBaghhT
+romVPSId: "GhBaghhT"
 ```
 
 <br>
@@ -301,7 +301,7 @@ Take the rom `.zip` file downloaded above, and get its checksum using the same s
 Example:
 
 ```
-romChecksum: B8E13521877C048CD8F198A3CBA105F8
+romChecksum: "B8E13521877C048CD8F198A3CBA105F8"
 ```
 
 
@@ -321,7 +321,7 @@ This value does not relate to a file, but rather the whole table in VPS. This is
 Example:
 
 ```
-tableVPSId: P15WeTaO
+tableVPSId: "P15WeTaO"
 ```
 
 <br>
@@ -350,16 +350,16 @@ Examples:
 
 ```
 testers: 
-- OminousOsie
+- "OminousOsie"
 ```
 
 Or multiple like:
 
 ```
 testers: 
-- OminousOsie
-- Nix
-- Bla1ze
+- "OminousOsie"
+- "Nix"
+- "Bla1ze"
 ```
 
 <br>
@@ -377,7 +377,7 @@ The VPS Id for the `.vpx` you are using. If you cannot see this id, you aren't u
 Example:
 
 ```
-vpxVPSId: 6T98rAIp
+vpxVPSId: "6T98rAIp"
 ```
 
 <br>
@@ -392,7 +392,7 @@ Take the `.vpx` file downloaded above (make sure its not zipped), and get its ch
 Example:
 
 ```
-vpxChecksum: 8DC5DDF640BC04608094D9A0EC76FFD5
+vpxChecksum: "8DC5DDF640BC04608094D9A0EC76FFD5"
 ```
 
 <br>
@@ -415,12 +415,12 @@ tableNotes: "Download Aerosmith (Original 2021) 1.01.zip"
 
 ### #15 - mainNotes:
 
-Use this to note any additional steps to getting the table running, like adding music etc
+Ignore this for now. It can be used to add overall notes, maybe in the future we will use this for extra steps like music
 
 Example:
 
 ```
-mainNotes: "Go to the VPX table download page, and use the download link in the 'About This File' section to get the PupPack. Copy the contents of the music folder from the PupPack into external/vpx-aerosmith/Music/Aerosmith/"
+mainNotes: ""
 ```
 
 

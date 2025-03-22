@@ -451,7 +451,7 @@ Then click on 'Actions' > 'General'
 
 And ensure that both `Actions permissions` and `Workflow permissions` are set to their 'enabled' state, underlined below:
 
-<img width="663" alt="Screenshot 2025-03-19 174653" src="https://github.com/user-attachments/assets/c587a5c2-ea47-445b-9b3b-94c2b3efd60a" />
+<img width="690" alt="Screenshot 2025-03-22 224137" src="https://github.com/user-attachments/assets/12a814d3-1074-4617-85f7-8165ecc8d8a4" />
 
 <br>
 

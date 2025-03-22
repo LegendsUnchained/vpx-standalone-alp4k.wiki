@@ -128,7 +128,9 @@ In the repo, the .vbs files will always be named `table.vbs`. For `vpx-aerosmith
 
 This file also is not required, but if one exists in the repo then you should upload it. 
 
-This may sometimes be referred to as the tables 'POV', because this file sets the table view.
+This file contains all the specific table settings. It can have button mapping, resolution changes, POV settings, brightness settings.
+
+This may sometimes be referred to as the tables 'POV', because this file stores all the table settings for the point-of-view.
 
 In the repo, the .ini files will always be named `table.ini`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.ini` 
 

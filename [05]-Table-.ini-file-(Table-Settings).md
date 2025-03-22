@@ -4,6 +4,7 @@
    - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
    - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing)
+- [Brightness](#Brightness)
 - [Button mapping settings](#button-mapping-settings)
 - [Make Table DMD Fullscreen](#make-table-dmd-fullscreen)
 - [Example full table .ini](#example-full-table-ini)
@@ -64,6 +65,18 @@ _Setting this setting, to one of the values above that is below 0.5, is a really
 - 6 - Quality SMAA
 
 Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So make sure to double check which setting is the fastest on the table you are testing.
+
+<br>
+
+# Brightness
+
+```
+[Player]
+OverrideTableEmissionScale = 1
+EmissionScale = 0.5
+```
+
+First is the flag that says to override the brightness, the second is the brightness 0 to 1
 
 <br>
 

@@ -87,6 +87,7 @@ You can swap the button mapping for the AtGames button to `JoyAddCredit2Key` to 
 
 ```
 [Player]
+JoyAddCreditKey = 
 JoyAddCredit2Key = 1
 ```
 

@@ -5,6 +5,7 @@
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
    - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing)
 - [Brightness](#Brightness)
+- [Set coin button to multiple coins](#set-coin-button-to-multiple-coins)
 - [Button mapping settings](#button-mapping-settings)
 - [Make Table DMD Fullscreen](#make-table-dmd-fullscreen)
 - [Example full table .ini](#example-full-table-ini)
@@ -74,6 +75,19 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 [Player]
 OverrideTableEmissionScale = 1
 EmissionScale = 0.5
+```
+
+First is the flag that says to override the brightness, the second is the brightness 0 to 1
+
+<br>
+
+# Set coin button to multiple coins
+
+You can swap the button mapping for the AtGames button to `JoyAddCredit2Key` to have multiple coins be added through one button push.
+
+```
+[Player]
+JoyAddCredit2Key = 1
 ```
 
 First is the flag that says to override the brightness, the second is the brightness 0 to 1

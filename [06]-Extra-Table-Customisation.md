@@ -75,3 +75,5 @@ The `dmd.png` image must be:
 - Not in a folder, it lives right on the `vpx-table` folder root: `external/vpx-table/dmd.png`
 
 Be sure to check the repo folders for a `dmd.png` file you can add to your table!
+
+<img width="800" src="https://github.com/user-attachments/assets/cbbe481e-634e-45d5-9433-b08491c611cf" />

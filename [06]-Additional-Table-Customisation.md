@@ -1,1 +1,62 @@
-Test
+
+
+# DMD Customisation
+
+<br>
+
+## Colour DMD
+
+
+### Full Colour ROM / Serum Files
+
+VPXS currently is only compatible with 'Serum' colour ROM files.
+
+All the serum files can be found here: [VP Universe - Serums](https://vpuniverse.com/files/category/173-serum-dmd-colorizations/)
+
+If you are adding a table via the Table Manager, their will be a input for 'Serum'.
+
+If you are adding a serum file to a table that you already have installed on your USB:
+
+1) Open Table Manager
+2) Browse to the `vpx-table` folder via the 'USB Root' tab.
+3) In the `pinmame` folder, add or navigate to a folder called `altcolor`
+4) In the `altcolor` folder, add a folder with the same name as your rom. You can find the rom name via `external/vpx-table/pinmame/roms`
+5) In the folder that has the same name as the rom, add your `.cRZ` file. This should also have the same name as the rom.
+
+An example on the 'Creature From The Black Lagoon' table: `external/vpx-24/pinmame/altcolor/cftbl_l4/cftbl_l4.cRZ`
+
+<img width="600" src="https://github.com/user-attachments/assets/838909fb-62da-4bea-bad4-f559f56e5ad5"/>
+
+
+<br>
+<br>
+<br>
+
+### Change the Colour from Orange
+
+The default orange on standard ROM games can be updated via a config file!
+
+If you installed your table via the wizard, you should already have the coloured dmd.
+
+If you manually installed the table, then you can update your ROM colour by going to:
+
+`external/vpx-table/pinmame/ini/romname.ini`
+
+And in that file, update the `dmd_red`, `dmd_green`, and `dmd_blue` colours. Each of these RGB can be a value between 0-255.
+
+An example is Godzilla, in the file `external/vpx-godzilla/pinmame/ini/godzilla.ini` I have changed the RGB to green:
+
+```
+[settings]
+cheat=0
+sound=1
+dmd_red=7
+dmd_green=168
+dmd_blue=36
+```
+
+Which then looks like this:
+
+<img width="600" src="https://github.com/user-attachments/assets/4e30ec53-5054-4c5a-b66f-a1f7ddf047e0"/>
+
+

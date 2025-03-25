@@ -96,5 +96,26 @@ Be sure to check the repo folders for a `dmd.png` file you can add to your table
 
 You can change the button labels that appear during the tables loading screen via a file!
 
+All you need to do is add a `launcher.cfg` file to the root of your `vpx-table` folder.
+
+The `launcher.cfg` file looks like this:
+
+```
+[buttonLabels]
+dpadUp = "Up"
+dpadDown = "Down"
+dpadLeft = "Left"
+dpadRight = "Right"
+leftFlipper = "Left Flipper"
+rightFlipper = "Right Flipper"
+leftNudge = "Left Nudge"
+rightNudge = "Right Nudge"
+nudge = "Nudge"
+start = "Start"
+menu = "Menu"
+```
+
+So for deadpool, we added a `launcher.cfg` file to `external/vpx-deadpool`, and edited it like so:
+
 <img height="500" src="https://github.com/user-attachments/assets/bf8a5408-be52-4013-85fd-eebf2c0bb98a" />
 

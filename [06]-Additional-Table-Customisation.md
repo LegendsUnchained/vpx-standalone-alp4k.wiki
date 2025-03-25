@@ -59,4 +59,19 @@ Which then looks like this:
 
 <img width="600" src="https://github.com/user-attachments/assets/4e30ec53-5054-4c5a-b66f-a1f7ddf047e0"/>
 
+<br>
+<br>
+<br>
 
+### How to add a custom DMD image to an empty DMD
+
+If your DMD is empty (i.e. the table uses backglass scoring) then you will see the default 'Legends Unchained' logo as the image.
+
+If you would like to replace this with another image, just add a `dmd.png` file to your `external/vpx-table` folder!
+
+The `dmd.png` image must be:
+- Lowercase
+- Ideally an image size of 1920 x 1200
+- Not in a folder, it lives right on the `vpx-table` folder root: `external/vpx-table/dmd.png`
+
+Be sure to check the repo folders for a `dmd.png` file you can add to your table!

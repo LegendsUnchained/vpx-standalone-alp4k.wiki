@@ -77,10 +77,10 @@ If your DMD is empty (i.e. the table uses backglass scoring) then you will see t
 
 If you would like to replace this with another image, just add a `dmd.png` file to your `external/vpx-table` folder!
 
-The `dmd.png` image must be:
-- Lowercase
-- Ideally an image size of 1920 x 1200
-- Not in a folder, it lives right on the `vpx-table` folder root: `external/vpx-table/dmd.png`
+The `dmd.png` image must:
+- Be lowercase
+- An Image size of 1920 x 1200
+- Live right on the `vpx-table` folder root: `external/vpx-table/dmd.png`
 
 Be sure to check the repo folders for a `dmd.png` file you can add to your table!
 

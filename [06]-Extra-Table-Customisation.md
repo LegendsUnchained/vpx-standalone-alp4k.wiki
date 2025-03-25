@@ -4,6 +4,8 @@
       - [Full Colour ROM / Serum Files](#full-colour-rom--serum-files)
       - [Change the Colour from Orange](#change-the-colour-from-orange)
    - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)  
+- [Loading Screen](#loading-screen)  
+   - [Button Labels](#button-labels)  
 
 <br>
 
@@ -83,3 +85,16 @@ The `dmd.png` image must be:
 Be sure to check the repo folders for a `dmd.png` file you can add to your table!
 
 <img width="800" src="https://github.com/user-attachments/assets/cbbe481e-634e-45d5-9433-b08491c611cf" />
+
+<br>
+<br>
+<br>
+
+# Loading Screen
+
+## Button Labels
+
+You can change the button labels that appear during the tables loading screen via a file!
+
+<img height="500" src="https://github.com/user-attachments/assets/bf8a5408-be52-4013-85fd-eebf2c0bb98a" />
+

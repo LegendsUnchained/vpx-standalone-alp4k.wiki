@@ -45,6 +45,8 @@ Spreadsheet:
 This tutorial is for slightly more advanced users of the VPXS 4KP beta, this one goes through branching - so that you can add multiple tables at once!
 
 <br>
+<br>
+<br>
 
 # Text Guides
 

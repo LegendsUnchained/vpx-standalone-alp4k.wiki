@@ -2,7 +2,6 @@
 
 # DMD Customisation
 
-<br>
 
 ## Colour DMD
 

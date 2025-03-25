@@ -22,6 +22,8 @@
       - [mainNotes](#15---mainNotes)
    - [Step 5) Create the GitHub Release](#step-5-create-the-github-release)
 
+<br>
+
 ## Table Preview Image is Broken
 Some tables were added before we had the `/images` folder in the root of the repo, and so their preview images linked to external files that are now not available. 
 

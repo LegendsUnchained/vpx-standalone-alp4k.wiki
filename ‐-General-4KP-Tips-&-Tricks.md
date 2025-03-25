@@ -1,3 +1,8 @@
+**Table of Contents**
+- [I don't want my 4KP to update](#i-dont-want-my-4kp-to-update)  
+- [I get glare from my blackglass](#i-get-glare-from-my-blackglass)  
+
+<br>
 
 ## I don't want my 4KP to update 
 

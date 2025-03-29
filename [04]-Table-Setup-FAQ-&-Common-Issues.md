@@ -94,6 +94,8 @@ The last 2 lines are 100% required
 
 <br>
 
+# DMD
+
 ## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
 
 For the DMD try turning backglass threading off. It may impact performance, but can improve stability.
@@ -107,8 +109,6 @@ WindowRenderMode = 0
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/JP's%20Metallica%20Pro%20(Stern%202013).ini#L2)
 
 <br>
-
-# DMD
 
 ## I want to hide the DMD as it is duplicated on the backglass
 

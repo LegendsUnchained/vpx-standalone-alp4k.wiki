@@ -8,7 +8,7 @@
 - [My table is missing sounds or I see BASS errors in the vpinball.log file](#my-table-is-missing-sounds-or-i-see-bass-errors-in-the-vpinballlog-file)
    - [Table Manager](#table-manager)
    - [Windows](#windows)
-- [The Volume on my table is too low](#the-volume-on-my-table-is-too-low)
+- [The Volume on my table is too low / high](#the-volume-on-my-table-is-too-low)
 
 <br>
 

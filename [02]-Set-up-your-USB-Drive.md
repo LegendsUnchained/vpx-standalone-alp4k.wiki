@@ -20,7 +20,7 @@
 # Video Guides
 
 ## Setting up my USB - Start to Finish
-<i>Note: Some of the information in this video is out of date. Things move quickly around here. Do not download the repo as a zip and add it to your USB. Skip to adding Table Manager. </i> 
+<i>Note: Some of the information in this video is out of date. Things move quickly around here. Do not download the repo as a zip and add it to your USB. Skip to adding Table Manager. </i></br>
 <img src="https://i.ytimg.com/vi/w0v87rA1UD0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBnKUjVe3enNqcOqpANW2Yy_0MDfg" width="400" />
 [YouTube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
 

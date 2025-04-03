@@ -20,9 +20,8 @@
 # Video Guides
 
 ## Setting up my USB - Start to Finish
-
+<i>Note: Some of the information in this video is out of date. Things move quickly around here. Do not download the repo as a zip and add it to your USB. Skip to adding Table Manager. </i> 
 <img src="https://i.ytimg.com/vi/w0v87rA1UD0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBnKUjVe3enNqcOqpANW2Yy_0MDfg" width="400" />
- 
 [YouTube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
 
 Want to set up VPX Standalone on your AtGames Legends Pinball 4K? This guide will walk you through the complete process, updated for the latest version of Legends Unchained. From formatting your drive, to installing Table Manager, to grabbing the latest files — this is everything you need to know to get your machine ready for virtual pinball greatness.

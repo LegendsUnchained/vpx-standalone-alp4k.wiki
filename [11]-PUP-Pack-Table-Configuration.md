@@ -9,7 +9,6 @@
    - [Conflict vbscript/screens file](#conflict-vbscript/screens-file)  
    - [Triggers skip same priority](#triggers-skip-same-priority)  
    - [Label font scaled wrong](#Label-font-scaled-wrong)  
-   - [Label which is an image](#label-which-is-an-image)  
    - [Label animations](#label-animations)  
    - [Screen z-order](#screen-z-order)  
 
@@ -119,15 +118,6 @@ In triggers you have the option SkipSamePrty which means that if the new media h
 
 ### Label font scaled wrong
 Sometimes it works, sometimes it does not. When a text is displayed with LabelSet function on a screen, which has a custom position,width and height, sometimes the font size is wrong. A scaling factor has to be applied. I have not found out yet when it works and when not. Workaround is to apply the font scaling factor (have to calculated by hand) in the script for all the LabelInit calls for this screen.
-
-<br>
-
-### Label which is an image
-At the moment the labelset in standalone only accepts text. But this is not always the case, it can also be an image. For example:
-
-PuPlayer.LabelSet 2,"InfoText","PuPOverlays\\\\info.png",1,"{'mt':2,'color':111111,'width':31,'height':8,'yalign':0,'ypos':0.0,'xpos':50.4 }"
-
-At the moment the image name is displayed and not the image itself. Workaround is to remove the image name from the call to remove the text, but off course you are missing the image.
 
 <br>
 

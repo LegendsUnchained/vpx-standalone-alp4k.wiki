@@ -33,7 +33,7 @@ What This Video Covers:
 - Formatting your flash drive to exFAT (required for everything to work smoothly)
 - Downloading the latest Legends Unchained files from GitHub (SKIP THIS PART)
 - Getting the newest Table Manager from Mox's Game Room Discord
-- Moving files to the right folders on your drive (SKIP THIS PART)
+- Moving files to the right folders on your drive
 - Launching Table Manager directly from your ALP 4K
 - Logging in and preparing to add your tables
 - Basic troubleshooting tips — including how to apply BASS fixes and upload logs to get help if something goes wrong

@@ -47,8 +47,8 @@ Once there, you can select what object you'd like to update using the top nav me
 
 <br>
 
-<h3>WARNING: If you have a 'Table Manager' update available. UPDATE THAT FIRST!! <br>
-Then close the table manager, restart your 4KP, load table manager back up, and do the other updates.</h3>
+<b>WARNING: If you have a 'Table Manager' update available. UPDATE THAT FIRST!! <br>
+Then close the table manager, restart your 4KP, load table manager back up, and do the other updates.</b>
 
 <br>
 <hr>

@@ -24,16 +24,14 @@
 <img src="https://i.ytimg.com/vi/w0v87rA1UD0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBnKUjVe3enNqcOqpANW2Yy_0MDfg" width="400" /><br>
 [YouTube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
 
-<i>NOTE: Some of the information in this video is out-of-date. Do not download the repo as a zip file and do not add any files to your USB drive other than the Table Manager. Create an empty folder called 'external' on the root of your USB drive and add Table Manager to it as shown in the video. Then use Table Manager to install the other applications.</i><br>
+<i>NOTE: Some information in this video is out-of-date. Do not download the repo as a zip file and do not add any files to your USB drive other than lu-tablemanager. Create an empty folder called 'external' on the root of your USB drive and add lu-tablemanager inside as shown. Then proceed to installing the other applications using Table Manager.</i><br>
 <br>
 Want to set up VPX Standalone on your AtGames Legends Pinball 4K? This guide will walk you through the complete process, updated for the latest version of Legends Unchained. From formatting your drive, to installing Table Manager, to grabbing the latest files — this is everything you need to know to get your machine ready for virtual pinball greatness.<br>
 <br>
 What This Video Covers:
 
 - Formatting your flash drive to exFAT (required for everything to work smoothly)
-- Downloading the latest Legends Unchained files from GitHub (SKIP THIS PART)
 - Getting the newest Table Manager from Mox's Game Room Discord
-- Moving files to the right folders on your drive
 - Launching Table Manager directly from your ALP 4K
 - Logging in and preparing to add your tables
 - Basic troubleshooting tips — including how to apply BASS fixes and upload logs to get help if something goes wrong

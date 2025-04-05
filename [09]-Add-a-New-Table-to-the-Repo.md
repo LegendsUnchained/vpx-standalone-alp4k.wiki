@@ -52,8 +52,8 @@ This tutorial is for slightly more advanced users of the VPXS 4KP beta, this one
 
 ## Finding a table image wheel
 
-There is a massive list of pre-made VPX table wheel images that can be found here:
-[Bla1ze - Pre-made GL Wheel images (MEGA)](https://mega.nz/folder/K0x3iBYL#lWAAxZfJ0aA_8PLbIcVIkQ)
+There is a massive list of pre-made VPX table wheel images that can be found here: <br>
+[Bla1ze - Pre-made GL Wheel images (MEGA)](https://mega.nz/folder/K0x3iBYL#lWAAxZfJ0aA_8PLbIcVIkQ) <br>
 [pointdablame - Pre-made GL Wheel images (Google Drive)](https://drive.google.com/drive/u/0/folders/1C4mptmF94NKMvGRwY6Ev48nQWZPV1Sn3)
 
 <br>

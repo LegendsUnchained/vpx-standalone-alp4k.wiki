@@ -37,6 +37,7 @@ Leveraging the 4KP's external applications functionality, and VPX Standalone's a
 ### Can this replace my OTG PC / Buying Native 4KP Tables?
 
 VPXS does not run VPX tables as well as a dedicated gaming PC will. 
+
 VPXS does not run tables as well as the native tables will run.
 
 A lot of tables run great, but the 4KP does not have the power that a gaming PC will have, and VPXS is a new software with its own quirks. 

@@ -41,7 +41,7 @@ VPXS <u>does not</u> run tables as well as the native tables will run.
 
 A lot of tables run great, but the 4KP does not have the power that a gaming PC will have, and VPXS is a new software with its own quirks. 
 
-If you want a perfect full VPX experience, and every table playable and running at 60FPS (max framerate of the 4KP)... VPXS will not be able to replace your full PC.
+If you want a perfect full VPX experience, and every table playable and running at 60FPS (max framerate of the 4KP)... VPXS will not be able to replace your full PC or replace the native tables provided by AtGames.
 
 This project is for those that want to get fun tables added to their 4KP without needing the technical knowledge, or hardware, that setting up a OTG PC VPX requires.  
 

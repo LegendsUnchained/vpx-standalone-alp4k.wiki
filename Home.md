@@ -22,6 +22,7 @@ _The goal of this wiki is to document knowledge ranging from the basics for casu
 VPX Standalone for 4KP (VPXs for short) is a community driven project to get VPX tables running directly on the AtGames Legends 4KP pinball machine, using only a USB drive!
 
 <br>
+<br>
 
 ### How does it work?
 
@@ -30,6 +31,7 @@ Alongside that, recently the VPX developer community has released 'VPX Standalon
 
 Leveraging the 4KP's external applications functionality, and VPX Standalone's ability to run on any device, we have found a way to get a VPX Standalone build running via a USB drive!
 
+<br>
 <br>
 
 ### Can this replace my OTG PC / Buying Native 4KP Tables?
@@ -46,6 +48,7 @@ Running VPXS from USB is really convenient, the Table Manager makes adding table
 
 This is the 'everyman' solution to VPX gameplay on the 4KP.
 
+<br>
 <br>
 
 
@@ -77,7 +80,7 @@ Legends Unchained Table Manager, is a application that runs on the 4KP, that sta
 Table Manager is also developed by us! New features are being added constantly.
 
 
-
+<br>
 <br>
 
 ### What security is in place to protect the VPX community?
@@ -92,6 +95,7 @@ Below are just a few of the ways we are taking security into consideration:
 - Table authors are given credit on every table added to the repository
 
 <br>
+<br>
 
 ### Do I have to pay?
 
@@ -101,4 +105,6 @@ VPX Standalone and the Legends Unchained Launcher are free!
 
 If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
 
+<br>
+<br>
 <br>

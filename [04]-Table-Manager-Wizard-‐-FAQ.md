@@ -27,3 +27,4 @@ The tables added via the wizard will:
 
 ## How do I get to the Wizard?
 
+The Wizard is in the Table Manager. 

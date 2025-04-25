@@ -2,6 +2,8 @@
 **Table of Contents**
 - [Features](#features)
    - [Updates](#updates)
+   - [BASS Fix Table](#bass-fix-table)
+   - [Extract VBS File](#extract-vbs-file)
    - [Add Table - Manual](#add-table---manual)
       - [General Loader Name](#1---general-loader-name) 
       - [General Loader Table Name](#2---general-loader-table-name) 
@@ -14,8 +16,6 @@
       - [NVRAM File](#9---nvram-file)
       - [Serum File](#10---serum-file)
       - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
-   - [BASS Fix Table](#bass-fix-table)
-   - [Extract VBS File](#extract-vbs-file)
 
 <br>
 
@@ -52,7 +52,61 @@ Then close the table manager, restart your 4KP, load table manager back up, and 
 
 <br>
 <hr>
+<br>
 
+## BASS Fix Table
+
+Occasionally, a table will have 'BASS' errors (seen in the vpinball.log file). This wont stop the table from playing, but it does cause sounds to drop out randomly during gameplay.
+
+We have a tool built into the Table Manager that will fix the VPX file of a table to remove BASS errors. 
+
+To do so, open the `external` folder, and select your tables `vpx-table` folder.
+
+Then click on the `.vpx` file, and on the top right there will be a 'fixes' button. 
+
+<img width="443" alt="Screenshot 2025-03-12 163459" src="https://github.com/user-attachments/assets/1c559949-63f7-4d34-919a-3427a999211b" />
+
+<br>
+<br>
+
+<img width="376" alt="Screenshot 2025-03-12 163546" src="https://github.com/user-attachments/assets/22eb34a8-0768-4834-927a-dfc3e35d908c" />
+
+Click on the button and a drop down will appear. Select 'Fix BASS errors' 
+
+<img width="401" alt="Screenshot 2025-03-12 163639" src="https://github.com/user-attachments/assets/a4c3be96-c322-400a-81f2-4737cf5ca68d" />
+
+<br>
+<br>
+
+This will then take a moment. 
+
+<img width="314" alt="Screenshot 2025-03-12 163820" src="https://github.com/user-attachments/assets/e37296e5-68be-4400-afef-873d5855bbec" />
+
+<br>
+
+<img width="311" alt="Screenshot 2025-03-12 163829" src="https://github.com/user-attachments/assets/3b1bcf7d-efac-4b41-bb89-2e5d046cf0f2" />
+
+<br>
+<br>
+
+Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
+You can test the new .vpx file with the old one still in the folder.
+Once you are happy, you can delete the old renamed file to save USB space.
+
+<img width="419" alt="Screenshot 2025-03-12 163844" src="https://github.com/user-attachments/assets/b6ae2031-72eb-4286-b6c7-c90000e4d0a9" />
+
+
+<br>
+<hr>
+<br>
+
+## Extract VBS File
+
+You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
+
+<br>
+<hr>
+<br>
 
 ## Add Table - Manual
 
@@ -192,62 +246,6 @@ Once that is done, click `GO TO TABLE`, and the table manager will navigate to t
 From there, you can add the files/folders you need!
 
 <br>
-<hr>
-<br>
-
-## BASS Fix Table
-
-Occasionally, a table will have 'BASS' errors (seen in the vpinball.log file). This wont stop the table from playing, but it does cause sounds to drop out randomly during gameplay.
-
-We have a tool built into the Table Manager that will fix the VPX file of a table to remove BASS errors. 
-
-To do so, open the `external` folder, and select your tables `vpx-table` folder.
-
-Then click on the `.vpx` file, and on the top right there will be a 'fixes' button. 
-
-<img width="443" alt="Screenshot 2025-03-12 163459" src="https://github.com/user-attachments/assets/1c559949-63f7-4d34-919a-3427a999211b" />
-
-<br>
-<br>
-
-<img width="376" alt="Screenshot 2025-03-12 163546" src="https://github.com/user-attachments/assets/22eb34a8-0768-4834-927a-dfc3e35d908c" />
-
-Click on the button and a drop down will appear. Select 'Fix BASS errors' 
-
-<img width="401" alt="Screenshot 2025-03-12 163639" src="https://github.com/user-attachments/assets/a4c3be96-c322-400a-81f2-4737cf5ca68d" />
-
-<br>
-<br>
-
-This will then take a moment. 
-
-<img width="314" alt="Screenshot 2025-03-12 163820" src="https://github.com/user-attachments/assets/e37296e5-68be-4400-afef-873d5855bbec" />
-
-<br>
-
-<img width="311" alt="Screenshot 2025-03-12 163829" src="https://github.com/user-attachments/assets/3b1bcf7d-efac-4b41-bb89-2e5d046cf0f2" />
-
-<br>
-<br>
-
-Once it is done, you will have 2 .vpx files. The old .vpx file will have been renamed so that it doesn't load. 
-You can test the new .vpx file with the old one still in the folder.
-Once you are happy, you can delete the old renamed file to save USB space.
-
-<img width="419" alt="Screenshot 2025-03-12 163844" src="https://github.com/user-attachments/assets/b6ae2031-72eb-4286-b6c7-c90000e4d0a9" />
-
-
-<br>
-<hr>
-<br>
-
-## Extract VBS File
-
-You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
-
-<br>
-<br>
-
 <hr>
 
 [Back to the top](#features)

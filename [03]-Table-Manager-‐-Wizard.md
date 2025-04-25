@@ -4,9 +4,9 @@
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
 - [How do I install the table?](#how-do-i-install-the-table)
 - [Common Questions:](#common-questions)
-   - [What tables are in the wizard?](#what-tables-are-in-the-wizard)
+   - [What tables are in the Wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
-   - [Why aren't all the tables available in the wizard?](#why-arent-all-the-tables-available-in-the-wizard)
+   - [Why aren't all the tables available in the Wizard?](#why-arent-all-the-tables-available-in-the-wizard)
    - [I have a suggestion / feature request for the Wizard](#i-have-a-suggestion--feature-request-for-the-wizard)
 - [Common Issues:](#common-issues)
    - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
@@ -135,7 +135,7 @@ Please be patient!
 
 <br>
 
-## What tables are in the wizard?
+## What tables are in the Wizard?
 
 You can see a full list of tables available in the wizard on our repo README!
 
@@ -163,7 +163,7 @@ If you want the list, you can find it on the repo's releases page!
 <br>
 <br>
 
-## Why aren't all the tables available in the wizard?
+## Why aren't all the tables available in the Wizard?
 
 To get them added to the wizard requires a lot of effort, from a group of volunteers who do it in their spare time!
 

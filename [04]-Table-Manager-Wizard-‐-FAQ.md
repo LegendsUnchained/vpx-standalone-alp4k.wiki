@@ -1,6 +1,7 @@
 **Table of Contents**
 - [What is the TM (Table Manager) Wizard?](#what-is-the-tm-table-manager-wizard)
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
+- [How do I select a table to install?](#how-do-i-select-a-table-to-install)
 
 <br>
 
@@ -27,4 +28,27 @@ The tables added via the wizard will:
 
 ## How do I get to the Wizard?
 
-The Wizard is in the Table Manager. 
+The Wizard can be found in the Table Manager. 
+
+If you need help getting onto the Table Manager, then review this wiki page: [USB Setup - TM](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive#table-manager).
+
+Once in the TM, select the `Add Table` button on the left hand side nav bar:
+
+<img width="700" alt="img3" src="https://github.com/user-attachments/assets/8f633b02-1409-495e-9cd6-f2dfa6d8225a" />
+
+<br>
+<br>
+
+The Wizard should then appear. If not, select `Wizard` from the top centre tabs:
+
+<img width="700" alt="img4" src="https://github.com/user-attachments/assets/a0192657-5db5-4074-965b-8f7075dfafdc" />
+
+<br>
+<br>
+<br>
+
+## How do I select a table to install?
+
+
+
+

@@ -21,6 +21,8 @@
 
 # Features
 
+<br>
+
 ## Updates
 
 All updates to the launchers, VPXS bundle, and the Table Manager itself, are done through the Table Manager!

@@ -2,6 +2,7 @@
 - [What is the TM (Table Manager) Wizard?](#what-is-the-tm-table-manager-wizard)
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
+- [How do I install the table?](#how-do-i-install-the-table)
 
 <br>
 
@@ -76,5 +77,40 @@ There are multiple ways to select a table to install!
 
 ## How do I install the table?
 
+Once you've selected a table you'd like to install, click the `Continue` button:
+
+<img width="611" alt="img7" src="https://github.com/user-attachments/assets/2a700b6b-9c5f-4bb8-9a79-0a673d3739d3" />
+
+<br>
+<br>
+
+That will take you to the main install page:
+
+<img width="1500" alt="img7" src="https://github.com/user-attachments/assets/411351ed-cc9d-4b27-8975-a41c76539d59" />
+
+<br>
+<br>
+
+1) Download each of the files from the Download Links on the right hand side. <br>
+   _**Note: You will not be able to upload any files on the left hand side without having clicked each of these buttons.**_
+2) Once you have downloaded all the files, unzip the ones that need to be unzipped:
+   - `.vpx` file needs to be *not zipped*
+   - `.directB2S` file needs to be *not zipped*
+   - `ROM FILE` file needs to be ***zipped***
+   - `.c7Z` Serum file needs to be *not zipped*
+   - `PUP FILE` file needs to be ***zipped*** and uploaded whole as downloaded
+3) Upload each file in the inputs on the left hand side of the page
+4) Double check the 'File Check' tick boxes that you've uploaded the correct files! If not, upload the correct one.
+5) If everything was successful then you should see the page like this! If not, re-read the above instructions and any instructions in the `Notes` field on the right hand side of the page
+6) Press `Submit` and wait!
+
+<img width="1500" alt="img7" src="https://github.com/user-attachments/assets/47e0914b-6a4e-4078-b73f-1b4de8088987" />
 
 
+<br>
+<hr>
+
+[Back to the top](#features)
+
+<br>
+<br>

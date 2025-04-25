@@ -3,7 +3,7 @@
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
 - [How do I install the table?](#how-do-i-install-the-table)
-- [Common Questions](#common-questions)
+- [Common Questions:](#common-questions)
    - [What tables are in the wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
    - [Why aren't all the tables available in the wizard?](#why-arent-all-the-tables-available-in-the-wizard)

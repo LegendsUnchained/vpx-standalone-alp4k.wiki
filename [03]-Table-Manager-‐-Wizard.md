@@ -49,6 +49,32 @@ The Wizard should then appear. If not, select `Wizard` from the top centre tabs:
 
 ## How do I select a table to install?
 
+There are multiple ways to select a table to install! 
+
+1) Use the left and right arrows to scroll through the list. This is a great way to browse as you get to see all the table images and information!
+
+<img width="700" alt="img5" src="https://github.com/user-attachments/assets/24f5abf5-9783-42d1-a818-b5a0217f2956" />
+
+<br>
+<br>
+
+2) Use the dropdown by clicking on the table name bar, from here you can scroll and select a table!
+
+<img width="700" alt="img6" src="https://github.com/user-attachments/assets/9b1dd4f8-4364-4c70-b25d-1f301cb70957" />
+
+<br>
+<br>
+
+3) Search by typing! Click on the table name bar and start typing to search the table list
+
+<img width="700" alt="img7" src="https://github.com/user-attachments/assets/6594cc9d-3ae3-45c4-8fa4-a84e5ad0c585" />
+
+
+<br>
+<br>
+<br>
+
+## How do I install the table?
 
 
 

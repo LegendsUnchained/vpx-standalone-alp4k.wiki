@@ -49,7 +49,6 @@ Once there, you can select what object you'd like to update using the top nav me
 Then close the table manager, restart your 4KP, load table manager back up, and do the other updates.</b>
 
 <br>
-<hr>
 <br>
 
 ## BASS Fix Table
@@ -93,9 +92,9 @@ Once you are happy, you can delete the old renamed file to save USB space.
 
 <img width="419" alt="Screenshot 2025-03-12 163844" src="https://github.com/user-attachments/assets/b6ae2031-72eb-4286-b6c7-c90000e4d0a9" />
 
-
 <br>
-<hr>
+<br>
+<br>
 <br>
 
 ## Extract VBS File
@@ -103,7 +102,8 @@ Once you are happy, you can delete the old renamed file to save USB space.
 You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
 
 <br>
-<hr>
+<br>
+<br>
 <br>
 
 ## Add Table - Manual

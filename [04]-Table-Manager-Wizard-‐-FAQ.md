@@ -9,7 +9,7 @@
 The TM Wizard is a tool we've built, that let's you add VPXS tables to your USB in the easiest way possible!
 
 The tables added via the wizard will:
-- Require minimal input from you to install. We only need the files we can't host: `.vpx`, `.directB2S`, `rom`, `.c7z`
+- Require minimal input from you to install. We only need the files we can't host: `.vpx`, `.directB2S`, `rom`, `.c7Z`
 - Contain all table bug fixes/updates
 - Be fully optimised, no table will be added that doesn't run well.
 - Have full art packages, customer launcher images, custom DMD images etc.

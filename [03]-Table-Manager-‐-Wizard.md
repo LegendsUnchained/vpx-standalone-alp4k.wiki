@@ -216,6 +216,9 @@ The TM is a website that relies heavily on JavaScript, which means that the cach
 
 If there are new features and you aren't seeing them, then you likely need to reset your browser cache.
 
+Most browsers will clear your cache by simply holding `shift` and then pushing `F5` 
+
+If you need further help:
 - Google Chrome: [How to clear your cache](https://support.google.com/accounts/answer/32050?hl=en&co=GENIE.Platform%3DDesktop)
 - Firefox: [How to clear your cache](https://support.mozilla.org/en-US/kb/how-clear-firefox-cache)
 - Edge: [How to clear your cache](https://support.microsoft.com/en-gb/microsoft-edge/view-and-delete-browser-history-in-microsoft-edge-00cf7943-a9e1-975a-a33d-ac10ce454ca4)

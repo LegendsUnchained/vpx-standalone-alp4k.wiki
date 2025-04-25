@@ -10,6 +10,7 @@
    - [I have a suggestion / feature request for the Wizard](#i-have-a-suggestion--feature-request-for-the-wizard)
 - [Common Issues:](#common-issues)
    - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
+   - [I already manually installed a table... can I just update it through the Wizard?](#i-already-manually-installed-a-table-can-i-just-update-it-through-the-wizard)
    - [I installed a table through the Wizard but it doesn't work / crashes?](#i-installed-a-table-through-the-wizard-but-it-doesnt-work--crashes)
    - [I updated the Table Manager... but do not see the new Wizard features?](#i-updated-the-table-manager-but-do-not-see-the-new-wizard-features)
 
@@ -208,6 +209,18 @@ For example:
 
 <br>
 <br>
+
+## I already manually installed a table... can I just update it through the Wizard?
+
+No, you cannot currently update an existing table using the Wizard
+
+**_That feature is planned, and will eventually exist. Please be patient in the meantime_**
+
+To get all the features / improvements from the wizard, then please delete the existing folder in `USB Root > External` and reinstall using the Wizard!
+
+<br>
+<br>
+
 
 ## I installed a table through the Wizard but it doesn't work / crashes?
 

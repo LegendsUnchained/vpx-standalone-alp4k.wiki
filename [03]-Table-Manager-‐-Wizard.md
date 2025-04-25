@@ -148,6 +148,7 @@ You can see a full list of tables available in the wizard on our repo README!
 
 <br>
 <br>
+<br>
 
 ## What were the recently added / updated tables?
 
@@ -160,6 +161,7 @@ If you want the list, you can find it on the repo's releases page!
 <img width="700" alt="Screenshot 2025-04-25 134100" src="https://github.com/user-attachments/assets/bd4bb87b-9aa9-45b2-b6ee-90139e0f89ff" />
 
 
+<br>
 <br>
 <br>
 

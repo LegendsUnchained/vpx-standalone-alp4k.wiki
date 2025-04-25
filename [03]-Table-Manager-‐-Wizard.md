@@ -19,7 +19,7 @@
 
 ## What is the TM (Table Manager) Wizard?
 
-The TM Wizard is a tool we've built, that let's you add VPXS tables to your USB in the easiest way possible!
+The TM Wizard is a tool that let's you add VPXS tables to your USB in the easiest way possible!
 
 The tables added via the wizard will:
 - Require minimal input from you to install. We only need the files we can't host: `.vpx`, `.directB2S`, `rom.zip`, `.c7Z`
@@ -211,7 +211,7 @@ Non-Wizard tables will not be blocked in any way.
 
 ## Why doesn't this table appear in my Wizard Dropdown?
 
-The wizard checks what tables you already have installed. 
+The wizard checks what tables you already have installed and those do not appear in the dropdown menu. 
 
 For example:
 1) I am trying to install `Baywatch`, but it's not in my wizard table selection list...
@@ -253,7 +253,7 @@ If the table still do not work, then please raise a support ticket in the `💬 
 
 ## I updated the Table Manager... but do not see the new Wizard features?
 
-The TM is a website that relies heavily on JavaScript, which means that the cache effects it a lot!
+The TM is a website that relies heavily on JavaScript, which means that the cache affects it a lot!
 
 If there are new features and you aren't seeing them, then you likely need to reset your browser cache.
 

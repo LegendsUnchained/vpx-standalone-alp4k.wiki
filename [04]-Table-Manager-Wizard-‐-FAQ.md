@@ -34,7 +34,7 @@ If you need help getting onto the Table Manager, then review this wiki page: [US
 
 Once in the TM, select the `Add Table` button on the left hand side nav bar:
 
-<img width="700" alt="img3" src="https://github.com/user-attachments/assets/8f633b02-1409-495e-9cd6-f2dfa6d8225a" />
+<img width="700" alt="img3" src="https://github.com/user-attachments/assets/2cc16ba7-3767-4f12-bc75-a3ccdbc23965" />
 
 <br>
 <br>

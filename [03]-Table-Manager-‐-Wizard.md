@@ -7,6 +7,8 @@
    - [What tables are in the wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
    - [Why aren't all the tables available in the wizard?](#why-arent-all-the-tables-available-in-the-wizard)
+- [Common Issues:](#common-issues)
+   - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
 
 <br>
 
@@ -168,11 +170,30 @@ We will likely never have *all* repo tables in the wizard, but rather, the best 
 
 If there is a table you'd really like added, let us know in the discord!
 
+<br>
+<br>
+<br>
+<hr>
+<br>
+
+# Common Issues
+
+<br>
+
+## Why doesn't this table appear in my Wizard Dropdown?
+
+The wizard checks what tables you already have installed. 
+
+For example:
+1) I am trying to install `Baywatch`, but it's not in my wizard table selection list...
+2) Likely, I already have a `vpx-baywatch` folder in `USB Root > External`
+3) Delete the `vpx-baywatch` folder
+4) Now you should see `Baywatch` in the wizard!
 
 <br>
 <hr>
 
-[Back to the top](#features)
+[Back to the top](#what-is-the-tm-table-manager-wizard)
 
 <br>
 <br>

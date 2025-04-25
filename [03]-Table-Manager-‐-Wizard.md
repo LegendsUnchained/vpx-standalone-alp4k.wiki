@@ -8,6 +8,7 @@
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
    - [Why aren't all the tables available in the Wizard?](#why-arent-all-the-tables-available-in-the-wizard)
    - [I have a suggestion / feature request for the Wizard](#i-have-a-suggestion--feature-request-for-the-wizard)
+   - [Can you still add tables manually?](#can-you-still-add-tables-manually)
 - [Common Issues:](#common-issues)
    - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
    - [I already manually installed a table... can I just update it through the Wizard?](#i-already-manually-installed-a-table-can-i-just-update-it-through-the-wizard)
@@ -186,6 +187,17 @@ That is great, and we love hearing all feedback / suggestions / feature requests
 But first, we'd kindly ask you to double check it hasn't already been asked using the Discord search bar.
 
 If not, then message us in the `#beta-testers` channel!
+
+<br>
+<br>
+
+## Can you still add tables manually?
+
+Yes! We still have the `Add Table > Manual` tab, and you can freely play any table on the repo via the Manual method!
+
+We would recommend however to install any tables that are available in the Wizard, through the Wizard and not manually!
+
+Non-Wizard tables will not be blocked in any way.
 
 <br>
 <br>

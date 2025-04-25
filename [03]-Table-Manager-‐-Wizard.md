@@ -3,6 +3,10 @@
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
 - [How do I install the table?](#how-do-i-install-the-table)
+- [Common Questions](#common-questions)
+   - [What tables are in the wizard?](#what-tables-are-in-the-wizard)
+   - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
+   - [Why aren't all the tables available in the wizard?](#why-arent-all-the-tables-available-in-the-wizard)
 
 <br>
 
@@ -106,6 +110,63 @@ _**If not, re-read the above instructions and any instructions in the `Notes` fi
 6) Press `Submit` and wait!
 
 <img width="1500" alt="img7" src="https://github.com/user-attachments/assets/47e0914b-6a4e-4078-b73f-1b4de8088987" />
+
+<br>
+<br>
+
+Once you've hit submit, the wizard will install the table - and apply addition fixes, like the BASS fix (if needed) 
+
+Please be patient!
+
+<img width="500" alt="img7" src="https://github.com/user-attachments/assets/f0984bc0-7fc7-4f9c-afcb-f5833464f77a" />
+
+<br>
+<br>
+<br>
+<hr>
+<br>
+
+# Common Questions
+
+<br>
+
+## What tables are in the wizard?
+
+You can see a full list of tables available in the wizard on our repo README!
+
+[Full List of Wizard Tables](https://github.com/LegendsUnchained/vpx-standalone-alp4k?tab=readme-ov-file#wizard-tables)
+
+<br>
+
+<img width="750" alt="Screenshot 2025-04-25 132312" src="https://github.com/user-attachments/assets/9fa5b7da-3d89-4ae2-8c20-7f09f8d6d6b8" />
+
+
+<br>
+<br>
+
+## What were the recently added / updated tables?
+
+All the beta testers will be notified via the Discord server when new tables are added, so be sure to keep an eye out!
+
+If you want the list, you can find it on the repo's releases page!
+
+[Full Wizard Releases](https://github.com/LegendsUnchained/vpx-standalone-alp4k/releases)
+
+<img width="700" alt="Screenshot 2025-04-25 134100" src="https://github.com/user-attachments/assets/bd4bb87b-9aa9-45b2-b6ee-90139e0f89ff" />
+
+
+<br>
+<br>
+
+## Why aren't all the tables available in the wizard?
+
+To get them added to the wizard requires a lot of effort, from a group of volunteers who do it in their spare time!
+
+All tables in the wizard are optimised, and if the table doesn't run well enough we won't add it!
+
+We will likely never have *all* repo tables in the wizard, but rather, the best of the best! 
+
+If there is a table you'd really like added, let us know in the discord!
 
 
 <br>

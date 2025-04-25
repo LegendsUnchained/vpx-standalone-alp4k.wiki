@@ -188,7 +188,12 @@ For example:
 1) I am trying to install `Baywatch`, but it's not in my wizard table selection list...
 2) Likely, I already have a `vpx-baywatch` folder in `USB Root > External`
 3) Delete the `vpx-baywatch` folder
-4) Now you should see `Baywatch` in the wizard!
+4) Now the `Baywatch` table is in the wizard!
+
+<br>
+
+
+
 
 <br>
 <hr>

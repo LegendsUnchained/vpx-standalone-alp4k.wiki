@@ -101,7 +101,8 @@ That will take you to the main install page:
    - `PUP FILE` file needs to be ***zipped*** and uploaded whole as downloaded
 3) Upload each file in the inputs on the left hand side of the page
 4) Double check the 'File Check' tick boxes that you've uploaded the correct files! If not, upload the correct one.
-5) If everything was successful then you should see the page like this! If not, re-read the above instructions and any instructions in the `Notes` field on the right hand side of the page
+5) If everything was successful then you should see the page like the image below! <br>
+_**If not, re-read the above instructions and any instructions in the `Notes` field on the right hand side of the page**_
 6) Press `Submit` and wait!
 
 <img width="1500" alt="img7" src="https://github.com/user-attachments/assets/47e0914b-6a4e-4078-b73f-1b4de8088987" />

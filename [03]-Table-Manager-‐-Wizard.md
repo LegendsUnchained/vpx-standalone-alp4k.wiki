@@ -212,6 +212,10 @@ If the table still do not work, then please raise a support ticket in the `💬 
 
 ## I updated the Table Manager... but do not see the new Wizard features?
 
+The TM is a website that relies heavily on JavaScript, which means that the cache effects it a lot!
+
+If there are new features and you aren't seeing them, then you likely need to reset your browser cache.
+
 
 
 

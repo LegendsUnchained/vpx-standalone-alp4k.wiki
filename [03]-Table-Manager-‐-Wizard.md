@@ -7,6 +7,7 @@
    - [What tables are in the wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
    - [Why aren't all the tables available in the wizard?](#why-arent-all-the-tables-available-in-the-wizard)
+   - [I have a suggestion / feature request for the Wizard](#i-have-a-suggestion--feature-request-for-the-wizard)
 - [Common Issues:](#common-issues)
    - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
    - [I installed a table through the Wizard but it doesn't work / crashes?](#i-installed-a-table-through-the-wizard-but-it-doesnt-work--crashes)
@@ -171,6 +172,17 @@ All tables in the wizard are optimised, and if the table doesn't run well enough
 We will likely never have *all* repo tables in the wizard, but rather, the best of the best! 
 
 If there is a table you'd really like added, let us know in the discord!
+
+<br>
+<br>
+
+## I have a suggestion / feature request for the Wizard
+
+That is great, and we love hearing all feedback / suggestions / feature requests!
+
+But first, we'd kindly ask you to double check it hasn't already been asked using the Discord search bar.
+
+If not, then message us in the `#beta-testers` channel!
 
 <br>
 <br>

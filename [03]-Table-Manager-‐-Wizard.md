@@ -9,6 +9,8 @@
    - [Why aren't all the tables available in the wizard?](#why-arent-all-the-tables-available-in-the-wizard)
 - [Common Issues:](#common-issues)
    - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
+   - [I installed a table through the Wizard but it doesn't work / crashes?](#i-installed-a-table-through-the-wizard-but-it-doesnt-work--crashes)
+   - [I updated the Table Manager... but do not see the new Wizard features?](#i-updated-the-table-manager-but-do-not-see-the-new-wizard-features)
 
 <br>
 
@@ -191,6 +193,24 @@ For example:
 4) Now the `Baywatch` table is in the wizard!
 
 <br>
+
+## I installed a table through the Wizard but it doesn't work / crashes?
+
+The Wizard is a relatively complex tool that pulls data from a few different sources when you install a table.
+
+Sometimes the process goes wrong through things beyond our control, like internet performance etc.
+
+If your table doesn't work:
+
+_**The first thing to do is delete the folder in `USB Root > External` and reinstall it!**_
+
+<br>
+
+If the table still do not work, then please raise a support ticket in the `💬 vpx-beta-support` channel in the Discord!
+
+<br>
+
+## I updated the Table Manager... but do not see the new Wizard features?
 
 
 

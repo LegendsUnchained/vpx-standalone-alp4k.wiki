@@ -41,7 +41,7 @@ Once in the TM, select the `Add Table` button on the left hand side nav bar:
 
 The Wizard should then appear. If not, select `Wizard` from the top centre tabs:
 
-<img width="700" alt="img4" src="https://github.com/user-attachments/assets/a0192657-5db5-4074-965b-8f7075dfafdc" />
+<img width="700" alt="img4" src="https://github.com/user-attachments/assets/d398f7db-0e6f-49fe-b66f-94e52e1ee07d" />
 
 <br>
 <br>

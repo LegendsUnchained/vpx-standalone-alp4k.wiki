@@ -193,6 +193,7 @@ For example:
 4) Now the `Baywatch` table is in the wizard!
 
 <br>
+<br>
 
 ## I installed a table through the Wizard but it doesn't work / crashes?
 
@@ -208,6 +209,7 @@ _**The first thing to do is delete the folder in `USB Root > External` and reins
 
 If the table still do not work, then please raise a support ticket in the `💬 vpx-beta-support` channel in the Discord!
 
+<br>
 <br>
 
 ## I updated the Table Manager... but do not see the new Wizard features?
@@ -225,6 +227,7 @@ If you need further help:
 - Safari: [How to clear your cache](https://support.apple.com/en-gb/105082)
 
 
+<br>
 <br>
 <hr>
 

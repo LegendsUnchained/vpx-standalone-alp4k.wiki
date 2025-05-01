@@ -22,7 +22,7 @@ Once you've joined the server, ensure you have the `VPX GL` channel role via `Ch
 
 Currently, the only only way to gain access to the beta is through server participation:
 
-1) #### Participation Code
+1) #### Participation Reward
    - Automatic access is given to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up

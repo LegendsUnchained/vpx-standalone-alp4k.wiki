@@ -30,7 +30,7 @@ You can then get access to the beta via 2 ways:
    - To gain access, simply type `/vpx-invite` (no code needed) while in the `#general-vpx-chat` channel
    - Your server level can be found on [lurkr.gg/mox](https://lurkr.gg/levels/mox) (search page for your name)
 
-2) #### Event / One-Off Code Drops
+<!-- 2) #### Event / One-Off Code Drops
    - This method is rarer, codes can be dropped during events, or through the occasional random one off drops 
    - Codes will be posted in the `#general-vpx-chat` channel, under the `——『 VPX GENERAL LOADER 』` category
    - They will look like this:
@@ -40,7 +40,7 @@ You can then get access to the beta via 2 ways:
    - You need to use the server command to actually claim the code, you will see it pop up as you start typing:
    - <img src="https://github.com/user-attachments/assets/7536fb56-9d33-47f6-a266-6070bd5a2e02" width=600 />
    - Only one person can claim one code, so they go _fast_! 
-   - Please remember, do not be discouraged or disrespectful if you miss one.
+   - Please remember, do not be discouraged or disrespectful if you miss one. -->
 
 <br>
 

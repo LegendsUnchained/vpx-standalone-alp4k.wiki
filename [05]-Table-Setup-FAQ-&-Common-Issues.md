@@ -46,6 +46,11 @@ You may need a different name than `Plunger` depending on how the table is built
 
 Alts, sound and color, always go: vpx-tablename/pinmame/alt(color/sound)/romname
 
+In order to use an AltSound it needs to be enabled in the tablename.ini under the StandAlone header.
+
+`[Standalone]`
+`AltSound = 1`
+
 <br>
 
 # Backglass

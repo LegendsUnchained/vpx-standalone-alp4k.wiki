@@ -80,6 +80,8 @@ You can purchase your USB so you are ready!
 
 VPXs will work on most USB 3.0 drives, but it is highly recommended you use a USB drive specifically from the list of compatible USBs below:
 
+- Kingston DataTraveler Max 256GB [Amazon US](https://amzn.to/42Ygu1k)
+- Kingston DataTraveler Max 512GB [Amazon US](https://amzn.to/3ECtzFi)
 - Samsung FIT 256GB Flash Drive [Amazon US](https://amzn.to/3ymA382) | [Amazon UK](https://www.amazon.co.uk/dp/B07HPX38XC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://www.amazon.ca/dp/B07D7Q41PM?ref=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&ref_=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&social_share=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&starsLeft=1&th=1)
 - Samsung FIT 512GB Flash Drive [Amazon US](https://amzn.to/46uLC9M) | [Amazon UK](https://www.amazon.co.uk/dp/B0CY5GCGY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://www.amazon.ca/dp/B0CYMB3HG4?ref=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&ref_=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&social_share=cm_sw_r_cso_cp_apan_dp_R4MJB5WQ4KWB1FBCBYGN&starsLeft=1&th=1)
 

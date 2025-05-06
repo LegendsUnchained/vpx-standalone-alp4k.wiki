@@ -1,5 +1,6 @@
 **Table of Contents**
 - [Table](#table)  
+   - [Table has Missing Sounds / BASS Errors in vpinball.log](#table-has-missing-sounds--bass-errors-in-vpinballlog)
    - [Configure nudge buttons as magnasave](#configure-nudge-buttons-as-magnasave)  
    - [Plunger is weak](#plunger-is-weak)  
    - [How do I add altsound / altcolor?](#how-do-i-add-altsound--altcolor)  
@@ -16,6 +17,41 @@
 
 
 # Table
+
+<br>
+
+## Table has Missing Sounds / BASS Errors in vpinball.log
+
+This is caused by stereo sounds that we need to re-encode to mono, and you are likely to encounter this on most tables. A series of scripts can be used to address and resolve this.
+<br>
+<br>
+
+### Table Manager
+
+You can fix the BASS errors in the Table Manager.
+
+Full instructions here: [TM - BASS Fix Table](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-Table-Manager-%E2%80%90-Other-Features#bass-fix-table)
+<br>
+<br>
+
+### Windows
+
+Download the Powershell scripts found [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/scripts/Windows/audio) to your computer. 
+
+`download-apps.ps1` will download the required `vpxtool.exe` and `ffmpeg.exe` and unpack them for you. 
+
+`convertto-mono.ps1` will take in a vpx filename as a parameter, extract the table, and convert any stereo table audio to mono. The original file will be renamed with extension '.original' and the new fixed file will be renamed correctly. 
+
+1) Make a new directory and copy in both scripts.
+2) Copy the vpx file you want to convert to the directory
+3) Open a powershell terminal and navigate to the directory
+4) Run ./download-apps.ps1 to download the required apps
+5) Run ./converrto-mono.ps1 -table '.\mytable.vpx' (after -table start typing the name and tab should autocomplete the file name)
+6) All done! Copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
+
+Alternatively, `convert-all.ps1` will detect all present vpx files in a directory and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
+
+<br>
 
 ## Configure nudge buttons as magnasave
 

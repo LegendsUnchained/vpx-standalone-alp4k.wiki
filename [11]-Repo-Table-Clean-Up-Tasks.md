@@ -234,7 +234,7 @@ backglassNotes: "Download version 1.01"
 
 ### #4 - coloredROMVPSId:
 
-The VPS Id for the colored rom you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
+The VPS Id for the colored rom you are using. 
 
 <img width="839" alt="Screenshot 2025-03-19 152708" src="https://github.com/user-attachments/assets/94c0d118-d15e-4073-b432-3bb59b247512" />
 <br>
@@ -280,7 +280,7 @@ fps: 60
 
 ### #7 - romVPSId:
 
-The VPS Id for the rom you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
+The VPS Id for the rom you are using. 
 
 <img width="851" alt="Screenshot 2025-03-19 153054" src="https://github.com/user-attachments/assets/3b2d6f59-e854-456d-80c7-3ed2abbce462" />
 <br>
@@ -370,7 +370,7 @@ testers:
 
 ### #12 - vpxVPSId:
 
-The VPS Id for the `.vpx` you are using. If you cannot see this id, you aren't using Nix's specific VPS repo! https://n-i-x.github.io/
+The VPS Id for the `.vpx` you are using. 
 
 <img width="860" alt="Screenshot 2025-03-19 153357" src="https://github.com/user-attachments/assets/e507064a-b3d6-42e4-ade4-e96b3e5b98f3" />
 <br>

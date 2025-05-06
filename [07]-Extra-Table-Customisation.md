@@ -4,6 +4,7 @@
       - [Full Colour ROM / Serum Files](#full-colour-rom--serum-files)
       - [Change the Colour from Orange](#change-the-colour-from-orange)
    - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)  
+
 - [Loading Screen](#loading-screen)  
    - [Button Labels](#button-labels)  
 

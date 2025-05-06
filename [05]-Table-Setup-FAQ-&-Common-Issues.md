@@ -117,7 +117,8 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 **Sega / Stern:**
 
-1\. Using the 8 and 9 keys, adjust the volume. The 9 key lowers the volume, the 8 key raises the volume (You may have to press the 9 key first to be able to adjust the volume)
+1\. Using the 8 and 9 keys, adjust the volume. 
+2\. The 9 key lowers the volume, the 8 key raises the volume (You may have to press the 9 key first to be able to adjust the volume)
 
 ***
 

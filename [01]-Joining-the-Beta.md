@@ -22,6 +22,7 @@ Once you've joined the server, ensure you have the `VPX GL` channel role via `Ch
 
 <br>
 <br>
+<br>
 
 Currently, the only only way to gain access to the beta is through server participation:
 
@@ -45,6 +46,7 @@ Currently, the only only way to gain access to the beta is through server partic
    - Only one person can claim one code, so they go _fast_! 
    - Please remember, do not be discouraged or disrespectful if you miss one. -->
 
+<br>
 <br>
 
 ## Finding your 4KP UUID
@@ -70,9 +72,11 @@ There are 2 ways to get your UUID:
    - <img src="https://i.imgur.com/QPBJc9S.png" width="300"> 
 
 <br>
+<br>
 
 ## What Can I Do To Prepare For The Beta?
 
+<br>
 
 ### Purchase Compatible USB
 
@@ -90,6 +94,7 @@ The benefits are 2 fold:
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
 <br>
+<br>
 
 ### Partition USB for VPXS
 
@@ -106,11 +111,14 @@ Option 2) Dual Partition [VPXS, and FDX/AtGames additional storage]
 [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
 <br>
+<br>
 
 ### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
+<br>
+<br>
 <br>
 
 

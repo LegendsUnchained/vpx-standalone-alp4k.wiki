@@ -19,7 +19,7 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 **Table of Contents**
 - [High Level Overview](#high-level-overview)
-- [Basic Installation Method](#basic-installation-method)
+- [High Level Installation Steps](#high-level-installation-steps)
 
 <br>
 <br>
@@ -38,7 +38,7 @@ The basic idea is we are going to download the pup pack media, replace the neces
 <br>
 <br>
 
-## Basic Installation Method:
+## High Level Installation Steps:
 
 The basic premise of installing a pup pack is:
 

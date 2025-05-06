@@ -1,4 +1,3 @@
-<br>
 
 # Welcome to the VPXS 4KP Wiki! 🎉
 

@@ -17,8 +17,10 @@
 <br>
 
 ---
+---
 # Table
 --- 
+---
 <br>
 
 ## Table has Missing Sounds / BASS Errors in vpinball.log
@@ -187,9 +189,12 @@ AltSound = 1
 <br>
 <br>
 <br>
+<br>
 
 ---
+---
 # Backglass
+---
 ---
 
 <br>
@@ -241,9 +246,12 @@ The last 2 lines are 100% required
 <br>
 <br>
 <br>
+<br>
 
 ---
+---
 # DMD
+---
 ---
 
 <br>

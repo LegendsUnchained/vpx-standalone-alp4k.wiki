@@ -5,7 +5,6 @@
 - [I added a new table and there is no backglass](#i-added-a-new-table-and-there-is-no-backglass)
 - [I added a new table, it loads and I can add a coin but I cannot start the game and there are no lights.](#i-added-a-new-table-it-loads-and-i-can-add-a-coin-but-i-cannot-start-the-game-and-there-are-no-lights)
 - [The Legends Unchained Launcher just exits after the instructions screen](#the-legends-unchained-launcher-just-exits-after-the-instructions-screen)
-- [The Volume on my table is too low / high](#the-volume-on-my-table-is-too-low)
 
 <br>
 

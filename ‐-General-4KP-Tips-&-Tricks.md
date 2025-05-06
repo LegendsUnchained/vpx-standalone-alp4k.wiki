@@ -49,6 +49,8 @@ We will not be providing support or instructions for doing this. The list is pro
 
 Product links in the description!
 
+***Warning:*** Some people report having DMD issues after doing this mod. Many are totally fine, but mod at your own risk!
+
 <br>
 
 <!--

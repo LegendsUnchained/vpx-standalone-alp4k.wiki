@@ -44,7 +44,7 @@ Leveraging the 4KP's external applications functionality, and VPX Standalone's a
 
 ### Why isn't this public yet?
 
-The point of the project is not to simply 'run VPX tables on the 4KP'... The goal is to vastly simplify how difficult it is to get a VPX table running for everyday users.
+The point of the project is not to simply _'run VPX tables on the 4KP'_... The goal is to vastly simplify how difficult it is to get a VPX table running for everyday users.
 
 Anyone who's tried it knows just how insanely hard it is to get VPX running nicely on OTG, and even harder to *keep* it running nicely
 

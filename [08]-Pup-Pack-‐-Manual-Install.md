@@ -1,24 +1,24 @@
 
-**Table of Contents**
-- [⚠️ PLEASE READ FIRST ⚠️](#%EF%B8%8F-please-read-first-%EF%B8%8F)
-
+<br>
 <hr>
-
-- [High Level Overview](#high-level-overview)
-- [Basic Installation Method](#basic-installation-method)
-
-<br>
-<br>
 
 ## ⚠️ PLEASE READ FIRST ⚠️
 Manually added puppacks are <u>_not_</u> supported by the VPXS 4KP team. <br>
 We will not be able to help you diagnose issues on manually added puppacks. <br>
+
+This is because pup packs are very complicated and the support took up a lot of our time... time that we can be using to get the tables on the Wizard. 
+
 Please use the Wizard to install puppacks wherever possible.
 
 The purpose of this wiki page is to give you all the tools you need to resolve any issues yourself.
 
+<hr>
 <br>
-<br>
+
+**Table of Contents**
+- [High Level Overview](#high-level-overview)
+- [Basic Installation Method](#basic-installation-method)
+
 <br>
 <br>
 
@@ -31,6 +31,8 @@ There are 3 components to a PUP pack:
 - The `use_these_pup_files.zip` file for that table found in the repository 
 - The folder on your USB you need to place all the files in 
 
+The basic idea is we are going to download the pup pack media, replace the necessary files in there, and upload it to our USB.
+
 <br>
 <br>
 
@@ -41,7 +43,7 @@ The basic premise of installing a pup pack is:
 1) Download the pup pack media
 2) Extract the pup pack media zip/rar file so that you have all the files
 3) Within the pup pack media, there should be specific folder we need. <br>
-   Deadpool for example its _'jpsdeadpool'_ (From the instructions: `Extract the folder 'jpsdeadpool' from the puppack zip`)
+   > Deadpool for example its _'jpsdeadpool'_ (From the instructions: `Extract the folder 'jpsdeadpool' from the puppack zip`)
 4) Take that folder and put it somewhere you can find later
 5) Download the `use_these_pup_files.zip` for that table from the repository
 6) Extract the `use_these_pup_files.zip` folder. <br>

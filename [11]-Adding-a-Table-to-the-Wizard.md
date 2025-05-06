@@ -1,5 +1,4 @@
 **Table of Contents**
-- [Table Preview Image is Broken](#table-preview-image-is-broken)  
 - [How to Create a Table .yml File](#how-to-create-a-table-yml-file)  
    - [Step 1) Install quickhash](#step-1-install-quickhash)
    - [Step 2) Find a table in our spreadsheet](#step-2-find-a-table-in-our-spreadsheet)
@@ -22,21 +21,6 @@
       - [mainNotes](#15---mainNotes)
    - [Step 5) Create the GitHub Release](#step-5-create-the-github-release)
 
-<br>
-
-## Table Preview Image is Broken
-Some tables were added before we had the `/images` folder in the root of the repo, and so their preview images linked to external files that are now not available. 
-
-To update the image, first go to the VPX table download page, and download the preview image from there.
-
-Next, copy that into the `/images` folder in the root of your local fork of the repo, and give it an appropriate name like `vpx-[table]-preview.png` etc
-
-Lastly, go into the README.md file in the vpx-table folder for this table and update the preview image link:
-
-`![Table Preview](../../images/vpx-[table]-preview.png)`
-
-<br>
-<br>
 <br>
 
 ## How to Create a Table .yml File

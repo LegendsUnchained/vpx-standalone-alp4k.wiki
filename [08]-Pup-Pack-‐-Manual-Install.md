@@ -2,6 +2,12 @@
 **Table of Contents**
 - [⚠️ PLEASE READ FIRST ⚠️](#%EF%B8%8F-please-read-first-%EF%B8%8F)
 
+<hr>
+
+- [High Level Overview](#high-level-overview)
+- [Basic Installation Method](#basic-installation-method)
+
+<br>
 <br>
 
 ## ⚠️ PLEASE READ FIRST ⚠️
@@ -10,3 +16,45 @@ We will not be able to help you diagnose issues on manually added puppacks. <br>
 Please use the Wizard to install puppacks wherever possible.
 
 The purpose of this wiki page is to give you all the tools you need to resolve any issues yourself.
+
+<br>
+<br>
+<br>
+<br>
+
+## High Level Overview:
+
+This is a high level overview of how manually installing a pup pack works in VPXS.
+
+There are 3 components to a PUP pack: 
+- The downloaded pup pack media from VPU/VPF etc.
+- The `use_these_pup_files.zip` file for that table found in the repository 
+- The folder on your USB you need to place all the files in 
+
+<br>
+<br>
+
+## Basic Installation Method:
+
+The basic premise of installing a pup pack is:
+
+1) Download the pup pack media
+2) Extract the pup pack media zip/rar file so that you have all the files
+3) Within the pup pack media, there should be specific folder we need. <br>
+   Deadpool for example its _'jpsdeadpool'_ (From the instructions: `Extract the folder 'jpsdeadpool' from the puppack zip`)
+4) Take that folder and put it somewhere you can find later
+5) Download the `use_these_pup_files.zip` for that table from the repository
+6) Extract the `use_these_pup_files.zip` folder. <br>
+   You should see files (and potentially additional folders), not just a folder.<br>
+   If there is just a folder then look inside the folder.
+7) Copy those files into the important pup pack media folder. For example into the _'jpsdeadpool'_ folder.
+8) YOU SHOULD GET A WARNING THAT YOU ARE GOING TO OVERRIDE FILES! <br>
+   This is really important, if you don't then you've not copied the files correctly. <br>
+   Click 'Ok'
+9) Upload that folder into your TM within `external/vpx-{table}/pupvideos/`
+10) Delete any `.directb2s` files you have in the `external/vpx-{table}` folder
+
+<br>
+<br>
+<br>
+<br>

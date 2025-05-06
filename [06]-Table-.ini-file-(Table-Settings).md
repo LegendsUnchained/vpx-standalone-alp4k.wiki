@@ -64,13 +64,11 @@ If set to 1, then tables will display in 4K.
 _Setting this setting, to one of the values above that is below 0.5, is a really good way to gain additional FPS._
 
 <br>
-<br>
 
 ### [MaxTexDimension] - How to set max resolution
 
 `MaxTexDimension` is the maximum resolution at which textures will display. 2048 and 4096 are also valid settings, but things start getting pretty fuzzy at 2048. This doesn't have a huge impact directly on performance, but setting it below 4096 does seem to improve frame consistency, and will get some tables to run without locking up which would otherwise. 
 
-<br>
 <br>
 
 ### [FXAA] - How to set anti aliasing

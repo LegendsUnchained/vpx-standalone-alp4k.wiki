@@ -5,9 +5,6 @@
 - [I added a new table and there is no backglass](#i-added-a-new-table-and-there-is-no-backglass)
 - [I added a new table, it loads and I can add a coin but I cannot start the game and there are no lights.](#i-added-a-new-table-it-loads-and-i-can-add-a-coin-but-i-cannot-start-the-game-and-there-are-no-lights)
 - [The Legends Unchained Launcher just exits after the instructions screen](#the-legends-unchained-launcher-just-exits-after-the-instructions-screen)
-- [My table is missing sounds or I see BASS errors in the vpinball.log file](#my-table-is-missing-sounds-or-i-see-bass-errors-in-the-vpinballlog-file)
-   - [Table Manager](#table-manager)
-   - [Windows](#windows)
 - [The Volume on my table is too low / high](#the-volume-on-my-table-is-too-low)
 
 <br>
@@ -65,36 +62,6 @@ There are a few reasons for this. Most will be explained in the vpinball.log whi
 
 <br>
 
-## My table is missing sounds or I see BASS errors in the vpinball.log file
-
-This is caused by stereo sounds that we need to re-encode to mono, and you are likely to encounter this on most tables. A series of scripts can be used to address and resolve this.
-
-<br>
-
-### Table Manager
-
-Browse to the table folder and select the .vpx file. Click the VPX Tools icon in the header bar and select Fix BASS errors.
-
-<br>
-
-### Windows
-
-Download the Powershell scripts found [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/scripts/Windows/audio) to your computer. 
-
-download-apps.ps1 will download the required vpxtool.exe and ffmpeg.exe and unpack them for you. 
-
-convertto-mono.ps1 will take in a vpx filename as a parameter, extract the table, and convert any stereo table audio to mono. The original file will be renamed with extension '.original' and the new fixed file will be renamed correctly. 
-
-* Make a new directory and copy in both scripts.
-* Copy the vpx file you want to convert to the directory
-* Open a powershell terminal and navigate to the directory
-* Run ./download-apps.ps1 to download the required apps
-* Run ./converrto-mono.ps1 -table '.\mytable.vpx' (after -table start typing the name and tab should autocomplete the file name)
-* All done! Copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
-
-Alternatively, `convert-all.ps1` will detect all present vpx files in a directory and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
-
-<br>
 
 ## The Volume on my table is too low / high
 

@@ -40,6 +40,17 @@ Plunger.MechStrength = 150
 
 You may need a different name than `Plunger` depending on how the table is built. Look for the plunger object on the playfield.
 
+---
+
+If you need to increase the strength of an auto-plunger then you can do something similar in the vbs:
+
+```
+dim plungerIM
+Set plungerIM = New cvpmImpulseP
+
+plungerIM.Strength = 75   ' <-- Here!
+```
+
 <br>
 
 ## How do I add altsound / altcolor?

@@ -30,7 +30,7 @@ Let me run through the various pages of the wiki:
 <br>
 <br>
 
-### 💚 Beginner Guides
+### 💚 Beginner Guides:
 
 💚💚 These pages should get you off the ground and playing your first VPXS tables!
 
@@ -52,7 +52,7 @@ Let me run through the various pages of the wiki:
 <br>
 <br>
 
-### 🧡 Intermediate Guides
+### 🧡 Intermediate Guides:
 
 🧡🧡 These pages should be read once you are a little more familiar with your USB, and have successfully installed some Wizard tables!
 
@@ -89,7 +89,7 @@ Let me run through the various pages of the wiki:
 <br>
 <br>
 
-### ❤️ Advanced Guides
+### ❤️ Advanced Guides:
 
 ❤️❤️ These pages are for VPXS users with some decent hours under their belt, and should only be attempted once you are very comfortable with VPXS and how it all works.
 

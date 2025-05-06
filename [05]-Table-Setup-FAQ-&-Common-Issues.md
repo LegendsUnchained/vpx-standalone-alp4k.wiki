@@ -52,6 +52,7 @@ Download the Powershell scripts found [here](https://github.com/LegendsUnchained
 Alternatively, `convert-all.ps1` will detect all present vpx files in a directory and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
 
 <br>
+<br>
 
 ## Configure nudge buttons as magnasave
 
@@ -65,6 +66,7 @@ JoyRMagnaSave                   = 15
 ```
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/table.ini)
 
+<br>
 <br>
 
 ## Plunger is weak
@@ -89,6 +91,7 @@ plungerIM.Strength = 75   ' <-- Change strength here!
 ```
 
 <br>
+<br>
 
 ## How do I add altsound / altcolor?
 
@@ -101,6 +104,8 @@ In order to use an AltSound it needs to be enabled in the tablename.ini under th
 AltSound = 1
 ```
 
+<br>
+<br>
 <br>
 
 # Backglass
@@ -119,6 +124,7 @@ Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-frontier/table.ini)
 
 <br>
+<br>
 
 ## Part of my backglass is missing
 
@@ -128,6 +134,7 @@ Try turning on the b2s grill by adding the following to the ini:
 B2SHideGrill = 0
 ```
 
+<br>
 <br>
 
 ## FullDMD is not working
@@ -148,6 +155,8 @@ That's what's been hiding the B2SDMD.
 The last 2 lines are 100% required
 
 <br>
+<br>
+<br>
 
 # DMD
 
@@ -163,6 +172,7 @@ WindowRenderMode = 0
 
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/25c3813a14473b1e4173565f2ff064aa2fa64448/external/vpx-jpmetallica/JP's%20Metallica%20Pro%20(Stern%202013).ini#L2)
 
+<br>
 <br>
 
 ## I want to hide the DMD as it is duplicated on the backglass
@@ -197,6 +207,7 @@ _Examples:_
 
 ![20250315_205202](https://github.com/user-attachments/assets/ef202cfa-a561-46f3-a400-292db7214389)
 
+<br>
 <br>
  
 ## My DMD is cut off on the left side

@@ -1,14 +1,14 @@
 **Table of Contents**
-- [Table](#table)  
+- [Table FAQ:](#table-faq)  
    - [Table has Missing Sounds / BASS Errors in vpinball.log](#table-has-missing-sounds--bass-errors-in-vpinballlog)
    - [Increase / Lower Volume](#increase--lower-volume)
    - [Configure nudge buttons as magnasave](#configure-nudge-buttons-as-magnasave)  
    - [Plunger is weak](#plunger-is-weak)  
    - [How do I add altsound / altcolor?](#how-do-i-add-altsound--altcolor)  
-- [Backglass](#backglass)  
+- [Backglass FAQ:](#backglass-faq)  
    - [I want to display the backglass at the appropriate aspect ratio](#i-want-to-display-the-backglass-at-the-appropriate-aspect-ratio)  
    - [Part of my backglass is missing](#part-of-my-backglass-is-missing)  
-- [DMD](#dmd)
+- [DMD FAQ:](#dmd-faq)
    - [The DMD lags or doesn't update sometimes or if the table has a PuP-Pack](#the-dmd-lags-or-doesnt-update-sometimes-or-if-the-table-has-a-pup-pack)
    - [I want to hide the DMD as it is duplicated on the backglass](#i-want-to-hide-the-dmd-as-it-is-duplicated-on-the-backglass)
    - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)
@@ -18,7 +18,7 @@
 
 ---
 ---
-# Table
+# Table FAQ:
 --- 
 ---
 <br>
@@ -193,7 +193,7 @@ AltSound = 1
 
 ---
 ---
-# Backglass
+# Backglass FAQ:
 ---
 ---
 
@@ -250,7 +250,7 @@ The last 2 lines are 100% required
 
 ---
 ---
-# DMD
+# DMD FAQ:
 ---
 ---
 

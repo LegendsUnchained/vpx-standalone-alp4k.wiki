@@ -48,7 +48,7 @@ If you need to increase the strength of an auto-plunger then you can do somethin
 dim plungerIM
 Set plungerIM = New cvpmImpulseP  ' <-- Just example to look out for
 
-plungerIM.Strength = 75   ' <-- Here!
+plungerIM.Strength = 75   ' <-- Change strength here!
 ```
 
 <br>

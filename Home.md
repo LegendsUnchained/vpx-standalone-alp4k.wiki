@@ -9,6 +9,7 @@ _The goal of this wiki is to document knowledge ranging from the basics for casu
 **Table of Contents**
 - [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
    - [How does it work?](#how-does-it-work)  
+   - [Why isn't this public yet?](#why-isnt-this-public-yet)
    - [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)  
    - [So what exactly are we building here?](#so-what-exactly-are-we-building-here)  
    - [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  

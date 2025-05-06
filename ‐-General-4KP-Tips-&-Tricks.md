@@ -6,7 +6,7 @@
 
 ## I don't want my 4KP to update 
 
-***Note:*** You need to be on the latest firmware for the VPXS beta
+***Note: You need to be on the latest firmware for the VPXS beta***
 
 If your router has a firewall, you can block all the known domains used by AtGames to prevent your 4KP from updating. This list is accurate as of firmware version 6.0.28.
 

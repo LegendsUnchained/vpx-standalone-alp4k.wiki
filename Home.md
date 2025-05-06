@@ -6,6 +6,8 @@ _The goal of this wiki is to document knowledge ranging from the basics for casu
 
 _If you have any ideas or requests for a wiki page, please let us know in the `#general-vpx-chat` channel (for non beta users) or `#beta-testers` channel (for beta users) in Mox's Discord!_
 
+<hr>
+
 <br>
 
 **Table of Contents**

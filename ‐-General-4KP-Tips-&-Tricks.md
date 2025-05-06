@@ -45,13 +45,16 @@ We will not be providing support or instructions for doing this. The list is pro
 
 ## I get glare from my blackglass
 
+***Warning: Some people report having DMD issues after doing this mod. Many are totally fine, but mod at your own risk!***
+
+3M Privacy Filter: 
+
 ![hqdefault](https://github.com/user-attachments/assets/5effc648-249a-4b97-b07f-cafff27ceadb)
 
 [YouTube (Billy Woods Mods)](https://www.youtube.com/watch?v=b6Am5fVnIsQ)
 
 Product links in the description!
 
-***Warning: Some people report having DMD issues after doing this mod. Many are totally fine, but mod at your own risk!***
 
 <br>
 

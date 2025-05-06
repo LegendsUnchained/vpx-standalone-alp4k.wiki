@@ -4,6 +4,8 @@
    - [How to Branch - Make Multiple PRs At Once](#how-to-branch---make-multiple-prs-at-once) 
 - [Text Guides](#Text-Guides)
    - [Finding a table image wheel](#finding-a-table-image-wheel) 
+   - [How to add a table preview to your readme](#how-to-add-a-table-preview-to-your-readme)
+   - [File naming for the repo](#file-naming-for-the-repo)
 
 <br>
 
@@ -60,10 +62,9 @@ There is a massive list of pre-made VPX table wheel images that can be found her
 <br>
 <br>
 
-## Table Preview Image is Broken
-Some tables were added before we had the `/images` folder in the root of the repo, and so their preview images linked to external files that are now not available. 
+## How to add a table preview to your readme
 
-To update the image, first go to the VPX table download page, and download the preview image from there.
+To add the image, first go to the VPX table download page, and download the preview image from there.
 
 Next, copy that into the `/images` folder in the root of your local fork of the repo, and give it an appropriate name like `vpx-[table]-preview.png` etc
 

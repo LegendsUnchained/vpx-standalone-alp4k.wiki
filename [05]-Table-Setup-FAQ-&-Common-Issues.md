@@ -40,7 +40,7 @@ Plunger.MechStrength = 150
 
 You may need a different name than `Plunger` depending on how the table is built. Look for the plunger object on the playfield.
 
---
+<br>
 
 If you need to increase the strength of an auto-plunger then you can do something similar in the vbs:
 

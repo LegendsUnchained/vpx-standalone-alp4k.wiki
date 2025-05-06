@@ -110,6 +110,8 @@ AltSound = 1
 
 # Backglass
 
+<br>
+
 ## I want to display the backglass at the appropriate aspect ratio
 
 Add configuration to override the b2s size in the ini:
@@ -159,6 +161,8 @@ The last 2 lines are 100% required
 <br>
 
 # DMD
+
+<br>
 
 ## The DMD lags or doesn't update sometimes or if the table has a PuP-Pack
 

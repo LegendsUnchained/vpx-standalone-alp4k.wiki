@@ -76,7 +76,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 <br>
 
-**Here is the procedure to adjust the volume on all Bally/Midway/Williams WPC tables (requires keyboard):**
+**Bally/Midway/Williams:**
 
 1\. Press END key to open coin door.
 
@@ -86,24 +86,11 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 NOTE: There may be tables where the coin door is already open when the table loads, so you may not have to perform step 1. However, you will not get notification that the door is open. To check to see if the door is open, press either the 7 or 0 key. If the message appears to open the coin door to use the buttons, then press the end key to open the door.
 
-**Williams WPC Alpha tables:** Funhouse, Harley Davidson, The Machine: Bride of Pinbot
-
-**Williams WPC (Dot Matrix) tables:** Gilligan’s Island, Terminator 2 – Judgment Day, Hurricane, Party Zone, Hot Shot
-
-**Williams WPC (Fliptronics 1) tables:** Addams Family
-
-**Williams WPC (Fliptronics 2) tables:** Getaway – High Speed 2, Black Rose, Doctor Who, Fish Tales, Creature From the Black Lagoon, White Water, Bram Stoker’s Dracula, Twilight Zone, Addams Family Gold
-
-**Williams WPC (DCS) tables:** Indiana Jones – The Pinball Adventure, Judge Dredd, Star Trek: The Next Generation, Demolition Man, Popeye Saves the Earth
-
-**Williams WPC-S (Security) tables:** Corvette, Dirty Harry, Indianapolis 500, Jack-Bot, No Fear: Dangerous Sports, Red and Ted’s Roadshow, Flintstones, The Shadow, Theatre of Magic, Who Dunnit, World Cup Soccer ’94, Johnny Mnemonic
-
-**Wiliams WPC-95 tables:** Congo, Attack From Mars, Safe Cracker, Ticket-Tac-Toe, Tales of the Arabian Nights, Scared Stiff, Junk Yard, NBA Fastbreak, Medieval Madness, Cirqus Voltaire, No Good Gofers, Champion Pub, Monster Bash, Cactus Canyon
 
 ***
 
 
-**Here is the procedure to adjust the volume on Capcom tables:**
+**Capcom:**
 
 1\. Press 7 to enter menu system.
 
@@ -115,10 +102,9 @@ NOTE: There may be tables where the coin door is already open when the table loa
 
 5\. To exit the menu system, press the 7 key once.
 
-**Example Tables:** Pinball Magic, Airborne, Breakshot, Big Bang Bar, Flipper Football, Kingpin 
-
 ***
-**Here is the procedure to adjust the volume for Data East/Sega version 3 and version 3B tables (up to, but not including, Baywatch). Tables from Baywatch onwards used the service menu portal system. These include the last tables Data East produced before being taken over by Sega:**
+
+**Data East/ Early Segas:**
 
 1\. Press 7 to enter the audits and adjustments menu
 
@@ -132,52 +118,18 @@ NOTE: There may be tables where the coin door is already open when the table loa
 
 6\. Either continually press 7 to go through all the menu options to reset the table and save changes, or press F3.
 
-**Example Tables:** 
-
-Data East/Sega Version 3 tables:
-
-Lethal Weapon 3, Star Wars, Rocky and Bullwinkle, Jurassic Park, Last Action Hero, Tales From the Crypt, Tommy – Pinball Wizard, WWF Royal Rumble, Guns ‘N Roses
-
-Data East/Sega Version 3B tables:
-
-Maverick, Frankenstein
-
 ***
-**Here is the procedure to adjust the volume on Sega tables with the Data East/Sega Version 3B or Sega/Stern Whitestar system. These were the last tables produced by Sega before Stern bought the pinball division from Sega.**
+
+**Sega/Stern:**
 
 1\. Using the 8 and 9 keys, adjust the volume. The 9 key lowers the volume, the 8 key raises the volume (You may have to press the 9 key first to be able to adjust the volume)
 
-2\. Wait 30 seconds for the table to reset
-
-**Example Tables:** Apollo 13, Goldeneye, Twister, Independence Day, Space Jam, Star Wars Trilogy, Jurassic Park 2 – Lost World, X-Files, Starship Troopers, Viper Night Driving, Lost In Space, Golden Cue, Godzilla, South Park, Harley Davidson
-
 ***
 
-**Here is the procedure to adjust the volume on Stern tables with the Sega/Stern Whitestar system.**
-
-1\. Using the 8 and 9 keys, adjust the volume. The 9 key lowers the volume, the 8 key raises the volume (You may have to press the 9 key first to be able to adjust the volume)
-
-2\. Wait 30 seconds for the table to reset
-
-**Example Tables:** Striker Xtreme, Sharkey’s Shootout, High Roller Casino, Austin Powers, Monopoly, NFL, Playboy, Roller Coaster Tycoon
-
-****
-
-**Here is the procedure to adjust the volume on Stern tables with the Stern Whitestar Modified system.**
-
-1\. Using the 8 and 9 keys, adjust the volume. The 9 key lowers the volume, the 8 key raises the volume (You may have to press the 9 key first to be able to adjust the volume)
-
-2\. Wait 30 seconds for the table to reset
-
-***
-**Here is the procedure to set number of balls on Alvin G tables:**
+**Alvin G tables:**
 
 1\. Using the 9 and 0 (zero) keys, adjust the volume. The 0 key lowers the volume, the 9 key raises the volume
 
 2\. Wait until you see GAME OVER in DMD to play with the new settings
 
-**Example Tables:** Simpsons Pinball Party, Terminator 3 – Rise of the Machines, Lord of the Rings*, Ripley’s Believe It or Not*, Elvis*, Sopranos*, NASCAR*, Grand Prix*, Dale Jr.*
-
 *- for these tables, this procedure will work if you use the ROM based sound. If you use the emulated sound that is included with these tables, you will NOT be able to adjust the volume 
-
-Source: [VPForums](https://www.vpforums.org/index.php?app=tutorials&cat=9)

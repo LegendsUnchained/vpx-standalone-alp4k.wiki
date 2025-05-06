@@ -1,5 +1,4 @@
 
-<br>
 <hr>
 <hr>
 
@@ -15,6 +14,7 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 <hr>
 <hr>
+<br>
 <br>
 
 **Table of Contents**

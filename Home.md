@@ -6,13 +6,13 @@
 ## _Let's start with some basics!_
 
 - 💬 The project primarily lives on Discord. Join in the conversation there! <br>
-   &nbsp;&nbsp;[Mox's Game Room Server](https://discord.com/invite/moxsgameroom) 
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mox's Game Room Server](https://discord.com/invite/moxsgameroom) 
 
 - ℹ️ For more information on the project as a whole, check out this page: <br>
-   &nbsp;&nbsp;[VPXS 4KP Project](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B00%5D-VPXS-4KP-Project)
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VPXS 4KP Project](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B00%5D-VPXS-4KP-Project)
 
 - 🗝️ If you would like to join the beta, follow the steps on this guide: <br>
-   &nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
 
 <br>
 <br>

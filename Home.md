@@ -21,7 +21,6 @@ _If you have any ideas or requests for a wiki page, please let us know in the `#
    - [So what exactly are we building here?](#so-what-exactly-are-we-building-here)  
    - [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  
    - [Do I have to pay?](#do-i-have-to-pay)  
-   - [Can this replace my OTG PC?](#can-this-replace-my-otg-pc)  
 
 
 <br>

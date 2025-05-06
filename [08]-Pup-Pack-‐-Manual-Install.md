@@ -1,6 +1,7 @@
 
 <br>
 <hr>
+<hr>
 
 ## ⚠️ PLEASE READ FIRST ⚠️
 Manually added puppacks are <u>_not_</u> supported by the VPXS 4KP team. <br>
@@ -12,6 +13,7 @@ Please use the Wizard to install puppacks wherever possible.
 
 The purpose of this wiki page is to give you all the tools you need to resolve any issues yourself.
 
+<hr>
 <hr>
 <br>
 

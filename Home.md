@@ -1,4 +1,8 @@
-# Welcome to the VPXS 4KP Wiki! 
+<br>
+
+# Welcome to the VPXS 4KP Wiki! 🎉
+
+<br>
 
 Visit the [Mox's Game Room Discord](https://discord.com/invite/moxsgameroom) for beta access, and live up-to-date information. 
 

@@ -28,6 +28,7 @@ _... But it can be a little daunting_
 Let me run through the various pages of the wiki: 
 
 <br>
+<br>
 
 ### 💚 Beginner Guides
 
@@ -47,6 +48,7 @@ Let me run through the various pages of the wiki:
   &nbsp;&nbsp;- _How do I install a VPXS table?_ <br>
   &nbsp;&nbsp;- _Help! Something went wrong!_<br><br>
 
+<br>
 <br>
 <br>
 
@@ -83,6 +85,7 @@ Let me run through the various pages of the wiki:
   &nbsp;&nbsp;- _How to add button instructions while loading!_<br><br>
 
 
+<br>
 <br>
 <br>
 

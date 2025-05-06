@@ -3,7 +3,6 @@
 - [I added a new table and it's not showing up in the launcher](#i-added-a-new-table-and-its-not-showing-up-in-the-launcher)
 - [I'm putting together a table, but it keeps crashing](#im-putting-together-a-table-but-it-keeps-crashing)
 - [I added a new table and there is no backglass](#i-added-a-new-table-and-there-is-no-backglass)
-- [I added a new table, it loads and I can add a coin but I cannot start the game and there are no lights.](#i-added-a-new-table-it-loads-and-i-can-add-a-coin-but-i-cannot-start-the-game-and-there-are-no-lights)
 - [The Legends Unchained Launcher just exits after the instructions screen](#the-legends-unchained-launcher-just-exits-after-the-instructions-screen)
 
 <br>
@@ -44,14 +43,6 @@ My Super Cool Table (Awesome Vendor) n-i-x MOD v1.2.direct2bs
 If your .direct2bs file is named anything else, VPX Standalone will not load it!
 
 Using the Table Manager to add new tables avoids this issue. The Add Table functionality automatically names all the files appropriately.
-
-<br>
-
-## I added a new table, it loads and I can add a coin but I cannot start the game and there are no lights.
-
-Please check that you downloaded the correct ROM for the table. ROMs go in the pinmame/roms folder inside the table folder. _**DO NOT**_ unzip ROMs.
-
-Using the Table Manager to add new tables avoids this issue. The Add Table functionality automatically places the files in the proper location.
 
 <br>
 

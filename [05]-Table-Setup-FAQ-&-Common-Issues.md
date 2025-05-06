@@ -71,7 +71,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Bally/Midway/Williams:**
+**Bally / Midway / Williams:**
 
 1\. Press END key to open coin door.
 
@@ -99,7 +99,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Data East/ Early Segas:**
+**Data East / Early Segas:**
 
 1\. Press 7 to enter the audits and adjustments menu
 
@@ -115,7 +115,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Sega/Stern:**
+**Sega / Stern:**
 
 1\. Using the 8 and 9 keys, adjust the volume. The 9 key lowers the volume, the 8 key raises the volume (You may have to press the 9 key first to be able to adjust the volume)
 

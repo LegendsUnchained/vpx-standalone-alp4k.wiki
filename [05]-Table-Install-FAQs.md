@@ -1,6 +1,7 @@
 **Table of Contents**
 - [Table FAQs:](#table-faqs)  
    - [Table has Missing Sounds / BASS Errors in vpinball.log](#table-has-missing-sounds--bass-errors-in-vpinballlog)
+   - [Table Won't Start - I Can Add Coins But No Lights](#table-wont-start---i-can-add-coins-but-no-lights)
    - [Increase / Lower Volume](#increase--lower-volume)
    - [Configure nudge buttons as magnasave](#configure-nudge-buttons-as-magnasave)  
    - [Plunger is weak](#plunger-is-weak)  
@@ -55,6 +56,35 @@ Download the Powershell scripts found [here](https://github.com/LegendsUnchained
 6) All done! Copy over the new vpx file over to your usb and replace the original. The filenames should match up and ask you to replace.
 
 Alternatively, `convert-all.ps1` will detect all present vpx files in a directory and convert them in a batch. Place it in the same folder as `converrto-mono.ps1` and all the vpx files you'd like to convert, then execute `./convert-all.ps1` with no parameters. It will do the rest.
+
+<br>
+<br>
+
+
+## Table Won't Start - I Can Add Coins But No Lights
+
+This is always a ROM issue. 
+
+Run through the below troubleshooting steps: 
+
+1) **You are missing a ROM** <br>
+   Please re-install the table and make sure to include the ROM zip file <br>
+   or add it manually into the `/external/vpx-{table}/pinmame/roms` folder
+
+2) **The ROM is incorrectly named** <br>
+   Sometimes we see ROM zip files called `romname (1).zip` etc. <br>
+   It is very important that the rom name is correct.<br>
+   You can manually update the ROM name in the `/external/vpx-{table}/pinmame/roms` folder
+
+3) **The ROM file has been unzipped** <br>
+   The ROM files must __never__ be unzipped. <br>
+   Please reinstall with the correctly zipped ROM file.
+
+4) **The cGameName variable in the `.vbs` is wrong** <br>
+   If you are adding a table yourself, you might use the correct ROM but the table `.vbs` is using a ROM alias.<br>
+   That means that the `cGameName` variable in the `.vbs` is the wrong name. <br>
+   Updating it in the `.vbs` will correct it.
+
 
 <br>
 <br>

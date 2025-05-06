@@ -76,6 +76,8 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 <br>
 
+***
+
 **Bally/Midway/Williams:**
 
 1\. Press END key to open coin door.

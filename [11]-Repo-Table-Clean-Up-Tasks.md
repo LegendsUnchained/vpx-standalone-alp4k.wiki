@@ -71,7 +71,7 @@ Open the table up in the repo using the link in the 'Repo Link' column.
 <br>
 <br>
 
-Use the table name from our repo, to search Nix's version of the VPS website [https://n-i-x.github.io/](https://n-i-x.github.io/) (you might need to simplify the name to find it)
+Use the table name from our repo, to search the [VPS website](https://virtualpinballspreadsheet.github.io/) (you might need to simplify the name to find it)
 
 <img width="501" alt="Screenshot 2025-03-19 142035" src="https://github.com/user-attachments/assets/3479365f-27e3-401f-a2fc-f7df911496fa" />
 

@@ -1,4 +1,4 @@
-# Welcome to the vpx-standalone-alp4k wiki! 
+# Welcome to the VPXS 4KP Wiki! 
 
 Visit the [Mox's Game Room Discord](https://discord.com/invite/moxsgameroom) for beta access, and live up-to-date information. 
 

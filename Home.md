@@ -1,5 +1,5 @@
 
-# Welcome to the VPXS 4KP Wiki! 
+# Welcome to the VPXS 4KP Wiki! 👋
 
 <br>
 

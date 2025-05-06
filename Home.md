@@ -92,7 +92,7 @@ Below are just a few of the ways we are taking security into consideration:
 - The applications contain further DRM measures to further prevent reselling of USB drives.
 - Tables are added to the USB via a 'Table Manager' application that is ran directly from the 4KP. This means that the USB storage can be encrypted, and direct editing of the files via a PC prohibited .
 - Direct links, to safe trusted websites, are used for all table file download links. MD5 Hash's are commonly provided for Rom files so that those a little more technically minded can confirm you have the correct file.
-- And future versions of the Table Manager will use the [Virtual Pinball Spreadsheet](https://virtual-pinball-spreadsheet.web.app/) to get even safer direct links
+- And future versions of the Table Manager will use the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) to get even safer direct links
 - Table authors are given credit on every table added to the repository
 
 <br>

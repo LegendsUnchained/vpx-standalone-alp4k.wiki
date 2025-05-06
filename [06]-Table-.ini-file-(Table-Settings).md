@@ -1,5 +1,6 @@
 
 **Table of Contents**
+- [What is the table .ini file?](#what-is-the-table-ini-file)
 - [Resolution settings](#resolution-settings)
    - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
@@ -10,6 +11,22 @@
 - [Make Table DMD Fullscreen](#make-table-dmd-fullscreen)
 - [Example full table .ini](#example-full-table-ini)
 
+<br>
+
+# What is the table .ini file?
+
+The table .ini file is where all the table settings are stored. This includes POV settings, resolution settings, button mapping, dmd settings etc.
+
+There are multiple `.ini` files that VPXS use, but only one that we would want to edit. 
+
+The `.ini` file that you want to edit will be called the _same name as your `.vpx` file_, but with the `.ini` extension.
+
+<img width="1500" alt="Untitled" src="https://github.com/user-attachments/assets/1a1d0c83-216d-4a35-824d-e925702d1966" />
+
+
+<br>
+<br>
+<br>
 <br>
 
 # Resolution settings
@@ -47,11 +64,13 @@ If set to 1, then tables will display in 4K.
 _Setting this setting, to one of the values above that is below 0.5, is a really good way to gain additional FPS._
 
 <br>
+<br>
 
 ### [MaxTexDimension] - How to set max resolution
 
 `MaxTexDimension` is the maximum resolution at which textures will display. 2048 and 4096 are also valid settings, but things start getting pretty fuzzy at 2048. This doesn't have a huge impact directly on performance, but setting it below 4096 does seem to improve frame consistency, and will get some tables to run without locking up which would otherwise. 
 
+<br>
 <br>
 
 ### [FXAA] - How to set anti aliasing
@@ -68,6 +87,7 @@ _Setting this setting, to one of the values above that is below 0.5, is a really
 Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So make sure to double check which setting is the fastest on the table you are testing.
 
 <br>
+<br>
 
 # Brightness
 
@@ -79,6 +99,7 @@ EmissionScale = 0.5
 
 First is the flag that says to override the brightness, the second is the brightness 0 to 1
 
+<br>
 <br>
 
 # Set coin button to multiple coins
@@ -93,6 +114,7 @@ JoyAddCredit2Key = 1
 
 First is the flag that says to override the brightness, the second is the brightness 0 to 1
 
+<br>
 <br>
 
 # Button mapping settings
@@ -176,6 +198,7 @@ JoyExitGameKey =
 ```
 
 <br>
+<br>
 
 # Make Table DMD Fullscreen
 
@@ -189,6 +212,7 @@ FlexDMDWindowWidth = 1920
 FlexDMDWindowHeight = 1200
 ```
 
+<br>
 <br>
 
 # Example full table .ini

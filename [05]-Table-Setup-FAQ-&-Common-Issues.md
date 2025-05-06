@@ -26,7 +26,7 @@ This is caused by stereo sounds that we need to re-encode to mono, and you are l
 <br>
 <br>
 
-### Table Manager
+### Table Manager (Easy Method)
 
 You can fix the BASS errors in the Table Manager.
 
@@ -34,7 +34,7 @@ Full instructions here: [TM - BASS Fix Table](https://github.com/LegendsUnchaine
 <br>
 <br>
 
-### Windows
+### Windows (Advanced Method)
 
 Download the Powershell scripts found [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/scripts/Windows/audio) to your computer. 
 

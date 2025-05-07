@@ -25,7 +25,7 @@
 
 ## _Just Joined The Beta?_
 
-Congratulations on joining the beta! 🎉
+Congratulations on joining! 🎉
 
 The Wiki is your go-to place for all VPXS 4KP info!
 

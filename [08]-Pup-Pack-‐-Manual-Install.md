@@ -146,6 +146,34 @@ So given the above information in the readme:
 
 ## _Step 2) Download the Pup Pack Files_
 
+Following the instructions, we need to download the pup pack folder from our downloads table in the README.
+
+> Download the puppack JWPUP.rar from link listed above.
+
+<img width="300" alt="Untitle2d" src="https://github.com/user-attachments/assets/5fdb4899-b9df-4a54-9bd3-5bcd607666e2" />
+
+<br>
+
+Once downloaded, extract the files. 
+
+<img width="300" alt="Untitle3d" src="https://github.com/user-attachments/assets/63a7b22c-afbe-4c06-b430-5bef6f353988" />
+
+<br>
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## _Step 3) Download the 'use_these_pup_files.zip'_
+
+While on the repo README page, [John Wicks README](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-johnwick), the files for the table are at the top of the screen above the preview image/title.
+
+![Screenshot 2025-05-07 200237](https://github.com/user-attachments/assets/d0e18f3c-af17-456a-8e8b-172ca6ed87be)
+
+<br>
+
+
 <br>
 <br>
 <br>

@@ -10,6 +10,8 @@
 
 <br>
 
+![bg](https://github.com/user-attachments/assets/30fbbfb1-643e-4c66-84cb-b793a723dae3)
+
 # DMD Customisation
 
 
@@ -90,6 +92,8 @@ Be sure to check the repo folders for a `dmd.png` file you can add to your table
 <br>
 <br>
 <br>
+
+![bg](https://github.com/user-attachments/assets/30fbbfb1-643e-4c66-84cb-b793a723dae3)
 
 # Loading Screen
 

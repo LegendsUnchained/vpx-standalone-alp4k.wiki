@@ -110,7 +110,16 @@ The basic premise of installing a pup pack is:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## _Step 1) Carefully read through the README instructions_
+## _Step 1) Install the basic table as normal_
+
+The first step is installing the table as normal. Take all the files from the repo, and use the [Add Table - Manual](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-Table-Manager-%E2%80%90-Other-Features#add-table---manual) page, and follow any README instructions to install the table.
+
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## _Step 2) Carefully read through the README instructions_
 
 At the time of writing, John Wicks README steps look like this:
 
@@ -144,7 +153,7 @@ So given the above information in the readme:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## _Step 2) Download the Pup Pack Files_
+## _Step 3) Download the Pup Pack Files_
 
 Following the instructions, we need to download the pup pack folder from our downloads table in the README.
 

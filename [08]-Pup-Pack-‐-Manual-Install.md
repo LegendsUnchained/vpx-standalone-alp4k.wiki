@@ -198,7 +198,6 @@ and then on the download button:
 
 <br>
 <br>
-<br>
 
 Finally, extract those files too: 
 

@@ -147,7 +147,7 @@ If you like what we're doing, consider making a donation of any amount to St. Ju
 <br>
 <hr>
 
-[Back to the top](#what-is-vpx-standalone-for-4kp)
+[Back to the top](#repo-content-pjax-container)
 
 <br>
 <br>

@@ -20,10 +20,10 @@ If you are not, then please read this article for more information on how to joi
 <br>
 
 **Table of Contents**
-- [Video Guides](#Video-Guides)
+- [Setting up your USB - Video Guides](#Video-Guides)
    - [Setting up my USB - Start to Finish](#setting-up-my-usb---start-to-finish) 
    - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot) <br><br>
-- [Text Guides](#Text-Guides)
+- [Setting up your USB - Text Guides](#Text-Guides)
    - [Compatible USBs](#compatible-usbs) 
    - [Partition USB for VPXS](#Partition-USB-for-VPXs)  
       - [Single Partition [Just VPXS]](#single-partition-just-vpxs)

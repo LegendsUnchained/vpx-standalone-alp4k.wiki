@@ -25,6 +25,9 @@
 
 > ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[2] Set up your USB Drive - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive#table-manager)
 
+<br>
+<br>
+
 The TM Wizard is a tool that let's you add VPXS tables to your USB in the easiest way possible!
 
 The tables added via the wizard will:

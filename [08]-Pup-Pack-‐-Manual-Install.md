@@ -136,7 +136,7 @@ At the time of writing, John Wicks README steps look like this:
 
 <br>
 
-The first step here is just getting an understanding of our basic pup pack parts from [Basic Puppack Overview](#basic-puppack-overview):
+The first step here is just getting an understanding of our basic pup pack parts from above ([Basic Puppack Overview](#basic-puppack-overview)):
 - ***Pup pack download:*** <br>
    That is on line 5 `Download the puppack JWPUP.rar from link listed above.`
 

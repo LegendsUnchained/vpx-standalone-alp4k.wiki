@@ -21,6 +21,10 @@
 
 # Video Guides
 
+<br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+
 ## Setting up my USB - Start to Finish
 
 <img src="https://i.ytimg.com/vi/w0v87rA1UD0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBnKUjVe3enNqcOqpANW2Yy_0MDfg" width="400" /><br>

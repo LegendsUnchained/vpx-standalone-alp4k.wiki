@@ -38,8 +38,11 @@ What This Video Covers:
 - Logging in and preparing to add your tables
 - Basic troubleshooting tips — including how to apply BASS fixes and upload logs to get help if something goes wrong
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 ## Linking my GitHub user to the Legends Unchained bot
 

@@ -18,6 +18,7 @@ If you are not, then please read this article for more information on how to joi
 <br>
 <br>
 <br>
+<br>
 
 **Table of Contents**
 - [Setting up your USB - Video Guides](#Video-Guides)

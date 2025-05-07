@@ -58,6 +58,10 @@ Short video tutorial specifically for linking your GitHub user to Mox's discord 
 
 # Text Guides
 
+<br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+
 ## Compatible USBs
 
 VPXs will work on most USB 3.0 drives, but it is highly recommended you use a USB drive specifically from the list of compatible USBs below:
@@ -76,6 +80,8 @@ The benefits are 2 fold:
 <br>
 <br>
 
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+
 ## Partition USB for VPXS
 
 Once you have your USB, you need to format/partition it.
@@ -86,15 +92,21 @@ Once you have your USB, you need to format/partition it.
 - Option 2) Dual Partition (VPXS/BOYG, and FDX/AtGames additional storage) <br>
   [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 ### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 ## Linking my GitHub user to the Legends Unchained bot
 
@@ -122,13 +134,20 @@ So for example: `!update-github-account TheOminousOsie`
 
 ## Table Manager
 
+<br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+
 ### What is the Table Manager?
 
 The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate to on your PC/mobile. 
 Once on the website, you will have all the functions you need to add/manage/remove/repair VPXS tables on your USB!
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 ### How do I add the Table Manager to my USB? 
 
@@ -144,8 +163,11 @@ Make sure your drive has an `external` folder on the root, and then copy the `lu
 
 Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 ### Connecting to the Table Manager 
 
@@ -165,8 +187,11 @@ Troubleshooting:
 - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL. 
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 ### Updating your files using Table Manager 
 

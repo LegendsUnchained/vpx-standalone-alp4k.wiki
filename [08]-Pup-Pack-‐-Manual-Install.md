@@ -36,7 +36,8 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
    - [Step 6) Create 'pupvideos' and Upload our Pup Folder]()
    - [Step 7) Delete any b2s files]()<br><br>
 - [Common Issues](#common-issues)
-   - [I don't have any Backglass](#i-dont-have-any-backglass)
+   - [I Don't Have Any Backglass](#i-dont-have-any-backglass)
+   - [My Table is Flickering]()
 
 <br>
 <br>

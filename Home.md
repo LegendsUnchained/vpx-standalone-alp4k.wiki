@@ -49,7 +49,7 @@ Let me run through the various pages of the wiki:
   &nbsp;&nbsp;- _Text guides!_ <br>
   &nbsp;&nbsp;- _Basic information on the Table Manager!_<br><br>
 
-- [[03] Table Manager ‐ Wizard](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B03%5D-Table-Manager-%E2%80%90-Wizard) <br>
+- [[03] Table Manager ‐ Wizard](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B03%5D-%F0%9F%92%9A-Table-Manager-%E2%80%90-Wizard) <br>
   This page teaches you how to use the Wizard to install VPXS tables! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _What is the 'Wizard'?_ <br>

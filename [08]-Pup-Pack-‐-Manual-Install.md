@@ -55,7 +55,7 @@ The basic premise of installing a pup pack is:
 
 6) Extract the `use_these_pup_files.zip` folder so you have the unzipped files. <br>
    You should see files (and potentially additional folders), not just a folder.<br>
-   If there is just a single folder then look inside the folder.
+   If there is just a single folder then look inside that folder.
 
 7) Copy those files into the important pup pack media folder. For example into the _'jpsdeadpool'_ folder.
 

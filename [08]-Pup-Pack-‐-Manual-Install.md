@@ -80,7 +80,7 @@ The basic premise of installing a pup pack is:
 5) Download the `use_these_pup_files.zip` for that table from the repository
 
 6) Extract the `use_these_pup_files.zip` folder so you have the unzipped files. <br>
-   You should see files (and potentially additional folders), not just a folder.<br>
+   You should see files (and potentially additional folders), not just a single folder.<br>
    If there is just a single folder then look inside that folder.
 
 7) Copy those files into the important pup pack media folder. 

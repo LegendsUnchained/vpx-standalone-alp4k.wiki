@@ -61,7 +61,7 @@ Once you have been granted access to the bot, you will be asked for your 4KP's U
 
 There are 2 ways to get your UUID:
 
-1) #### Via ArcadeNet
+1) #### _Via ArcadeNet_
    - Visit [AtGames ArcadeNet](https://www.atgames.net/arcadenet) and log into your account
    - Click on your profile dropdown, and select `My Account`
    - <img src="https://i.imgur.com/KqhiLie.png" width="500">
@@ -70,7 +70,9 @@ There are 2 ways to get your UUID:
    - If you have multiple AtGames devices, your 4KP will be the one that starts with '9' 
    - <img src="https://i.imgur.com/eZ7YkHf.png" width="500"> 
 
-2) #### Via your 4KP Settings
+<br>
+
+2) #### _Via your 4KP Settings_
    - Turn on your 4KP and navigate to the `Settings` tab
    - Go to `Device Info`
    - <img src="https://i.imgur.com/Eu6XW7r.jpeg" width="300"> 

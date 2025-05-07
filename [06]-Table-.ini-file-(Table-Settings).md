@@ -1328,14 +1328,12 @@ VPinball =
 
 ```
 
-
-
 <br>
 <br>
-
+<br>
 <hr>
 
-[Back to the top](#resolution-settings)
+[Back to the top](#repo-content-pjax-container)
 
 <br>
 <br>

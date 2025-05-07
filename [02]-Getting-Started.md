@@ -9,6 +9,8 @@ From this point onwards in the Wiki you will need to be a member of the VPXS 4KP
 
 If you are not, then please read this article for information on how to join! 
 
+[[] ](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
+
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/90f785bb-3c86-4f8f-b5dd-ff95e371b7f7)

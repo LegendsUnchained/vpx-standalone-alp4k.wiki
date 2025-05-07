@@ -132,8 +132,8 @@ The first step here is just getting an understanding of our basic pup pack parts
 So given the above information in the readme: 
 1) We will be downloading a zip called `JWPUP.rar`
 2) We will extract it and get the important folder `johnwick`
-3) We will download the `use_these_pup_files.zip` from the repo and extract it
 4) We will upload the `johnwick` folder into the normal `pupvideos` folder
+3) We will download the `use_these_pup_files.zip` from the repo and extract it
 5) We will copy the extracted `use_these_pup_files.zip` files into `pupvideos/johnwick` and override
 
 <br>

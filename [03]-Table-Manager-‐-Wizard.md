@@ -23,7 +23,7 @@
 
 ## _What is the TM (Table Manager) Wizard?_
 
-> ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[2] Set up your USB Drive - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive#table-manager)
+> ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[2] Getting Started - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Getting-Started#table-manager)
 
 <br>
 

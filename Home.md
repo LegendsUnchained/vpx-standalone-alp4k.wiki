@@ -42,7 +42,7 @@ Let me run through the various pages of the wiki:
 
 💚💚 These pages should get you off the ground and playing your first VPXS tables!
 
-- [[02] Set up your USB Drive](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive) <br>
+- [[02] Getting Started](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Getting-Started) <br>
   This page runs through the basics of getting your USB ready for the VPXS 4KP beta. <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Video guides!_ <br>

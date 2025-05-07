@@ -123,7 +123,6 @@ Let me run through the various pages of the wiki:
 <br>
 <br>
 <br>
-<br>
 <hr>
 
 [Back to the top](#welcome-to-the-vpxs-4kp-project-wiki-)

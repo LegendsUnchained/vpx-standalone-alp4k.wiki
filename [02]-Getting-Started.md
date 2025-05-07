@@ -7,9 +7,9 @@
 ## ⚠️ PLEASE READ FIRST ⚠️
 From this point onwards in the Wiki you will need to be a member of the VPXS 4KP beta. 
 
-If you are not, then please read this article for information on how to join! 
+If you are not, then please read this article for more information on how to join! 
 
-[[01] Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
+🗝️ [[01] Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
 
 <br>
 

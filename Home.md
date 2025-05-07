@@ -17,7 +17,7 @@
 <br>
 <br>
 
-## _New to the beta?_
+## _Just Joined The Beta?_
 
 Congratulations on joining the beta! 🎉
 

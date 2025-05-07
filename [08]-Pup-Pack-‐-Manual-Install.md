@@ -36,7 +36,7 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 ![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
 
-# Basic Puppack Overview:
+# _Basic Puppack Overview:_
 
 <br>
 
@@ -64,7 +64,7 @@ The basic idea is we are going to download the pup pack media, replace the neces
 
 ![bg2](https://github.com/user-attachments/assets/a4ce4b1d-0cc8-415a-ad33-3690bc108f69)
 
-## General Installation Steps:
+## _General Installation Steps:_
 
 The basic premise of installing a pup pack is:
 
@@ -102,7 +102,7 @@ The basic premise of installing a pup pack is:
 
 ![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
 
-# Detailed Walkthrough (John Wick):
+# _Detailed Walkthrough (John Wick):_
 
 > ***Note:*** As of the time of writing this article, John Wick is not in the Wizard. <br> That may change in the future, but the general steps will remain similar for other manual puppack tables.
 
@@ -110,7 +110,7 @@ The basic premise of installing a pup pack is:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## Step 1) Carefully read through the README instructions
+## _Step 1) Carefully read through the README instructions_
 
 At the time of writing, John Wicks README steps look like this:
 
@@ -141,18 +141,25 @@ So given the above information in the readme:
 
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## _Step 2) Download the Pup Pack Files_
+
+<br>
+<br>
 <br>
 <br>
 
 ![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
 
-# Common Issues:
+# _Common Issues:_
 
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## I don't have any Backglass
+## _I don't have any Backglass_
 
 The most likely reason for this is that you have not got the folder structure correct. 
 

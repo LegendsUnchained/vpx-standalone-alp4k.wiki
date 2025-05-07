@@ -1,6 +1,8 @@
+
 <br>
-<hr>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/90f785bb-3c86-4f8f-b5dd-ff95e371b7f7)
+
 
 ## ⚠️ PLEASE READ FIRST ⚠️
 Manually added puppacks are <u>_not_</u> supported by the VPXS 4KP team. <br>
@@ -12,17 +14,22 @@ Please use the Wizard to install puppacks wherever possible.
 
 The purpose of this wiki page is to give you all the tools you need to resolve any issues yourself.
 
-<hr>
-<hr>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/90f785bb-3c86-4f8f-b5dd-ff95e371b7f7)
+
 <br>
 <br>
+<br>
+
 
 **Table of Contents**
 - [High Level Overview](#high-level-overview)
 - [High Level Installation Steps](#high-level-installation-steps)
 
 <br>
-<br>
+
+![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
 
 ## High Level Overview:
 

@@ -1,3 +1,22 @@
+
+<br>
+
+![bg2](https://github.com/user-attachments/assets/90f785bb-3c86-4f8f-b5dd-ff95e371b7f7)
+
+
+## ⚠️ PLEASE READ FIRST ⚠️
+From this point onwards in the Wiki you will need to be a member of the VPXS 4KP beta. 
+
+If you are not, then please read this article for information on how to join! 
+
+<br>
+
+![bg2](https://github.com/user-attachments/assets/90f785bb-3c86-4f8f-b5dd-ff95e371b7f7)
+
+<br>
+<br>
+<br>
+
 **Table of Contents**
 - [Video Guides](#Video-Guides)
    - [Setting up my USB - Start to Finish](#setting-up-my-usb---start-to-finish) 

@@ -1,12 +1,12 @@
 
 **Table of Contents**
 - [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
-   - [How does it work?](#how-does-it-work)  
-   - [Why isn't this public yet?](#why-isnt-this-public-yet)
-   - [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)  
-   - [So what exactly are we building here?](#so-what-exactly-are-we-building-here)  
-   - [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  
-   - [Do I have to pay?](#do-i-have-to-pay)  
+- [How does it work?](#how-does-it-work)  
+- [Why isn't this public yet?](#why-isnt-this-public-yet)
+- [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)  
+- [So what exactly are we building here?](#so-what-exactly-are-we-building-here)  
+- [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  
+- [Do I have to pay?](#do-i-have-to-pay)  
 
 
 <br>
@@ -33,7 +33,7 @@ The main goals of the project:
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 
-### _How does it work?_
+## _How does it work?_
 
 AtGames Legends 4KP has a subset of features called 'Advanced Features'. One of those features allows you to run external applications on the 4KP.
 Alongside that, recently the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. ([Link to VPXS project](https://github.com/vpinball/vpinball/tree/master/standalone))
@@ -45,7 +45,7 @@ Leveraging the 4KP's external applications functionality, and VPX Standalone's a
 
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
-### _Why isn't this public yet?_
+## _Why isn't this public yet?_
 
 The point of the project is not to simply _'run VPX tables on the 4KP'_... The goal is to vastly simplify how difficult it is to get a VPX table running for everyday users.
 
@@ -61,7 +61,7 @@ Having a library of tables, that can all be installed in ~30 seconds or less, wi
 
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
-### _Can this replace my OTG PC / Buying Native 4KP Tables?_
+## _Can this replace my OTG PC / Buying Native 4KP Tables?_
 
 VPXS <u>does not</u> run tables as well as a dedicated gaming PC will. <br>
 VPXS <u>does not</u> run tables as well as the native tables will run.
@@ -83,7 +83,7 @@ This is the 'everyman' solution to VPX gameplay on the 4KP.
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 
-### _So what exactly are we building here?_
+## _So what exactly are we building here?_
 
 There are 3 components to VPXs on the 4KP:
 - VPX Standalone
@@ -117,7 +117,7 @@ Table Manager is also developed by us! New features are being added constantly.
 
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
-### _What security is in place to protect the VPX community?_
+## _What security is in place to protect the VPX community?_
 
 The safety of the VPX community is taken extremely seriously within this project.
 Below are just a few of the ways we are taking security into consideration:
@@ -133,7 +133,7 @@ Below are just a few of the ways we are taking security into consideration:
 
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
-### _Do I have to pay?_
+## _Do I have to pay?_
 
 <ins>**Do not pay for this software!**</ins>
 

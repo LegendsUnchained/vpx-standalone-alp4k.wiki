@@ -18,6 +18,10 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
 
 <br>
+
+![bg](https://github.com/user-attachments/assets/50cbef85-6e34-4b37-84fc-a8ea194007bf)
+
+<br>
 <br>
 
 ## _Just Joined The Beta?_

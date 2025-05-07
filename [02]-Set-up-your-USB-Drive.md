@@ -194,3 +194,9 @@ Once done, do the same for the `launcher` tab.
 <br>
 <br>
 <br>
+<hr>
+
+[Back to the top](#repo-content-pjax-container)
+
+<br>
+<br>

@@ -50,7 +50,7 @@ The basic idea is we are going to download the pup pack media, replace the neces
 <br>
 <br>
 
-<img width="750" src="https://github.com/user-attachments/assets/e615de48-0d9a-442d-a3d4-b209c6d4fcaa" />
+<img width="500" src="https://github.com/user-attachments/assets/e615de48-0d9a-442d-a3d4-b209c6d4fcaa" />
 
 <br>
 <br>

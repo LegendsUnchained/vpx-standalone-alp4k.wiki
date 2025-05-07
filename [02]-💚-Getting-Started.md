@@ -29,12 +29,12 @@ If you are not, then please read this article for more information on how to joi
       - [Single Partition [Just VPXS]](#single-partition-just-vpxs)
       - [Dual Partition [VPXS, and FDX/AtGames additional storage]](#dual-partition-vpxs-and-fdxatgames-additional-storage)
       - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)
-   - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot-1)
-   - [Table Manager](#table-manager)  
-      - [What is the Table Manager?](#what-is-the-table-manager)
-      - [How do I add the Table Manager to my USB?](#how-do-i-add-the-table-manager-to-my-usb)
-      - [Connecting to the Table Manager](#connecting-to-the-table-manager)
-      - [Updating your files using Table Manager](#updating-your-files-using-table-manager)
+   - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot-1)<br><br>
+- [Table Manager](#table-manager)  
+   - [What is the Table Manager?](#what-is-the-table-manager)
+   - [How do I add the Table Manager to my USB?](#how-do-i-add-the-table-manager-to-my-usb)
+   - [Connecting to the Table Manager](#connecting-to-the-table-manager)
+   - [Updating your files using Table Manager](#updating-your-files-using-table-manager)
 
 <br>
 <br>
@@ -163,13 +163,13 @@ So for example: `!update-github-account TheOminousOsie`
 
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
-## _Table Manager_
+# _Table Manager_
 
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### _What is the Table Manager?_
+## _What is the Table Manager?_
 
 The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate to on your PC/mobile. 
 Once on the website, you will have all the functions you need to add/manage/remove/repair VPXS tables on your USB!
@@ -181,7 +181,7 @@ Once on the website, you will have all the functions you need to add/manage/remo
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### _How do I add the Table Manager to my USB?_ 
+## _How do I add the Table Manager to my USB?_ 
 
 Once on the beta, go to Max's Game Room Discord, and visit the #getting-started channel.
 
@@ -202,7 +202,7 @@ Unplug your USB from your PC and now plug it into the 4KP, once mounted, you sho
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### _Connecting to the Table Manager_ 
+## _Connecting to the Table Manager_ 
 
 First things first, on your 4KP go to Settings > Attract Mode and DISABLE the attract mode in-table option. 
 
@@ -227,7 +227,7 @@ Troubleshooting:
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### _Updating your files using Table Manager_ 
+## _Updating your files using Table Manager_ 
 
 On initial set up of your USB, your drive will be missing both the `launcher` file and the `bundle` file.  
 

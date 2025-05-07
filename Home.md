@@ -105,14 +105,14 @@ Let me run through the various pages of the wiki:
 
 ❤️❤️ These pages are for VPXS users with some decent hours under their belt, and should only be attempted once you are very comfortable with VPXS and how it all works.
 
-- [[08] ❤️ Pup Pack ‐ Manual Install](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B08%5D-Pup-Pack-%E2%80%90-Manual-Install) <br>
+- [[08] ❤️ Pup Pack ‐ Manual Install](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B08%5D-%E2%9D%A4%EF%B8%8F-Pup-Pack-%E2%80%90-Manual-Install) <br>
   This page runs through how to manually install a pup pack to your table! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _A warning!!_ <br>
   &nbsp;&nbsp;- _An overview on how pup packs work!_ <br>
   &nbsp;&nbsp;- _An in depth guide on installing the pup pack for Deadpool!_<br><br>
 
-- [[09] ❤️ Add a New Table to the Repo](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B09%5D-Add-a-New-Table-to-the-Repo) <br>
+- [[09] ❤️ Add a New Table to the Repo](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B09%5D-%E2%9D%A4%EF%B8%8F-Add-a-New-Table-to-the-Repo) <br>
   And finally once you are ready, this page explains how to add your own tables to our repository! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Video guides!_ <br>

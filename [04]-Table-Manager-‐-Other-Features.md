@@ -249,9 +249,11 @@ Once that is done, click `GO TO TABLE`, and the table manager will navigate to t
 From there, you can add the files/folders you need!
 
 <br>
+<br>
+<br>
 <hr>
 
-[Back to the top](#features)
+[Back to the top](#repo-content-pjax-container)
 
 <br>
 <br>

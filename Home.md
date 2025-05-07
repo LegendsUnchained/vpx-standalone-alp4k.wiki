@@ -3,6 +3,9 @@
 
 <br>
 
+![bg](https://github.com/user-attachments/assets/50cbef85-6e34-4b37-84fc-a8ea194007bf)
+
+
 ## _Let's start with some basics!_
 
 - 💬 The project primarily lives on Discord. Join in the conversation there! <br>

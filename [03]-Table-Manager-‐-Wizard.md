@@ -18,6 +18,10 @@
 <br>
 <br>
 
+![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
+
+<br>
+
 > ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[2] Set up your USB Drive - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive#table-manager)
 
 

@@ -22,7 +22,7 @@ If you are not, then please read this article for more information on how to joi
 **Table of Contents**
 - [Video Guides](#Video-Guides)
    - [Setting up my USB - Start to Finish](#setting-up-my-usb---start-to-finish) 
-   - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot)
+   - [Linking my GitHub user to the Legends Unchained bot](#linking-my-github-user-to-the-legends-unchained-bot) <br><br>
 - [Text Guides](#Text-Guides)
    - [Compatible USBs](#compatible-usbs) 
    - [Partition USB for VPXS](#Partition-USB-for-VPXs)  
@@ -36,6 +36,7 @@ If you are not, then please read this article for more information on how to joi
       - [Connecting to the Table Manager](#connecting-to-the-table-manager)
       - [Updating your files using Table Manager](#updating-your-files-using-table-manager)
 
+<br>
 <br>
 
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)

@@ -14,7 +14,7 @@
 
 ![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
-## How do I join the beta?
+## _How do I join the beta?_
 
 The private beta can be joined via the [Mox's Game Room](https://discord.gg/UMCCp7XZ) discord server.
 
@@ -28,7 +28,7 @@ Once you've joined the server, ensure you have the `VPX GL` channel role via `Ch
 
 Currently, the only only way to gain access to the beta is through server participation:
 
-#### Participation Reward
+### _Participation Reward_
    - Automatic access is given to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
    - When you have gained enough XP, you level up
@@ -54,7 +54,7 @@ Currently, the only only way to gain access to the beta is through server partic
 
 ![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
-## Finding your 4KP UUID
+## _Finding your 4KP UUID_
 
 Once you have been granted access to the bot, you will be asked for your 4KP's UUID. This is a unique code give to your individual 4KP. We need this value so we can grant your 4KP access to the VPX applications!
 
@@ -82,7 +82,7 @@ There are 2 ways to get your UUID:
 
 ![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
-## What Can I Do To Prepare For The Beta?
+## _What Can I Do To Prepare For The Beta?_
 
 <br>
 

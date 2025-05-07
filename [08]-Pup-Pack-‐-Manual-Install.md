@@ -28,6 +28,9 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 - [Basic Puppack Overview](#basic-puppack-overview)
    - [General Installation Steps](#general-installation-steps)
 - [Detailed Walkthrough (John Wick)](#detailed-walkthrough-john-wick)
+   - [Step 1) Carefully read through the README instructions](#step-1-carefully-read-through-the-readme-instructions)
+- [Common Issues](#common-issues)
+   - [I don't have any Backglass](#i-dont-have-any-backglass)
 
 <br>
 

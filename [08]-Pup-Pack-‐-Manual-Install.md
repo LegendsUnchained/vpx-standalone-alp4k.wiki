@@ -32,7 +32,7 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 ![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
 
-## Basic Puppack Overview:
+# Basic Puppack Overview:
 
 <br>
 
@@ -90,6 +90,39 @@ The basic premise of installing a pup pack is:
    > Deadpool for example its `external/vpx-deadpool/pupvideos/jpsdeadpool/ {all the files/folders}`
 
 10) Delete any `.directb2s` files you have in the `external/vpx-{table}` folder
+
+<br>
+<br>
+
+![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
+
+# Detailed Walkthrough (John Wick):
+
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+--
+
+
+<br>
+<br>
+
+![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
+
+# Common Issues:
+
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## I don't have any Backglass
+
+The most likely reason for this is that you have not got the folder structure correct. 
+
+Make sure to re-read the repo README instructions again very carefully. 
+
+The basic folder structure is `/External/vpx-{table}/pupvideos/{puppack folder}/{puppack files}`
 
 <br>
 <br>

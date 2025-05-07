@@ -33,6 +33,10 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 ## High Level Overview:
 
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
 This is a high level overview of how manually installing a pup pack works in VPXS.
 
 There are 3 components to a PUP pack: 

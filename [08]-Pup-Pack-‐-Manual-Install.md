@@ -25,14 +25,14 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 
 **Table of Contents**
-- [High Level Overview](#high-level-overview)
-- [High Level Installation Steps](#high-level-installation-steps)
+- [Basic Puppack Overview](#basic-puppack-overview)
+- [General Installation Steps](#general-installation-steps)
 
 <br>
 
 ![bg](https://github.com/user-attachments/assets/0aa3b425-430d-45d4-bbe2-228c74a20bc1)
 
-## High Level Overview:
+## Basic Puppack Overview:
 
 <br>
 
@@ -52,7 +52,7 @@ The basic idea is we are going to download the pup pack media, replace the neces
 
 ![bg2](https://github.com/user-attachments/assets/a4ce4b1d-0cc8-415a-ad33-3690bc108f69)
 
-## High Level Installation Steps:
+## General Installation Steps:
 
 The basic premise of installing a pup pack is:
 

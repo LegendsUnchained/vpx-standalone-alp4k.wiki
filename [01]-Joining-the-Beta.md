@@ -86,6 +86,8 @@ There are 2 ways to get your UUID:
 
 <br>
 
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
 ### Purchase Compatible USB
 
 You can purchase your USB so you are ready!
@@ -111,15 +113,11 @@ The benefits are 2 fold:
 
 Once you have your USB, you need to format/partition it.
 
-Option 1) Single Partition [Just VPXS] 
+- Option 1) Single Partition (Just VPXS/BOYG) <br>
+  [Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
 
-[Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
-
-<br>
-
-Option 2) Dual Partition [VPXS, and FDX/AtGames additional storage]
-
-[Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
+- Option 2) Dual Partition (VPXS/BOYG, and FDX/AtGames additional storage) <br>
+  [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
 <br>
 <br>

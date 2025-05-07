@@ -30,6 +30,9 @@ The main goals of the project:
 <br>
 <br>
 
+![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+
+
 ### How does it work?
 
 AtGames Legends 4KP has a subset of features called 'Advanced Features'. One of those features allows you to run external applications on the 4KP.
@@ -39,6 +42,8 @@ Leveraging the 4KP's external applications functionality, and VPX Standalone's a
 
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 ### Why isn't this public yet?
 
@@ -50,8 +55,11 @@ We are building supporting tools like the Table Manager and Wizard to specifical
 
 Having a library of tables, that can all be installed in ~30 seconds or less, with no VPX knowledge needed. _That's_ the goal!
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 ### Can this replace my OTG PC / Buying Native 4KP Tables?
 
@@ -68,8 +76,11 @@ Running VPXS from USB is really convenient, the Table Manager makes adding table
 
 This is the 'everyman' solution to VPX gameplay on the 4KP.
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 
 ### So what exactly are we building here?
@@ -100,8 +111,11 @@ Legends Unchained Table Manager, is a application that runs on the 4KP, that sta
 Table Manager is also developed by us! New features are being added constantly.
 
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 ### What security is in place to protect the VPX community?
 
@@ -116,6 +130,8 @@ Below are just a few of the ways we are taking security into consideration:
 
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
 ### Do I have to pay?
 

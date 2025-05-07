@@ -102,3 +102,11 @@ Please ensure your files are named:
 | VPReg.ini | :x: | Registry emulation file. If high scores are in the file, ensure the following initials are used JSM, CTH, NIX, VPX |
 
 <br>
+<br>
+<br>
+<hr>
+
+[Back to the top](#repo-content-pjax-container)
+
+<br>
+<br>

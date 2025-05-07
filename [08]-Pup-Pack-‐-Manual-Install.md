@@ -91,7 +91,7 @@ The basic premise of installing a pup pack is:
    Click 'Ok' / 'Override'
 
 9) Upload that folder into your TM within the standard puppack folder `pupvideos` (`external/vpx-{table}/pupvideos/`)
-   > Deadpool for example its `external/vpx-deadpool/pupvideos/jpsdeadpool/ {all the files/folders}`
+   > Deadpool for example its `external/vpx-deadpool/pupvideos/jpsdeadpool/{all the files/folders}`
 
 10) Delete any `.directb2s` files you have in the `external/vpx-{table}` folder
 

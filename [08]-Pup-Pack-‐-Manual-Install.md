@@ -184,6 +184,16 @@ While on the repo README page, [John Wicks README](https://github.com/LegendsUnc
 
 <br>
 
+Click on the `use_these_pup_files.zip` file name
+
+<img width="300" alt="Untit23led" src="https://github.com/user-attachments/assets/f9af468c-b64e-4134-96ae-fdf65d3aa070" />
+
+<br>
+
+and then on the download button:
+
+<img width="700" alt="Untit3233led" src="https://github.com/user-attachments/assets/10ef0948-a24d-42f0-b16b-cfb75a62605a" />
+
 
 <br>
 <br>

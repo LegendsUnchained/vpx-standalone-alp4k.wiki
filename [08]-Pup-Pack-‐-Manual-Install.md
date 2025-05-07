@@ -196,6 +196,15 @@ and then on the download button:
 
 <img width="700" alt="Untit3233led" src="https://github.com/user-attachments/assets/10ef0948-a24d-42f0-b16b-cfb75a62605a" />
 
+<br>
+<br>
+<br>
+
+Finally, extract those files too: 
+
+<img width="300" src="https://github.com/user-attachments/assets/9856ea90-4bcf-4fc8-a6fa-8ef9f84b8abb" />
+
+
 
 <br>
 <br>

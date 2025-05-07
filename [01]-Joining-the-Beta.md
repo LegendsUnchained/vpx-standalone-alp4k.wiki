@@ -77,9 +77,9 @@ There are 2 ways to get your UUID:
 2) #### _Via your 4KP Settings_
    - Turn on your 4KP and navigate to the `Settings` tab
    - Go to `Device Info` <br><br>
-     <img src="https://i.imgur.com/Eu6XW7r.jpeg" width="300"> 
+     <img src="https://i.imgur.com/Eu6XW7r.jpeg" width="200"> 
    - The UUID will be second from the top <br><br>
-     <img src="https://i.imgur.com/QPBJc9S.png" width="300"> 
+     <img src="https://i.imgur.com/QPBJc9S.png" width="200"> 
 
 <br>
 <br>

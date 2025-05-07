@@ -37,6 +37,7 @@ What This Video Covers:
 - Basic troubleshooting tips — including how to apply BASS fixes and upload logs to get help if something goes wrong
 
 <br>
+<br>
 
 ## Linking my GitHub user to the Legends Unchained bot
 
@@ -47,7 +48,7 @@ What This Video Covers:
 Short video tutorial specifically for linking your GitHub user to Mox's discord and the Legends Unchained Bot!
 
 <br>
-
+<br>
 <br>
 
 # Text Guides
@@ -68,6 +69,7 @@ The benefits are 2 fold:
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
 <br>
+<br>
 
 ## Partition USB for VPXS
 
@@ -82,11 +84,13 @@ The benefits are 2 fold:
 [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
 <br>
+<br>
 
 ### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
+<br>
 <br>
 
 ## Linking my GitHub user to the Legends Unchained bot
@@ -106,6 +110,8 @@ So for example: `!update-github-account TheOminousOsie`
 <img src="https://github.com/user-attachments/assets/e631d505-957f-426d-9b42-f178cef63d87" width=400 />
 
 <br>
+<br>
+<br>
 
 ## Table Manager
 
@@ -114,6 +120,7 @@ So for example: `!update-github-account TheOminousOsie`
 The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate to on your PC/mobile. 
 Once on the website, you will have all the functions you need to add/manage/remove/repair VPXS tables on your USB!
 
+<br>
 <br>
 
 ### How do I add the Table Manager to my USB? 
@@ -130,6 +137,7 @@ Make sure your drive has an `external` folder on the root, and then copy the `lu
 
 Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
 
+<br>
 <br>
 
 ### Connecting to the Table Manager 
@@ -150,6 +158,7 @@ Troubleshooting:
 - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL. 
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
 
+<br>
 <br>
 
 ### Updating your files using Table Manager 
@@ -173,4 +182,6 @@ This may take a little while, please be patient.
 Once done, do the same for the `launcher` tab. 
 
 
+<br>
+<br>
 <br>

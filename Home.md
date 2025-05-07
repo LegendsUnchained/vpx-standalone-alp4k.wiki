@@ -36,6 +36,8 @@ Let me run through the various pages of the wiki:
 <br>
 <br>
 
+![bg2](https://github.com/user-attachments/assets/3c2b6374-337f-445a-9352-0501e2880361)
+
 ### 💚 Beginner Guides:
 
 💚💚 These pages should get you off the ground and playing your first VPXS tables!

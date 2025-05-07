@@ -104,7 +104,7 @@ The basic premise of installing a pup pack is:
 
 # Detailed Walkthrough (John Wick):
 
-> ***Note:*** As of the time of writing this article, John Wick is not in the Wizard. <br> That may change in the future, but the general steps will remain similar.
+> ***Note:*** As of the time of writing this article, John Wick is not in the Wizard. <br> That may change in the future, but the general steps will remain similar for other manual puppack tables.
 
 <br>
 

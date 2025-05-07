@@ -21,9 +21,6 @@
 
 ![bg](https://github.com/user-attachments/assets/50cbef85-6e34-4b37-84fc-a8ea194007bf)
 
-<br>
-<br>
-
 ## _Just Joined The Beta?_
 
 Congratulations on joining the beta! 🎉

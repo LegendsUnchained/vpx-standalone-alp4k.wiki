@@ -1,10 +1,10 @@
 **Table of Contents**
 - [How do I join the beta?](#how-do-i-join-the-beta)  
-   - [Participation Code](#participation-code)  
+   - [Participation Code](#participation-code)  <br><br>
    <!-- - [Event / One-Off Code Drops](#event--one-off-code-drops) -->
 - [Finding your 4KP UUID](#finding-your-4kp-uuid)  
    - [Via ArcadeNet](#via-arcadenet)  
-   - [Via your 4KP Settings](#via-your-4kp-settings)  
+   - [Via your 4KP Settings](#via-your-4kp-settings)  <br><br>
 - [What Can I Do To Prepare For The Beta?](#what-can-i-do-to-prepare-for-the-beta)
    - [Purchase Compatible USB](#purchase-compatible-usb)
    - [Partition USB for VPXS](#partition-usb-for-vpxs)

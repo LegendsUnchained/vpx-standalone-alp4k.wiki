@@ -28,7 +28,10 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 - [Basic Puppack Overview](#basic-puppack-overview)
    - [General Installation Steps](#general-installation-steps)
 - [Detailed Walkthrough (John Wick)](#detailed-walkthrough-john-wick)
-   - [Step 1) Carefully read through the README instructions](#step-1-carefully-read-through-the-readme-instructions)
+   - [Step 1) Install the Basic Table as Normal](#step-1-install-the-basic-table-as-normal)
+   - [Step 2) Carefully read through the README instructions](#step-2-carefully-read-through-the-readme-instructions)
+   - [Step 3) Download the Pup Pack Files](#step-3-download-the-pup-pack-files)
+   - [Step 4) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together](#step-4-merge-the-pup-pack-files-and-the-use_these_pup_files-files-together)
 - [Common Issues](#common-issues)
    - [I don't have any Backglass](#i-dont-have-any-backglass)
 
@@ -110,7 +113,7 @@ The basic premise of installing a pup pack is:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## _Step 1) Install the basic table as normal_
+## _Step 1) Install the Basic Table as Normal_
 
 The first step is installing the table as normal. Take all the files from the repo, and use the [Add Table - Manual](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-Table-Manager-%E2%80%90-Other-Features#add-table---manual) page, and follow any README instructions to install the table.
 
@@ -211,7 +214,7 @@ Finally, extract those files too:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## _Step 4) Merge the Pup pack files, and the 'use_these_pup_files' files, Together_
+## _Step 4) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together_
 
 
 

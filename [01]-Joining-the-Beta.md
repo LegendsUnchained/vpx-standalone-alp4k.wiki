@@ -16,6 +16,10 @@
 
 ## _How do I join the beta?_
 
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
 The beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxsgameroom) discord server.
 
 <br>
@@ -59,6 +63,10 @@ Currently, the only only way to gain access to the beta is through server partic
 ![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
 ## _Finding your 4KP UUID_
+
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
 Once you have been granted access to the bot, you will be asked for your 4KP's UUID. This is a unique code give to your individual 4KP. We need this value so we can grant your 4KP access to the VPX applications!
 

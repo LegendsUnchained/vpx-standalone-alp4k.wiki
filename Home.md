@@ -66,28 +66,28 @@ Let me run through the various pages of the wiki:
 
 🧡🧡 These pages should be read once you are a little more familiar with your USB, and have successfully installed some Wizard tables!
 
-- [[04] 🧡 Table Manager ‐ Other Features](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-Table-Manager-%E2%80%90-Other-Features) <br>
+- [[04] 🧡 TM ‐ Other Features](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-%F0%9F%A7%A1-TM-%E2%80%90-Other-Features) <br>
   Here you can learn about the other features built into the Table Manager, and even how to manually install tables! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Table has missing sounds? BASS fix it!_ <br>
   &nbsp;&nbsp;- _How do I get the .VBS file?_ <br>
   &nbsp;&nbsp;- _How do use the 'Add Table - Manual' page!_<br><br>
 
-- [[05] 🧡 Table Install FAQs](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B05%5D-Table-Install-FAQs) <br>
+- [[05] 🧡 Table Install FAQs](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B05%5D-%F0%9F%A7%A1-Table-Install-FAQs) <br>
   This atricle is to help you diagnose and resolve any issues you are having with your tables. <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Help conveniently divided between Table / Backglass / DMD categories!_ <br>
   &nbsp;&nbsp;- _Guides on how to change the volume!_ <br>
   &nbsp;&nbsp;- _Fix for your DMD getting cut off the left side!_<br><br>
 
-- [[06] 🧡 Table .ini file (Table Settings)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B06%5D-Table-.ini-file-(Table-Settings)) <br>
+- [[06] 🧡 Table .ini file (Table Settings)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B06%5D-%F0%9F%A7%A1-Table-.ini-file-(Table-Settings)) <br>
   This page contains all the information you need to tweak your table settings! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _How to increase FPS or Resolution!_ <br>
   &nbsp;&nbsp;- _How to remap buttons!_ <br>
   &nbsp;&nbsp;- _How to make the DMD fullscreen!_<br><br>
 
-- [[07] 🧡 Extra Table Customisation](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B07%5D-Extra-Table-Customisation) <br>
+- [[07] 🧡 Extra Table Customisation](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B07%5D-%F0%9F%A7%A1-Extra-Table-Customisation) <br>
   Here you can further customise your tables! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _How to change the DMD colours!_ <br>

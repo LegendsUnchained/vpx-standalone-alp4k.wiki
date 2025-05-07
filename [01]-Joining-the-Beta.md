@@ -94,7 +94,7 @@ There are 2 ways to get your UUID:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-### Purchase Compatible USB
+### _Purchase Compatible USB_
 
 You can purchase your USB so you are ready!
 
@@ -115,7 +115,7 @@ The benefits are 2 fold:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-### Partition USB for VPXS
+### _Partition USB for VPXS_
 
 Once you have your USB, you need to format/partition it.
 
@@ -131,7 +131,7 @@ Once you have your USB, you need to format/partition it.
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
 
-### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
+### _Can I still have my Attract Mode videos/BYOGs/Menu music files? _
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 

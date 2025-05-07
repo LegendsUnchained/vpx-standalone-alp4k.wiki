@@ -43,19 +43,28 @@ The basic idea is we are going to download the pup pack media, replace the neces
 The basic premise of installing a pup pack is:
 
 1) Download the pup pack media
-2) Extract the pup pack media zip/rar file so that you have all the files
+
+2) Extract the pup pack media zip/rar file so that you have all the unzipped files
+
 3) Within the pup pack media, there should be specific folder we need. <br>
-   > Deadpool for example its _'jpsdeadpool'_ (From the instructions: `Extract the folder 'jpsdeadpool' from the puppack zip`)
+   > Deadpool for example its the _'jpsdeadpool'_ folder (From the instructions: `Extract the folder 'jpsdeadpool' from the puppack zip`)
+
 4) Take that folder and put it somewhere you can find later
+
 5) Download the `use_these_pup_files.zip` for that table from the repository
-6) Extract the `use_these_pup_files.zip` folder. <br>
+
+6) Extract the `use_these_pup_files.zip` folder so you have the unzipped files. <br>
    You should see files (and potentially additional folders), not just a folder.<br>
-   If there is just a folder then look inside the folder.
+   If there is just a single folder then look inside the folder.
+
 7) Copy those files into the important pup pack media folder. For example into the _'jpsdeadpool'_ folder.
-8) YOU SHOULD GET A WARNING THAT YOU ARE GOING TO OVERRIDE FILES! <br>
-   This is really important, if you don't then you've not copied the files correctly. <br>
-   Click 'Ok'
+
+8) **YOU SHOULD GET A WARNING THAT YOU ARE GOING TO OVERRIDE FILES!** <br>
+   This is really important, if you don't then you've not copied the files correctly and need to try again. <br>
+   Click 'Ok' / 'Override'
+
 9) Upload that folder into your TM within `external/vpx-{table}/pupvideos/`
+
 10) Delete any `.directb2s` files you have in the `external/vpx-{table}` folder
 
 <br>

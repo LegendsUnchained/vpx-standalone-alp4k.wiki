@@ -19,6 +19,8 @@
 <br>
 <br>
 
+![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
+
 ## Updates
 
 All updates to the launchers, VPXS bundle, and the Table Manager itself, are done through the Table Manager!
@@ -105,6 +107,9 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 <br>
 <br>
 <br>
+<br>
+
+![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
 
 ## Add Table - Manual
 

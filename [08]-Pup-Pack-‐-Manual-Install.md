@@ -112,7 +112,8 @@ The basic premise of installing a pup pack is:
 
 At the time of writing, John Wicks README steps look like this:
 
-![Screenshot 2025-05-07 173609](https://github.com/user-attachments/assets/ee4f55ce-2121-49b9-8f42-99779582db85)
+![Screenshot 2025-05-07 173609](https://github.com/user-attachments/assets/a1da09dd-593c-4d9f-b695-9483005e3a10)
+
 
 <br>
 

@@ -79,4 +79,9 @@ The basic premise of installing a pup pack is:
 <br>
 <br>
 <br>
+<hr>
+
+[Back to the top](#repo-content-pjax-container)
+
+<br>
 <br>

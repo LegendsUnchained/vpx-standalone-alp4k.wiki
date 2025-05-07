@@ -124,7 +124,8 @@ The first step here is just getting an understanding of our basic pup pack parts
    That is on line 5 `Download the puppack JWPUP.rar from link listed above.`
 
 - ***USB folder location:*** <br>
-   This is on lines 7, and 8. `Extract the folder johnwick from the puppack archive, and put it in the pupvideos folder.`
+   This is on lines 7, and 8. `Extract the folder johnwick from the puppack archive, and put it in the pupvideos folder.` <br>
+   So the folder location will be `external/vpx-johnwick/pupvideos/johnwick`
 
 - ***use_these_pup_files.zip:*** <br>
    That information is on line 8 `Unzip the use_these_pup_files.zip and place them inside the pupvideos/johnwick folder, and overwrite files if prompted.`

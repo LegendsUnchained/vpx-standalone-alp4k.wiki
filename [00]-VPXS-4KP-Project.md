@@ -20,7 +20,7 @@ VPX Standalone for 4KP (VPXS or VPXS 4KP for short) is a community driven projec
 The main goals of the project: 
 - _Get VPXS tables running, and optimised, for the 4KP!_
 - _Build supporting tools that make it as easy as possible for the average person to install VPX tables!_
-- _Build a lovely supporting community along side the project!_
+- _Build a lovely supporting community alongside the project!_
 
 <br>
 

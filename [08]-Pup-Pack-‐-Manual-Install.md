@@ -34,9 +34,9 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
    - [Step 4) Download the 'use_these_pup_files.zip'](#step-4-download-the-use_these_pup_fileszip)
    - [Step 5) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together](#step-5-merge-the-pup-pack-files-and-the-use_these_pup_files-files-together)
    - [Step 6) Create 'pupvideos' and Upload our Pup Folder]()
-   - [Step 7) Delete any b2s files]()<br><br>
+   - [Step 7) Delete any b2s Files]()<br><br>
 - [Common Issues](#common-issues)
-   - [I Don't Have Any Backglass](#i-dont-have-any-backglass)
+   - [I don't have any Backglass](#i-dont-have-any-backglass)
    - [My Table is Flickering]()
 
 <br>

@@ -517,14 +517,12 @@ You can see that name in `Your Profile`, its the same name you sent to the Legen
 <br>
 <br>
 <br>
-
 <hr>
 
-[Back to the top](#table-preview-image-is-broken) 
+[Back to the top](#repo-content-pjax-container)
 
 <br>
 <br>
-
 
 
 

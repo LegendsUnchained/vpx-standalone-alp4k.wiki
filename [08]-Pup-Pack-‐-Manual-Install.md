@@ -26,7 +26,8 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 
 **Table of Contents**
 - [Basic Puppack Overview](#basic-puppack-overview)
-- [General Installation Steps](#general-installation-steps)
+   - [General Installation Steps](#general-installation-steps)
+- [Detailed Walkthrough (John Wick)](#detailed-walkthrough-john-wick)
 
 <br>
 

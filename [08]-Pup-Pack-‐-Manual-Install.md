@@ -32,7 +32,8 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
    - [Step 1) Install the Basic Table as Normal](#step-1-install-the-basic-table-as-normal)
    - [Step 2) Carefully read through the README instructions](#step-2-carefully-read-through-the-readme-instructions)
    - [Step 3) Download the Pup Pack Files](#step-3-download-the-pup-pack-files)
-   - [Step 4) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together](#step-4-merge-the-pup-pack-files-and-the-use_these_pup_files-files-together)
+   - [Step 4) Download the 'use_these_pup_files.zip'](#step-4-download-the-use_these_pup_fileszip)
+   - [Step 5) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together](#step-5-merge-the-pup-pack-files-and-the-use_these_pup_files-files-together)
 
 - [Common Issues](#common-issues)
    - [I don't have any Backglass](#i-dont-have-any-backglass)
@@ -183,7 +184,7 @@ Once downloaded, extract the files.
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## _Step 3) Download the 'use_these_pup_files.zip'_
+## _Step 4) Download the 'use_these_pup_files.zip'_
 
 While on the repo README page, [John Wicks README](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-johnwick), the files for the table are at the top of the screen above the preview image/title.
 
@@ -218,7 +219,7 @@ Finally, extract those files too:
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
-## _Step 4) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together_
+## _Step 5) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together_
 
 
 

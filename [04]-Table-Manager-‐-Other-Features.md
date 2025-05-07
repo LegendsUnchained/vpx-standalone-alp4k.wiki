@@ -53,6 +53,8 @@ Then close the table manager, restart your 4KP, load table manager back up, and 
 <br>
 <br>
 
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
+
 ## BASS Fix Table
 
 Occasionally, a table will have 'BASS' errors (seen in the vpinball.log file). This wont stop the table from playing, but it does cause sounds to drop out randomly during gameplay.
@@ -99,6 +101,8 @@ Once you are happy, you can delete the old renamed file to save USB space.
 <br>
 <br>
 
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
+
 ## Extract VBS File
 
 You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
@@ -131,7 +135,11 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 | [#9](#9---nvram-file) | **NVRAM File:** | .nv file | `[EMPTY]` | README Links 
 | [#10](#10---serum-file) | **Serum File:** | .cRZ file | `[EMPTY]` | README Links 
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#1] - General Loader Name:
 
@@ -139,7 +147,11 @@ This is the name of the vpx folder in the repository. Only type the part after `
 
 For `vpx-aerosmith` you would input `aerosmith`.
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#2] - General Loader Table Name:
 
@@ -149,7 +161,11 @@ This naming is user preference. If you want to use the official name of the tabl
 
 For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\README.md` contains `Aerosmith (Pro) (Stern/Tribute 2017)` at the very top of the file.
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#3] - General Loader Image:
 
@@ -157,7 +173,11 @@ This is image that will be displayed on your 4KP table selection page. It must b
 
 In the repo, we have a `launcher.png` in every table folder. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\launcher.png` 
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#4] - VPX File:
 
@@ -175,8 +195,13 @@ For example, `vpx-pirateslife` requires version 2.0, which has to be downloaded 
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/81eaee97-e998-4409-a49f-960b88e32bc9" />
 
+
 <br>
 <br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#5] - VBS File:
 
@@ -184,7 +209,11 @@ This file is not required, but <u>if there is one for the table in the repo then
 
 In the repo, the .vbs files will always be named `table.vbs`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.vbs` 
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#6] - Ini File:
 
@@ -196,7 +225,11 @@ This may sometimes be referred to as the tables 'POV', because this file stores 
 
 In the repo, the .ini files will always be named `table.ini`. For `vpx-aerosmith` in the repo, it would be `external\vpx-aerosmith\table.ini` 
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#7] - DirectB2S File:
 
@@ -206,7 +239,11 @@ If the table needs one, then a download link will be found in the README.md file
 
 For example, for `vpx-aerosmith` you would click on the link in the README.md and upload file `Aerosmith (Stern 2017) full dmd.directb2s` 
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#8] - ROM File:
 
@@ -218,7 +255,11 @@ If the table needs one, then a download link will be found in the README.md file
 
 For example, for `vpx-24` you would click on the link in the README.md and upload file `twenty4_150.zip`  
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#9] - NVRAM File:
 
@@ -226,7 +267,11 @@ This file is not required, but <u>if there is one for the table in the repo then
 
 In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the repo, it would be `external\vpx-24\nvram.nv` 
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### [#10] - Serum File:
 
@@ -236,7 +281,11 @@ This file makes the DMD full colour, links to the file can be found in the READM
 
 If you would like to add a serum file yourself, you can find them all here: [vpuniverse - serum colorizations](https://vpuniverse.com/files/category/173-serum-dmd-colorizations/)
 
+
 <br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
 #### Additional Files (Music / UltraDMD etc):
 

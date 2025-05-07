@@ -19,11 +19,11 @@
 
 <br>
 
----
----
+![bg](https://github.com/user-attachments/assets/472228ae-ab21-4f82-bdcc-a3c9ab88ffeb)
+
+
 # Table FAQs:
---- 
----
+
 <br>
 
 ## Table has Missing Sounds / BASS Errors in vpinball.log
@@ -222,12 +222,12 @@ AltSound = 1
 <br>
 <br>
 <br>
+<br>
 
----
----
+![bg](https://github.com/user-attachments/assets/472228ae-ab21-4f82-bdcc-a3c9ab88ffeb)
+
 # Backglass FAQs:
----
----
+
 
 <br>
 
@@ -280,11 +280,9 @@ The last 2 lines are 100% required
 <br>
 <br>
 
----
----
+![bg](https://github.com/user-attachments/assets/472228ae-ab21-4f82-bdcc-a3c9ab88ffeb)
+
 # DMD FAQs:
----
----
 
 <br>
 

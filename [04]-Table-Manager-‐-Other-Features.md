@@ -21,7 +21,7 @@
 
 ![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
 
-## Updates
+## _Updates_
 
 All updates to the launchers, VPXS bundle, and the Table Manager itself, are done through the Table Manager!
 
@@ -55,7 +55,7 @@ Then close the table manager, restart your 4KP, load table manager back up, and 
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-## BASS Fix Table
+## _BASS Fix Table_
 
 Occasionally, a table will have 'BASS' errors (seen in the vpinball.log file). This wont stop the table from playing, but it does cause sounds to drop out randomly during gameplay.
 
@@ -103,7 +103,7 @@ Once you are happy, you can delete the old renamed file to save USB space.
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-## Extract VBS File
+## _Extract VBS File_
 
 You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
 
@@ -115,7 +115,7 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 
 ![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
 
-## Add Table - Manual
+## _Add Table - Manual_
 
 <img width="1000" alt="Screenshot 2025-03-12 163313" src="https://github.com/user-attachments/assets/1a926e9b-de01-4a63-beee-a55a12152cfd" />
 
@@ -141,7 +141,7 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#1] - General Loader Name:
+#### _[#1] - General Loader Name:_
 
 This is the name of the vpx folder in the repository. Only type the part after `vpx-`. 
 
@@ -153,7 +153,7 @@ For `vpx-aerosmith` you would input `aerosmith`.
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#2] - General Loader Table Name:
+#### _[#2] - General Loader Table Name:_
 
 This is the friendly name of the table and what shows up in the AtGames UI. Tables are sorted according to this name.
 
@@ -167,7 +167,7 @@ For example, for `vpx-aerosmith` in the repo, file `external\vpx-aerosmith\READM
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#3] - General Loader Image:
+#### _[#3] - General Loader Image:_
 
 This is image that will be displayed on your 4KP table selection page. It must be a wheel image.
 
@@ -179,7 +179,7 @@ In the repo, we have a `launcher.png` in every table folder. For `vpx-aerosmith`
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#4] - VPX File:
+#### _[#4] - VPX File:_
 
 The VPX file is one that cannot be stored on the repo, you need to download that file yourself. 
 
@@ -203,7 +203,7 @@ For example, `vpx-pirateslife` requires version 2.0, which has to be downloaded 
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#5] - VBS File:
+#### _[#5] - VBS File:_
 
 This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often contains bug fixes.
 
@@ -215,7 +215,7 @@ In the repo, the .vbs files will always be named `table.vbs`. For `vpx-aerosmith
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#6] - Ini File:
+#### _[#6] - Ini File:_
 
 This file also is not required, but if one exists in the repo then you should upload it. 
 
@@ -231,7 +231,7 @@ In the repo, the .ini files will always be named `table.ini`. For `vpx-aerosmith
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#7] - DirectB2S File:
+#### _[#7] - DirectB2S File:_
 
 The .directb2s file is one that cannot be stored on the repo, you need to download that file yourself. 
 
@@ -245,7 +245,7 @@ For example, for `vpx-aerosmith` you would click on the link in the README.md an
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#8] - ROM File:
+#### _[#8] - ROM File:_
 
 The ROM zip file is one that cannot be stored on the repo, you need to download that file yourself. 
 
@@ -261,7 +261,7 @@ For example, for `vpx-24` you would click on the link in the README.md and uploa
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#9] - NVRAM File:
+#### _[#9] - NVRAM File:_
 
 This file is not required, but <u>if there is one for the table in the repo then you have to upload it</u> as it often fixes start up issues on the table.
 
@@ -273,7 +273,7 @@ In the repo, the .nv files will always be named `nvram.nv`. For `vpx-24` in the 
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### [#10] - Serum File:
+#### _[#10] - Serum File:_
 
 This file is not required, and can only be added if you are also uploading a ROM file.
 
@@ -287,7 +287,7 @@ If you would like to add a serum file yourself, you can find them all here: [vpu
 
 ![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
 
-#### Additional Files (Music / UltraDMD etc):
+#### _Additional Files (Music / UltraDMD etc):_
 
 Sometimes additional files will be needed for a table to work. These will all be referenced in the 'Instructions' section in the README.md file of each table.
 

@@ -21,7 +21,7 @@
 ![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
 
 
-## What is the TM (Table Manager) Wizard?
+## _What is the TM (Table Manager) Wizard?_
 
 > ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[2] Set up your USB Drive - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive#table-manager)
 
@@ -45,8 +45,12 @@ The tables added via the wizard will:
 <br>
 <br>
 <br>
+<br>
 
-## How do I get to the Wizard?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+
+## _How do I get to the Wizard?_
 
 The Wizard can be found in the Table Manager. 
 
@@ -66,8 +70,11 @@ The Wizard should then appear. If not, select `Wizard` from the top centre tabs:
 <br>
 <br>
 <br>
+<br>
 
-## How do I select a table to install?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _How do I select a table to install?_
 
 There are multiple ways to select a table to install! 
 
@@ -93,8 +100,11 @@ There are multiple ways to select a table to install!
 <br>
 <br>
 <br>
+<br>
 
-## How do I install the table?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _How do I install the table?_
 
 Once you've selected a table you'd like to install, click the `Continue` button:
 
@@ -143,11 +153,13 @@ Please be patient!
 
 ![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
 
-# Common Questions
+# _Common Questions_
 
 <br>
 
-## What tables are in the Wizard?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _What tables are in the Wizard?_
 
 You can see a full list of tables available in the wizard on our repo README!
 
@@ -161,8 +173,11 @@ You can see a full list of tables available in the wizard on our repo README!
 <br>
 <br>
 <br>
+<br>
 
-## What were the recently added / updated tables?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _What were the recently added / updated tables?_
 
 All the beta testers will be notified via the Discord server when new tables are added, so be sure to keep an eye out!
 
@@ -176,8 +191,11 @@ If you want the list, you can find it on the repo's releases page!
 <br>
 <br>
 <br>
+<br>
 
-## Why aren't all the tables available in the Wizard?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _Why aren't all the tables available in the Wizard?_
 
 To get them added to the wizard requires a lot of effort, from a group of volunteers who do it in their spare time!
 
@@ -187,10 +205,13 @@ We will likely never have *all* repo tables in the wizard, but rather, the best 
 
 If there is a table you'd really like added, let us know in the discord!
 
+
 <br>
 <br>
 
-## I have a suggestion / feature request for the Wizard
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _I have a suggestion / feature request for the Wizard_
 
 That is great, and we love hearing all feedback / suggestions / feature requests!
 
@@ -198,10 +219,13 @@ But first, we'd kindly ask you to double check it hasn't already been asked usin
 
 If not, then message us in the `#beta-testers` channel!
 
+
 <br>
 <br>
 
-## Can you still add tables manually?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _Can you still add tables manually?_
 
 Yes! We still have the `Add Table > Manual` tab, and you can freely play any table on the repo via the Manual method!
 
@@ -218,11 +242,13 @@ Non-Wizard tables will not be blocked in any way.
 
 ![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
 
-# Common Issues
+# _Common Issues_
 
 <br>
 
-## Why doesn't this table appear in my Wizard Dropdown?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _Why doesn't this table appear in my Wizard Dropdown?_
 
 The wizard checks what tables you already have installed and those do not appear in the dropdown menu. 
 
@@ -232,10 +258,13 @@ For example:
 3) Delete the `vpx-baywatch` folder
 4) Now the `Baywatch` table is in the wizard!
 
+
 <br>
 <br>
 
-## I already manually installed a table... can I just update it through the Wizard?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _I already manually installed a table... can I just update it through the Wizard?_
 
 No, you cannot currently update an existing table using the Wizard
 
@@ -243,11 +272,14 @@ No, you cannot currently update an existing table using the Wizard
 
 To get all the features / improvements from the wizard, then please delete the existing folder in `USB Root > External` and reinstall using the Wizard!
 
+
 <br>
 <br>
 
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
 
-## I installed a table through the Wizard but it doesn't work / crashes?
+
+## _I installed a table through the Wizard but it doesn't work / crashes?_
 
 The Wizard is a relatively complex tool that pulls data from a few different sources when you install a table.
 
@@ -261,10 +293,13 @@ _**The first thing to do is delete the folder in `USB Root > External` and reins
 
 If the table still do not work, then please raise a support ticket in the `💬 vpx-beta-support` channel in the Discord!
 
+
 <br>
 <br>
 
-## I updated the Table Manager... but do not see the new Wizard features?
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _I updated the Table Manager... but do not see the new Wizard features?_
 
 The TM is a website that relies heavily on JavaScript, which means that the cache affects it a lot!
 

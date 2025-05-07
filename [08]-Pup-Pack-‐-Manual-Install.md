@@ -27,11 +27,13 @@ The purpose of this wiki page is to give you all the tools you need to resolve a
 **Table of Contents**
 - [Basic Puppack Overview](#basic-puppack-overview)
    - [General Installation Steps](#general-installation-steps)
+
 - [Detailed Walkthrough (John Wick)](#detailed-walkthrough-john-wick)
    - [Step 1) Install the Basic Table as Normal](#step-1-install-the-basic-table-as-normal)
    - [Step 2) Carefully read through the README instructions](#step-2-carefully-read-through-the-readme-instructions)
    - [Step 3) Download the Pup Pack Files](#step-3-download-the-pup-pack-files)
    - [Step 4) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together](#step-4-merge-the-pup-pack-files-and-the-use_these_pup_files-files-together)
+
 - [Common Issues](#common-issues)
    - [I don't have any Backglass](#i-dont-have-any-backglass)
 

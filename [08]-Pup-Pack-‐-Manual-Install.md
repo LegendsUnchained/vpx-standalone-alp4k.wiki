@@ -127,6 +127,7 @@ The first step here is just getting an understanding of our basic pup pack parts
 - ***use_these_pup_files.zip:*** <br>
    That information is on line 8 `Unzip the use_these_pup_files.zip and place them inside the pupvideos/johnwick folder, and overwrite files if prompted.`
 
+<br>
 
 So given the above information in the readme: 
 1) We will be downloading a zip called `JWPUP.rar`

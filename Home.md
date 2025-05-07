@@ -59,7 +59,6 @@ Let me run through the various pages of the wiki:
 
 ![bg2](https://github.com/user-attachments/assets/3c2b6374-337f-445a-9352-0501e2880361)
 
-<br>
 
 ### 🧡 Intermediate Guides:
 
@@ -99,7 +98,6 @@ Let me run through the various pages of the wiki:
 
 ![bg2](https://github.com/user-attachments/assets/3c2b6374-337f-445a-9352-0501e2880361)
 
-<br>
 
 ### ❤️ Advanced Guides:
 

@@ -25,6 +25,7 @@ Once you've joined the server, ensure you have the `VPX GL` channel role via `Ch
 <br>
 <br>
 <br>
+<br>
 
 Currently, the only only way to gain access to the beta is through server participation:
 

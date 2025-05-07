@@ -369,12 +369,11 @@ Edit this value until you are happy on your machine!
 
 
 <br>
-
-
+<br>
 <br>
 <hr>
 
-[Back to the top](#table)
+[Back to the top](#repo-content-pjax-container)
 
 <br>
 <br>

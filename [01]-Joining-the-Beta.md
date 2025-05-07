@@ -121,7 +121,7 @@ The benefits are 2 fold:
 1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
-
+<br>
 <br>
 <br>
 
@@ -137,6 +137,7 @@ Once you have your USB, you need to format/partition it.
 - Option 2) Dual Partition (VPXS/BOYG, and FDX/AtGames additional storage) <br>
   [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
 
+<br>
 <br>
 <br>
 

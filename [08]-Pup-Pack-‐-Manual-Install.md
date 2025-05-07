@@ -98,12 +98,23 @@ The basic premise of installing a pup pack is:
 
 # Detailed Walkthrough (John Wick):
 
+> ***Note:*** As of the time of writing this article, John Wick is not in the Wizard. <br> That may change in the future, but the general steps will remain similar.
+
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
---
+## Step 1) Carefully read through the README instructions
 
+At the time of writing, John Wicks README steps look like this:
+
+![Screenshot 2025-05-07 173609](https://github.com/user-attachments/assets/ee4f55ce-2121-49b9-8f42-99779582db85)
+
+<br>
+
+The first step here is just getting an understanding of our basic pup pack parts from [Basic Puppack Overview](#basic-puppack-overview):
+- Pup pack download: That is on line 5 `Download the puppack JWPUP.rar from link listed above.`
+- 
 
 <br>
 <br>

@@ -19,13 +19,13 @@
 
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
-# Video Guides
+# _Video Guides_
 
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-## Setting up my USB - Start to Finish
+## _Setting up my USB - Start to Finish_
 
 <img src="https://i.ytimg.com/vi/w0v87rA1UD0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBnKUjVe3enNqcOqpANW2Yy_0MDfg" width="400" /><br>
 [YouTube Tutorial (Dr Wraith)](https://youtu.be/w0v87rA1UD0?si=iTMMPrnl6ZNbJ842)
@@ -48,7 +48,7 @@ What This Video Covers:
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-## Linking my GitHub user to the Legends Unchained bot
+## _Linking my GitHub user to the Legends Unchained bot_
 
 <img src="https://github.com/user-attachments/assets/4a0226b7-6951-4167-bf8d-4ce8aea56ee4" width="400" />
 
@@ -63,13 +63,13 @@ Short video tutorial specifically for linking your GitHub user to Mox's discord 
 
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
-# Text Guides
+# _Text Guides_
 
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-## Compatible USBs
+## _Compatible USBs_
 
 VPXs will work on most USB 3.0 drives, but it is highly recommended you use a USB drive specifically from the list of compatible USBs below:
 
@@ -89,7 +89,7 @@ The benefits are 2 fold:
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-## Partition USB for VPXS
+## _Partition USB for VPXS_
 
 Once you have your USB, you need to format/partition it.
 
@@ -105,7 +105,7 @@ Once you have your USB, you need to format/partition it.
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
+## _Can I still have my Attract Mode videos/BYOGs/Menu music files?_ 
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
@@ -115,7 +115,7 @@ Yes! All those folders can continue to exist on the same partition as the VPXS t
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-## Linking my GitHub user to the Legends Unchained bot
+## _Linking my GitHub user to the Legends Unchained bot_
 
 To link your GitHub user to the Legends Unchained bot, first get your username from your GitHub profile. It will be under your full name in the My Profile page.
 
@@ -139,13 +139,13 @@ So for example: `!update-github-account TheOminousOsie`
 
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
-## Table Manager
+## _Table Manager_
 
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### What is the Table Manager?
+### _What is the Table Manager?_
 
 The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate to on your PC/mobile. 
 Once on the website, you will have all the functions you need to add/manage/remove/repair VPXS tables on your USB!
@@ -156,7 +156,7 @@ Once on the website, you will have all the functions you need to add/manage/remo
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### How do I add the Table Manager to my USB? 
+### _How do I add the Table Manager to my USB?_ 
 
 Once on the beta, go to Max's Game Room Discord, and visit the #getting-started channel.
 
@@ -176,7 +176,7 @@ Unplug your USB from your PC and now plug it into the 4KP, once mounted, you sho
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### Connecting to the Table Manager 
+### _Connecting to the Table Manager_ 
 
 First things first, on your 4KP go to Settings > Attract Mode and DISABLE the attract mode in-table option. 
 
@@ -200,7 +200,7 @@ Troubleshooting:
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-### Updating your files using Table Manager 
+### _Updating your files using Table Manager_ 
 
 On initial set up of your USB, your drive will be missing both the `launcher` file and the `bundle` file.  
 

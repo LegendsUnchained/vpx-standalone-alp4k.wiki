@@ -13,6 +13,8 @@
 
 <br>
 
+![bg](https://github.com/user-attachments/assets/460cbd52-203a-4416-a2a2-2acee5bad0b0)
+
 # What is the table .ini file?
 
 The table .ini file is where all the table settings are stored. This includes POV settings, resolution settings, button mapping, dmd settings etc.

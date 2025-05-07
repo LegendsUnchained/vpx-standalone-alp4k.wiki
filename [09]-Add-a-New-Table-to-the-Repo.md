@@ -9,6 +9,9 @@
 
 <br>
 
+![bg](https://github.com/user-attachments/assets/0d9121a5-9209-4da8-a191-dfea58e49c53)
+
+
 # Video Guides
 
 ## Adding a table to the repository - Start to Finish
@@ -50,6 +53,8 @@ This tutorial is for slightly more advanced users of the VPXS 4KP beta, this one
 <br>
 <br>
 <br>
+
+![bg](https://github.com/user-attachments/assets/0d9121a5-9209-4da8-a191-dfea58e49c53)
 
 # Text Guides
 

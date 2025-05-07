@@ -57,7 +57,8 @@ The basic premise of installing a pup pack is:
    You should see files (and potentially additional folders), not just a folder.<br>
    If there is just a single folder then look inside that folder.
 
-7) Copy those files into the important pup pack media folder. For example into the _'jpsdeadpool'_ folder.
+7) Copy those files into the important pup pack media folder. 
+   > Deadpool for example you would copy the files into the _'jpsdeadpool'_ folder.
 
 8) **YOU SHOULD GET A WARNING THAT YOU ARE GOING TO OVERRIDE FILES!** <br>
    This is really important, if you don't then you've not copied the files correctly and need to try again. <br>

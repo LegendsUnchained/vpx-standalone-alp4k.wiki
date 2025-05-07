@@ -139,6 +139,7 @@ Please be patient!
 <br>
 <br>
 <br>
+<br>
 
 ![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
 
@@ -211,8 +212,11 @@ Non-Wizard tables will not be blocked in any way.
 <br>
 <br>
 <br>
-<hr>
 <br>
+<br>
+<br>
+
+![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
 
 # Common Issues
 

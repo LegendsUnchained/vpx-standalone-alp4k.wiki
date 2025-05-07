@@ -55,7 +55,7 @@ This is a high level overview of how manually installing a pup pack works in VPX
 There are 3 components to a PUP pack: 
 - The downloaded pup pack media from VPU/VPF etc.
 - The `use_these_pup_files.zip` file for that table found in the repository 
-- The folder on your USB you need to place all the files in 
+- The folder on your USB you need to place all the files in. This will always be a folder within the `external/vpx-{table}/pupvideos/` folder.
 
 The basic idea is we are going to download the pup pack media, replace the necessary files in there, and upload it to our USB.
 

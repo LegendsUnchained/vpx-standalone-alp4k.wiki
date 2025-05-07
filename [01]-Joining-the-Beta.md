@@ -12,6 +12,8 @@
 
 <br>
 
+![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
+
 ## How do I join the beta?
 
 The private beta can be joined via the [Mox's Game Room](https://discord.gg/UMCCp7XZ) discord server.
@@ -48,6 +50,9 @@ Currently, the only only way to gain access to the beta is through server partic
 
 <br>
 <br>
+<br>
+
+![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
 ## Finding your 4KP UUID
 
@@ -73,6 +78,9 @@ There are 2 ways to get your UUID:
 
 <br>
 <br>
+<br>
+
+![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
 ## What Can I Do To Prepare For The Beta?
 

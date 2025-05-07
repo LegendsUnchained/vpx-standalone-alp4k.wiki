@@ -16,7 +16,8 @@
       - [Updating your files using Table Manager](#updating-your-files-using-table-manager)
 
 <br>
-![bg](https://github.com/user-attachments/assets/8f7db3c6-6546-4703-884b-d29567cb71c8)
+
+![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
 # Video Guides
 
@@ -52,7 +53,8 @@ Short video tutorial specifically for linking your GitHub user to Mox's discord 
 <br>
 <br>
 <br>
-![bg](https://github.com/user-attachments/assets/8f7db3c6-6546-4703-884b-d29567cb71c8)
+
+![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
 # Text Guides
 
@@ -117,7 +119,8 @@ So for example: `!update-github-account TheOminousOsie`
 <br>
 <br>
 <br>
-![bg](https://github.com/user-attachments/assets/8f7db3c6-6546-4703-884b-d29567cb71c8)
+
+![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
 ## Table Manager
 

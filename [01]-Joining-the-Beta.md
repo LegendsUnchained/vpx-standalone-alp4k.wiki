@@ -16,7 +16,7 @@
 
 ## _How do I join the beta?_
 
-The private beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxsgameroom) discord server.
+The beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxsgameroom) discord server.
 
 <br>
 

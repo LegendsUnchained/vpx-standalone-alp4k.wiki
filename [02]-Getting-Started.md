@@ -108,6 +108,7 @@ The benefits are 2 fold:
 
 <br>
 <br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
@@ -124,6 +125,7 @@ Once you have your USB, you need to format/partition it.
 
 <br>
 <br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
@@ -131,7 +133,7 @@ Once you have your USB, you need to format/partition it.
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
-
+<br>
 <br>
 <br>
 
@@ -175,6 +177,7 @@ Once on the website, you will have all the functions you need to add/manage/remo
 
 <br>
 <br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
@@ -193,6 +196,7 @@ Make sure your drive has an `external` folder on the root, and then copy the `lu
 Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
 
 
+<br>
 <br>
 <br>
 
@@ -217,6 +221,7 @@ Troubleshooting:
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
 
 
+<br>
 <br>
 <br>
 

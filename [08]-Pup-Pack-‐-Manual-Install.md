@@ -224,6 +224,26 @@ Finally, extract those files too:
 ## _Step 5) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together_
 
 
+<br>
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## _Step 6) Create 'pupvideos' and Upload our Pup Folder_
+
+
+<br>
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## _Step 7) Delete any b2s Files_
+
+
 
 
 <br>
@@ -248,6 +268,15 @@ The most likely reason for this is that you have not got the folder structure co
 Make sure to re-read the repo README instructions again very carefully. 
 
 The basic folder structure is `/External/vpx-{table}/pupvideos/{puppack folder}/{puppack files}`
+
+
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
+## _My Table is Flickering_
 
 <br>
 <br>

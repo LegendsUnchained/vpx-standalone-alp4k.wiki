@@ -33,7 +33,7 @@ The main goals of the project:
 ### How does it work?
 
 AtGames Legends 4KP has a subset of features called 'Advanced Features'. One of those features allows you to run external applications on the 4KP.
-Alongside that, recently the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device.
+Alongside that, recently the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. ([Link to VPXS project](https://github.com/vpinball/vpinball/tree/master/standalone))
 
 Leveraging the 4KP's external applications functionality, and VPX Standalone's ability to run on any device, we have found a way to get a VPX Standalone build running via a USB drive!
 

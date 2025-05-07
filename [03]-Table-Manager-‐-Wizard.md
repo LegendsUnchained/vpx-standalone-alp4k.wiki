@@ -281,9 +281,10 @@ If you need further help:
 
 <br>
 <br>
+<br>
 <hr>
 
-[Back to the top](#what-is-the-tm-table-manager-wizard)
+[Back to the top](#repo-content-pjax-container)
 
 <br>
 <br>

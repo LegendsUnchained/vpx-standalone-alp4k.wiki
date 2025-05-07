@@ -116,6 +116,7 @@ The first step is installing the table as normal. Take all the files from the re
 
 <br>
 <br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
@@ -148,6 +149,7 @@ So given the above information in the readme:
 3) We will download the `use_these_pup_files.zip` from the repo and extract it
 5) We will copy the extracted `use_these_pup_files.zip` files into `pupvideos/johnwick` and override
 
+<br>
 <br>
 <br>
 

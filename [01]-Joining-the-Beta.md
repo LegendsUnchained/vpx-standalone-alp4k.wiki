@@ -18,6 +18,8 @@
 
 The private beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxsgameroom) discord server.
 
+<br>
+
 Once you've joined the server, ensure you have the `VPX GL` channel role via `Channels & Roles` > `VPX GL`
 
 <img src="https://i.imgur.com/FBa1D9B.png" width="550">

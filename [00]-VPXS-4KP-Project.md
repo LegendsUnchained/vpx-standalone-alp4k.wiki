@@ -29,6 +29,7 @@ The main goals of the project:
 
 <br>
 <br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
@@ -40,6 +41,7 @@ Alongside that, recently the VPX developer community has released 'VPX Standalon
 
 Leveraging the 4KP's external applications functionality, and VPX Standalone's ability to run on any device, we have found a way to get a VPX Standalone build running via a USB drive!
 
+<br>
 <br>
 <br>
 
@@ -56,6 +58,7 @@ We are building supporting tools like the Table Manager and Wizard to specifical
 Having a library of tables, that can all be installed in ~30 seconds or less, with no VPX knowledge needed. _That's_ the goal!
 
 
+<br>
 <br>
 <br>
 
@@ -77,6 +80,7 @@ Running VPXS from USB is really convenient, the Table Manager makes adding table
 This is the 'everyman' solution to VPX gameplay on the 4KP.
 
 
+<br>
 <br>
 <br>
 
@@ -114,6 +118,7 @@ Table Manager is also developed by us! New features are being added constantly.
 
 <br>
 <br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
 
@@ -128,6 +133,7 @@ Below are just a few of the ways we are taking security into consideration:
 - And future versions of the Table Manager will use the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) to get even safer direct links
 - Table authors are given credit on every table added to the repository
 
+<br>
 <br>
 <br>
 

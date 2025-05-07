@@ -101,8 +101,11 @@ The benefits are 2 fold:
 1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
 2) It helps eliminate one potential issue if you did have any problems running a table.
 
+
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
 
 ### Partition USB for VPXS
 
@@ -120,6 +123,9 @@ Option 2) Dual Partition [VPXS, and FDX/AtGames additional storage]
 
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)
+
 
 ### Can I still have my Attract Mode videos/BYOGs/Menu music files? 
 

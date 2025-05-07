@@ -141,6 +141,13 @@ VPX Standalone and the Legends Unchained Launcher are free!
 
 If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
 
+
 <br>
+<br>
+<br>
+<hr>
+
+[Back to the top](#what-is-vpx-standalone-for-4kp)
+
 <br>
 <br>

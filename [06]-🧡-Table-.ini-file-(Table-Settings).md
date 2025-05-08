@@ -89,6 +89,40 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 <br>
 <br>
 
+# POV
+
+## How to edit the POV
+
+The below video does a great job of running through how to edit a tables POV:
+
+[♥️ EASY ♥️ How to Adjust POV in VPX 10.8 Visual Pinball - VP Wizards](https://www.youtube.com/watch?v=OWdrp5cSaMk)
+
+<br>
+
+The basics are; while a table is running, plug in a keyboard and press F12. 
+
+That brings up the table settings menu. 
+
+Press the left and right `shift` keys to change the values/page number up or down.
+
+Press the left and right `control` keys to move up and down the menu items.
+
+<br>
+<br>
+
+## Getting a good POV
+
+The below photos are a good illustration of what we are looking for in a POV. The playfield disappears away from you towards a vanishing point, creating a keystone shape. That still happens in lesser degrees if you pull the rails up parallel, but that's not really a realistic POV most of the time because pinball playfields have depth and lcd screens do not. Then, you kind of fiddle with each table because they may have features that you want to be sure are visible. For instance, Megadeth would just not be the same if you were only looking at the top of Vic's head instead of that handsome mug. 
+
+To add a little more detail, we have chosen to prefer Cam 2 POV in wizard tables because unlike the legacy view, they do not warp the features of the table as the POV is adjusted. The legacy (and still default POV) 'physically' alters the table as you move it around and can really screw shots up. Lanes may become narrower or distorted, etc. 
+
+So, in Cam 2, you are essentially given a 3d object for which you can stretch the X and Y, or raise and lower the front or the back of the cabinet, effectively adjusting the appearance of its pitch, and that keystoning happens as a practical and realistic result. There is a little more than that, but that's the gist and the most of it. So, commonly, you end up with the side rails. If the table has side art, that helps conceal some of the narrowing of the table. If we can hide the top rails, often we (mostly) will. But  usually it's going to look like your Megadeth example to some degree. 
+
+<img width="1600" src="https://github.com/user-attachments/assets/cac49b3f-8087-42ab-b176-62d90902f2db" />
+
+<br>
+<br>
+
 # Brightness
 
 ```

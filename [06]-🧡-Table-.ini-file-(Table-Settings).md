@@ -95,7 +95,7 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 The below video does a great job of running through how to edit a tables POV:
 
-[♥️ EASY ♥️ How to Adjust POV in VPX 10.8 Visual Pinball - VP Wizards](https://www.youtube.com/watch?v=OWdrp5cSaMk)
+[YOUTUBE: ♥️ EASY ♥️ How to Adjust POV in VPX 10.8 Visual Pinball - VP Wizards](https://www.youtube.com/watch?v=OWdrp5cSaMk)
 
 <br>
 

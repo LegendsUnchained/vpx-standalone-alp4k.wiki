@@ -112,7 +112,7 @@ The basics are:
 
 ## Getting a good POV
 
-The below photos are a good illustration of what we are looking for in a POV. The playfield disappears away from you towards a vanishing point, creating a keystone shape. That still happens in lesser degrees if you pull the rails up parallel, but that's not really a realistic POV most of the time because pinball playfields have depth and lcd screens do not. Then, you kind of fiddle with each table because they may have features that you want to be sure are visible. For instance, Megadeth would just not be the same if you were only looking at the top of Vic's head instead of that handsome mug. 
+The below photos of a real pinball machine are a good illustration of what we are looking for in a POV. The playfield disappears away from you towards a vanishing point, creating a keystone shape. That still happens in lesser degrees if you pull the rails up parallel, but that's not really a realistic POV most of the time because pinball playfields have depth and lcd screens do not. Then, you kind of fiddle with each table because they may have features that you want to be sure are visible. For instance, Megadeth would just not be the same if you were only looking at the top of Vic's head instead of that handsome mug. 
 
 To add a little more detail, we have chosen to prefer Cam 2 POV in wizard tables because unlike the legacy view, they do not warp the features of the table as the POV is adjusted. The legacy (and still default POV) 'physically' alters the table as you move it around and can really screw shots up. Lanes may become narrower or distorted, etc. 
 
@@ -120,6 +120,8 @@ So, in Cam 2, you are essentially given a 3d object for which you can stretch th
 
 <img width="1600" src="https://github.com/user-attachments/assets/cac49b3f-8087-42ab-b176-62d90902f2db" />
 
+<br>
+<br>
 <br>
 <br>
 

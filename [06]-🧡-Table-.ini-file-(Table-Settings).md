@@ -99,13 +99,13 @@ The below video does a great job of running through how to edit a tables POV:
 
 <br>
 
-The basics are; while a table is running, plug in a keyboard and press F12. 
+The basics are: 
+- While a table is running, plug in a keyboard and press F12. <br>
+   That brings up the table settings menu. 
 
-That brings up the table settings menu. 
+- Press the left and right `shift` keys to change the values/page number up or down.
 
-Press the left and right `shift` keys to change the values/page number up or down.
-
-Press the left and right `control` keys to move up and down the menu items.
+- Press the left and right `control` keys to move up and down the menu items.
 
 <br>
 <br>

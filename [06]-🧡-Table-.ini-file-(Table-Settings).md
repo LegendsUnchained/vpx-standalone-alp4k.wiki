@@ -5,6 +5,9 @@
    - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
    - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing)
+- [POV](#pov)
+   - [How to Edit the POV](#how-to-edit-the-pov)
+   - [Getting a Good POV](#getting-a-good-pov)
 - [Brightness](#Brightness)
 - [Set coin button to multiple coins](#set-coin-button-to-multiple-coins)
 - [Button mapping settings](#button-mapping-settings)
@@ -89,11 +92,11 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 <br>
 <br>
 
-# POV
+# _POV_
 
 <br>
 
-## How to edit the POV
+## _How to Edit the POV_
 
 The below video does a great job of running through how to edit a tables POV:
 
@@ -112,7 +115,7 @@ The basics are:
 <br>
 <br>
 
-## Getting a Good POV
+## _Getting a Good POV_
 
 The below photos of a real pinball machine are a good illustration of what we are looking for in a POV. The playfield disappears away from you towards a vanishing point, creating a keystone shape. That still happens in lesser degrees if you pull the rails up parallel, but that's not really a realistic POV most of the time because pinball playfields have depth and lcd screens do not. Then, you kind of fiddle with each table because they may have features that you want to be sure are visible. For instance, Megadeth would just not be the same if you were only looking at the top of Vic's head instead of that handsome mug. 
 

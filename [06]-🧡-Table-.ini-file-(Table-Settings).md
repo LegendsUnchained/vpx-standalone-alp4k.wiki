@@ -112,6 +112,8 @@ The basics are:
 
 - Press the left and right `control` keys to move up and down the menu items.
 
+- Press the `1` key, or `Start` on the cab, to save the file.
+
 <br>
 <br>
 

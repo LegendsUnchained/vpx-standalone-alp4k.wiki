@@ -2,7 +2,7 @@
 **Table of Contents**
 - [TM - Updates](#tm---updates)
 - [BASS Fix Table](#bass-fix-table)
-- [Extract VBS File](#extract-vbs-file)
+- [Extract VBS File](#extract-vbs-file)<br><br>
 - [Add Table - Manual](#add-table---manual)
    - [General Loader Name](#1---general-loader-name) 
    - [General Loader Table Name](#2---general-loader-table-name) 

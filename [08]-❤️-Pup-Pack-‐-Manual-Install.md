@@ -281,6 +281,23 @@ The basic folder structure is `/External/vpx-{table}/pupvideos/{puppack folder}/
 
 ## _My Table is Flickering_
 
+There are 2 potential issues that cause the table to flicker. 
+
+You may need to fix both issues before the flickering stops.
+
+1) _The `.directB2S` file is still in the tables folder._ <br><br>
+   This file needs deleting as it can cause backglass conflicts. <br>
+   Delete it and try loading the table again.
+
+<br>
+<br>
+
+2) _You did not override the files correctly when copying the `use_these_pup_files.zip` files_ <br><br>
+   The files in the `use_these_pup_files.zip` folder are essential to getting the pup packs running nicely. <br>
+   Sometimes the pup packs will still load, but they wont be working correctly. <br>
+   Look carefully at the files found within `use_these_pup_files.zip`, check the names of the files, and confirm on your files if they have been overriden. <br>
+   If not, override them again to be sure. 
+
 <br>
 <br>
 <br>

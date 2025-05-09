@@ -272,6 +272,11 @@ Make sure to re-read the repo README instructions again very carefully.
 
 The basic folder structure is `/External/vpx-{table}/pupvideos/{puppack folder}/{puppack files}`
 
+<br>
+
+**_Note:_** One fringe issue that can cause this is that you do not have the latest Table Manager version, and so the Wizard does not have pup pack support. <br>
+Make sure to always be on the latest version of the TM, and restart the app once updating.
+
 
 <br>
 <br>

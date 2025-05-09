@@ -2,13 +2,13 @@
 - [What is the TM (Table Manager) Wizard?](#what-is-the-tm-table-manager-wizard)
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
-- [How do I install the table?](#how-do-i-install-the-table)
+- [How do I install the table?](#how-do-i-install-the-table) <br><br>
 - [Common Questions:](#common-questions)
    - [What tables are in the Wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
    - [Why aren't all the tables available in the Wizard?](#why-arent-all-the-tables-available-in-the-wizard)
    - [I have a suggestion / feature request for the Wizard](#i-have-a-suggestion--feature-request-for-the-wizard)
-   - [Can you still add tables manually?](#can-you-still-add-tables-manually)
+   - [Can you still add tables manually?](#can-you-still-add-tables-manually)<br><br>
 - [Common Issues:](#common-issues)
    - [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)
    - [I already manually installed a table... can I just update it through the Wizard?](#i-already-manually-installed-a-table-can-i-just-update-it-through-the-wizard)

@@ -1,13 +1,13 @@
 
 **Table of Contents**
-- [What is the table .ini file?](#what-is-the-table-ini-file)<br><br>
+- [What is the table .ini file?](#what-is-the-table-ini-file) <br><br>
 - [Resolution settings](#resolution-settings)
    - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
-   - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing)<br><br>
+   - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing) <br><br>
 - [POV](#pov)
    - [How to Edit the POV](#how-to-edit-the-pov)
-   - [Getting a Good POV](#getting-a-good-pov)
+   - [Getting a Good POV](#getting-a-good-pov) <br><br>
 - [Brightness](#Brightness)
 - [Set coin button to multiple coins](#set-coin-button-to-multiple-coins)
 - [Button mapping settings](#button-mapping-settings)

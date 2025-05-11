@@ -1,7 +1,7 @@
 **Table of Contents**
 - [VB Script Developer Guide](#vb-script-developer-guide)  
+   - [Has someone already fixed this?](#has-someone-already-fixed-this)
    - [Basics](#basics)  
-      - [Has someone already fixed this?](#has-someone-already-fixed-this)
       - [How to find error messages](#how-to-find-error-messages)
       - [Line 1 Error Message](#line-1-error-message)
       - [Variables declared after usage](#variables-declared-after-usage) <br><br>
@@ -29,21 +29,7 @@
 
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
-## _Basics_
-
-VBS (Visual Basic Script) is used to program our VPXS pinball tables.
-
-There are however many issues that pop up when trying to run tables specifically on VPX Standalone that are not present when running on VPX.
-
-That means you often have to correct common 'mistakes' to get tables running on VPXS.
-
-<br>
-<br>
-<br>
-
-![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
-
-### _Has someone already fixed this?_
+## _Has someone already fixed this?_
 
 Before trying to fix anything, its worth double checking if this script has already been fixed.
 
@@ -52,6 +38,20 @@ We are not the only community using VPXS, and others also document and fix VBS s
 The biggest being the JSM repository: [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts)
 
 Check there first!
+
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+## _Basics_
+
+VBS (Visual Basic Script) is used to program our VPXS pinball tables.
+
+There are however many issues that pop up when trying to run tables specifically on VPX Standalone that are not present when running on VPX.
+
+That means you often have to correct common 'mistakes' to get tables running on VPXS.
 
 <br>
 <br>

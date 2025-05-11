@@ -210,7 +210,7 @@ _**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites f
 
 _**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-slimerjp)**_
 
-_**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favourites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humour in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
+_**AtlasBearsAll:** <br>Considered to be one of the more difficult real world pins, this virtual version, built on the real table’s code, holds true to its predecessor’s reputation.  Large flipper gaps, unrelenting shots, and the Scoleri Brothers pop-up targets all contribute to the difficulty of this table.  Don’t let that scare you off though, this table has great movie assets with hilarious call outs, beautiful artwork, and exceptionally fun, if not challenging, modes. “We came. We saw. We kicked its ass.”_
 
 <br>
 <br>

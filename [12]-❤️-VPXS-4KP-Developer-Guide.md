@@ -4,7 +4,7 @@
       - [Has someone already fixed this?](#has-someone-already-fixed-this)
       - [How to find error messages](#how-to-find-error-messages)
       - [Line 1 Error Message](#line-1-error-message)
-      - [Variables declared after usage](#variables-declared-after-usage)
+      - [Variables declared after usage](#variables-declared-after-usage) <br><br>
 - [Pup Pack Developer Guide](#pup-pack-developer-guide)
    - [Missing features and bugs](#missing-features-and-bugs)  
       - [General](#general)  

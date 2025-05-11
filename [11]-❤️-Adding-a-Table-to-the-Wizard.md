@@ -35,6 +35,8 @@ Install quickhash so that we can use it later https://www.quickhash-gui.org/
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
@@ -47,6 +49,7 @@ Pick a row to do, and set the status to 'Picked up' so we know you're looking at
 
 <img width="1007" alt="Screenshot 2025-03-19 141852" src="https://github.com/user-attachments/assets/d545ef06-4c37-40f8-8ac3-b936e779f99b" />
 
+<br>
 <br>
 <br>
 <br>
@@ -75,6 +78,9 @@ Clicking it will open up the full details. This is where we are going to get the
 <img width="883" alt="Screenshot 2025-03-19 142223" src="https://github.com/user-attachments/assets/e06c8100-991b-4b4a-9513-566636ea20b5" />
 
 
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -143,6 +149,8 @@ mainNotes:
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -180,6 +188,8 @@ backglassVPSId: "4b-T8NNrY_"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -214,6 +224,8 @@ backglassChecksum: "edc1c8de8f0e9338b81a0798e125c75a"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -228,6 +240,8 @@ backglassNotes: "Download version 1.01"
 ```
 
 
+<br>
+<br>
 <br>
 <br>
 
@@ -250,6 +264,8 @@ coloredROMVPSId: "aIWgsQ7Po0"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -266,6 +282,8 @@ coloredROMChecksum: "14EBF1B2B346AECDADB8314170535E20"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -280,6 +298,8 @@ fps: 60
 ```
 
 
+<br>
+<br>
 <br>
 <br>
 
@@ -301,6 +321,8 @@ romVPSId: "GhBaghhT"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -315,6 +337,8 @@ romChecksum: "B8E13521877C048CD8F198A3CBA105F8"
 ```
 
 
+<br>
+<br>
 <br>
 <br>
 
@@ -338,6 +362,8 @@ tableVPSId: "P15WeTaO"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -352,6 +378,8 @@ tagline: "Baywatch will be right back!"
 ```
 
 
+<br>
+<br>
 <br>
 <br>
 
@@ -380,6 +408,8 @@ testers:
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -400,6 +430,8 @@ vpxVPSId: "6T98rAIp"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -415,6 +447,8 @@ vpxChecksum: "8DC5DDF640BC04608094D9A0EC76FFD5"
 ```
 
 
+<br>
+<br>
 <br>
 <br>
 
@@ -433,6 +467,8 @@ tableNotes: "Download Aerosmith (Original 2021) 1.01.zip"
 
 <br>
 <br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
@@ -449,6 +485,10 @@ mainNotes: ""
 
 
 
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 

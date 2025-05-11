@@ -1,16 +1,17 @@
 **Table of Contents**
 - [Basics](#basics)  
-- [Missing features and bugs](#missing-features-and-bugs)  
-   - [General](#general)  
-   - [Missing functions](#missing-functions)  
-   - [No transparent background](#no-transparent-background)  
-   - [Multiple sounds playing](#multiple-sounds-playing)  
-   - [Triggers on screens which are off](#triggers-on-screens-which-are-off)  
-   - [Conflict vbscript/screens file](#conflict-vbscript/screens-file)  
-   - [Triggers skip same priority](#triggers-skip-same-priority)  
-   - [Label font scaled wrong](#Label-font-scaled-wrong)  
-   - [Label animations](#label-animations)  
-   - [Screen z-order](#screen-z-order)  
+- [Pup Pack Developer Guide](#pup-pack-developer-guide)
+   - [Missing features and bugs](#missing-features-and-bugs)  
+      - [General](#general)  
+      - [Missing functions](#missing-functions)  
+      - [No transparent background](#no-transparent-background)  
+      - [Multiple sounds playing](#multiple-sounds-playing)  
+      - [Triggers on screens which are off](#triggers-on-screens-which-are-off)  
+      - [Conflict vbscript/screens file](#conflict-vbscript/screens-file)  
+      - [Triggers skip same priority](#triggers-skip-same-priority)  
+      - [Label font scaled wrong](#Label-font-scaled-wrong)  
+      - [Label animations](#label-animations)  
+      - [Screen z-order](#screen-z-order)  
 
 <br>
 

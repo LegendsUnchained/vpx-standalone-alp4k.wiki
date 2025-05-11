@@ -15,7 +15,7 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VPXS 4KP Project](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B00%5D%F0%9F%92%9A-VPXS-4KP-Project)
 
 - 🗝️ If you would like to join the beta, follow the steps on this guide: <br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-Joining-the-Beta)
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Joining-the-Beta)
 
 <br>
 <br>

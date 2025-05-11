@@ -38,6 +38,22 @@ That means you often have to correct common 'mistakes' to get tables running on 
 
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
+### _Has someone already fixed this?_
+
+Before trying to fix anything, its worth double checking if this script has already been fixed.
+
+We are not the only community using VPXS, and others also document and fix VBS scripts.
+
+The biggest being the JSM repository: [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts)
+
+Check there first!
+
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
 ### _Variables declared after usage_
 
 Probably the single most common issue is variables being declared after they are used. 

@@ -23,14 +23,20 @@
 
 <br>
 
+
+![bg](https://github.com/user-attachments/assets/f777d042-403c-4718-a626-b8f1a6c0068f)
+
 ## How to Create a Table .yml File
-<br>
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
 ### Step 1) Install quickhash
 Install quickhash so that we can use it later https://www.quickhash-gui.org/
 
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
 ### Step 2) Find a table in our spreadsheet 
 <br>
@@ -44,6 +50,8 @@ Pick a row to do, and set the status to 'Picked up' so we know you're looking at
 <br>
 <br>
 <br>
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
 ### Step 3) Open the repo page, and find the table in VPS
 <br>
@@ -71,6 +79,8 @@ Clicking it will open up the full details. This is where we are going to get the
 <br>
 <br>
 <br>
+
+![bg](https://github.com/user-attachments/assets/4b202681-b0ed-4ee9-9e00-4277004dea40)
 
 ### Step 4) Write the table.yml file
 <br>
@@ -133,7 +143,8 @@ mainNotes:
 
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #1 - backglassVPSId:
 
@@ -166,9 +177,11 @@ Example:
 backglassVPSId: "4b-T8NNrY_"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #2 - backglassChecksum:
 
@@ -198,9 +211,11 @@ Example:
 backglassChecksum: "edc1c8de8f0e9338b81a0798e125c75a"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #3 - backglassNotes:
 
@@ -212,9 +227,11 @@ Example:
 backglassNotes: "Download version 1.01"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #4 - coloredROMVPSId:
 
@@ -230,9 +247,11 @@ Example:
 coloredROMVPSId: "aIWgsQ7Po0"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #5 - coloredROMChecksum:
 
@@ -244,9 +263,11 @@ Example:
 coloredROMChecksum: "14EBF1B2B346AECDADB8314170535E20"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #6 - fps:
 
@@ -258,9 +279,11 @@ Example:
 fps: 60
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #7 - romVPSId:
 
@@ -275,10 +298,11 @@ Example:
 romVPSId: "GhBaghhT"
 ```
 
+
 <br>
 <br>
 
-<hr>
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #8 - romChecksum:
 
@@ -293,7 +317,8 @@ romChecksum: "B8E13521877C048CD8F198A3CBA105F8"
 
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #9 - tableVPSId:
 
@@ -310,9 +335,11 @@ Example:
 tableVPSId: "P15WeTaO"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #10 - tagline:
 
@@ -324,9 +351,11 @@ Example:
 tagline: "Baywatch will be right back!"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #11 - testers:
 
@@ -348,9 +377,11 @@ testers:
 - "Bla1ze"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #12 - vpxVPSId:
 
@@ -366,9 +397,11 @@ Example:
 vpxVPSId: "6T98rAIp"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 
 ### #13 - vpxChecksum:
@@ -381,9 +414,11 @@ Example:
 vpxChecksum: "8DC5DDF640BC04608094D9A0EC76FFD5"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #14 - tableNotes:
 
@@ -395,9 +430,11 @@ Example:
 tableNotes: "Download Aerosmith (Original 2021) 1.01.zip"
 ```
 
+
 <br>
 <br>
-<hr>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### #15 - mainNotes:
 
@@ -410,10 +447,12 @@ mainNotes: ""
 ```
 
 
+
+
 <br>
 <br>
-<br>
-<br>
+
+![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
 ### Step 5) Create the GitHub Release
 <br>

@@ -114,6 +114,8 @@ VBS when ran in VPX does not care where the variables are declared, so you can h
 
 VPXS however is more picky, you need to declare the variables ***before*** you use them. So its a good idea to have all, or most, variable declarations at the top of the VBS script.
 
+For more information: [master/standalone/docs/vbscript.md](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md#declaration-and-definition-issues)
+
 
 <br>
 <br>

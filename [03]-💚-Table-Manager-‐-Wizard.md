@@ -210,7 +210,17 @@ _**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites f
 
 _**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-slimerjp)**_
 
-_**AtlasBearsAll:** <br>_A spot-on recreation of one of the perennial favourites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humour in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
+_**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favourites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humour in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[TRON Legacy Limited Edition (Stern 2011)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-tronlegacy)**_
+
+_**Reboot:** <br>One of my top Stern machines from the mid 2000's! Plays fast and smooth and the inclusion of movie clips and sounds really take this table over the top. It's one I always come back to and play a few rounds on!_
+
 
 <br>
 <br>

@@ -50,7 +50,7 @@ Check there first!
 
 Further to JSMs fantastic repository, there are also further documentation available directly on the vpx standalone reposioty:
 
-- Common VBS Script Issues: [/master/standalone/docs/vbscript](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md)
+- Common VPXS VBS Script Issues: [/master/standalone/docs/vbscript](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md)
 - Command Reference Guide: [/master/docs/CommandReference](https://github.com/vpinball/vpinball/blob/master/docs/CommandReference.txt)
 - All Documents/Script Guides: [/master/docs](https://github.com/vpinball/vpinball/tree/master/docs)
 

@@ -1,5 +1,8 @@
 **Table of Contents**
-- [Basics](#basics)  
+- [VB Script Developer Guide](#vb-script-developer-guide)  
+   - [Basics](#basics)  
+      - [Has someone already fixed this?](#has-someone-already-fixed-this)
+      - [Variables declared after usage](#variables-declared-after-usage)
 - [Pup Pack Developer Guide](#pup-pack-developer-guide)
    - [Missing features and bugs](#missing-features-and-bugs)  
       - [General](#general)  

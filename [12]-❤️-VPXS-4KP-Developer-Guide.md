@@ -57,6 +57,38 @@ Check there first!
 
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
+### _How to find error messages_
+
+Unfortunately we never really get accurate or useful error message. 
+
+But we do get the line that errored, which is pretty useful.
+
+After a table has crashed, check the `vpinball.log` for the error messages.
+
+<br>
+<br>
+<br>
+
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+### _Line 1 Error Message_
+
+If you see an error message on 'Line 1' in your `vpinball.log` file, that does not mean that the error was actually on line 1. 
+
+What that means is that the error was in an 'Executed' section of code. 
+
+This could be either:
+- `Execute '{code here}'` <br><br>
+ _and / or_ <br><br>
+- `GlobalExecute '{code here}'`
+
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
 ### _Variables declared after usage_
 
 Probably the single most common issue is variables being declared after they are used. 

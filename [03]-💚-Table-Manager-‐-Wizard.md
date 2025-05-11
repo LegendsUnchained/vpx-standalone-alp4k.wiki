@@ -192,7 +192,7 @@ _**Onegoodball:** <br>Very funny if you don't mind the language. Playfield is so
 
 _**[Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-baywatch)**_
 
-_**Ominous Osie 🌸:** <br>Probably the single best table Sega produced! Fantastic theme integration, music, and layout, one of the best tables out there for a casual fun time! Contains the 'Shark Flipper', which Sterns Jaws took major inspiration!_
+_**Ominous Osie 🌸:** <br>Probably the single best table Sega produced! Fantastic theme integration, music, and layout, one of the best tables out there for a casual fun time! Contains the 'Shark Flipper', from which Stern's Jaws took major inspiration!_
 
 <br>
 <br>

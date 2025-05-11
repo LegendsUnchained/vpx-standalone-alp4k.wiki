@@ -210,7 +210,7 @@ _**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites f
 
 _**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-slimerjp)**_
 
-_**AtlasBearsAll:** <br>_**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humor in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
+_**AtlasBearsAll:** <br>_A spot-on recreation of one of the perennial favourites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humour in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
 
 <br>
 <br>

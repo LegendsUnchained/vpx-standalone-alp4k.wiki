@@ -10,7 +10,7 @@ We will not be able to help you diagnose issues on manually added puppacks. <br>
 
 This is because pup packs are very complicated and the support took up a lot of our time... time that we can be using to get the tables on the Wizard. 
 
-Please use the Wizard to install puppacks wherever possible.
+<u>Please use the Wizard to install puppacks wherever possible.</u>
 
 The purpose of this wiki page is to give you all the tools you need to resolve any issues yourself.
 

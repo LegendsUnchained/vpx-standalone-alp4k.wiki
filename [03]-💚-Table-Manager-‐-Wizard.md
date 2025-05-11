@@ -159,9 +159,9 @@ Please be patient!
 
 ## _What tables should I install first?_
 
-There are tons of amazing tables to be found on the Wizard! 
+There are tons of amazing tables to be found in the Wizard! 
 
-Below are some of the recommendations, as provided by the community!
+Below are some recommendations for particularly great tables, as provided by the community!
 
 <br>
 <br>

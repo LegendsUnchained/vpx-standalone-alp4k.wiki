@@ -3,7 +3,7 @@
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
 - [How do I install the table?](#how-do-i-install-the-table) 
-- [What tables are recommended?](#what-tables-are-recommended)<br><br>
+- [What tables should I install first?](#what-tables-should-i-install-first)<br><br>
 - [Common Questions:](#common-questions)
    - [What tables are in the Wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
@@ -157,7 +157,7 @@ Please be patient!
 
 ![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
 
-## _What tables are recommended?_
+## _What tables should I install first?_
 
 There are tons of amazing tables to be found on the Wizard! 
 

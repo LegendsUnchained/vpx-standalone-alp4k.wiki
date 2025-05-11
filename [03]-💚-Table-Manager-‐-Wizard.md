@@ -2,7 +2,8 @@
 - [What is the TM (Table Manager) Wizard?](#what-is-the-tm-table-manager-wizard)
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
 - [How do I select a table to install?](#how-do-i-select-a-table-to-install)
-- [How do I install the table?](#how-do-i-install-the-table) <br><br>
+- [How do I install the table?](#how-do-i-install-the-table) 
+- [What tables are recommended?](#what-tables-are-recommended)<br><br>
 - [Common Questions:](#common-questions)
    - [What tables are in the Wizard?](#what-tables-are-in-the-wizard)
    - [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)
@@ -149,6 +150,70 @@ Please be patient!
 
 <img width="500" alt="img7" src="https://github.com/user-attachments/assets/f0984bc0-7fc7-4f9c-afcb-f5833464f77a" />
 
+<br>
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/1e1c6beb-cd6c-441d-b398-381e352622a9)
+
+## _What tables are recommended?_
+
+There are tons of amazing tables to be found on the Wizard! 
+
+Below are some of the recommendations, as provided by the community!
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[Space Cadet - Galaxy Edition (Original 2021)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-spacecadetge)**_
+
+_**pointdablame:** <br>A strong showcase of what virtual pin tables can be. Incredibly well put together with exciting table swaps for different goals. Plus, it is a great example of pup packs working on standalone_
+
+_**Reboot:** <br>A great take on the classic game that most know from Win95! Amazing sound, art and graphics. Approachable rule set with great feeling shots. If you even remotely like Space Cadet from back in the day, you will love this take on it!_
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[The Sopranos (Stern 2005)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-sopranos)**_
+
+_**pointdablame:** <br>A great theme to begin with, and the breadth of goals and options with the "episodes" keep it fun. Can be a tough table at times but in a way that makes you want to go again. The audio on the table is almost worth it by itself._
+
+_**Onegoodball:** <br>Very funny if you don't mind the language. Playfield is so sharp, and bright. Easy to follow along to the call outs._
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-baywatch)**_
+
+_**Ominous Osie 🌸:** <br>Probably the single best table Sega produced! Fantastic theme integration, music, and layout, one of the best tables out there for a casual fun time! Contains the 'Shark Flipper', which Sterns Jaws took major inspiration!_
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[Scared Stiff (Bally 1996)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-scaredstiff)**_
+
+_**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humor in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-slimerjp)**_
+
+_**AtlasBearsAll:** <br>_**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites from the golden age of pinball; this table plays true to its real-life counterpart.  The authors even managed to recreate the spider game on the backglass to a tee.  With a playfield that flows and great humor in its callouts, this table plays as well virtually as it does in real life.  "Let's see how scared stiff you can get!"_
+
+<br>
+<br>
 <br>
 <br>
 <br>

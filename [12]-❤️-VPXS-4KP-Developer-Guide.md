@@ -1,6 +1,7 @@
 **Table of Contents**
 - [VB Script Developer Guide](#vb-script-developer-guide)  
    - [Has someone already fixed this?](#has-someone-already-fixed-this)
+   - [Further Documentation](#further-documentation)
    - [Basics](#basics)  
       - [How to find error messages](#how-to-find-error-messages)
       - [Line 1 Error Message](#line-1-error-message)
@@ -38,6 +39,20 @@ We are not the only community using VPXS, and others also document and fix VBS s
 The biggest being the JSM repository: [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts)
 
 Check there first!
+
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+## _Further Documentation_
+
+Further to JSMs fantastic repository, there are also further documentation available directly on the vpx standalone reposioty:
+
+- Common VBS Script Issues: [/master/standalone/docs/vbscript](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md)
+- Command Reference Guide: [/master/docs/CommandReference](https://github.com/vpinball/vpinball/blob/master/docs/CommandReference.txt)
+- All Documents/Script Guides: [/master/docs](https://github.com/vpinball/vpinball/tree/master/docs)
 
 <br>
 <br>

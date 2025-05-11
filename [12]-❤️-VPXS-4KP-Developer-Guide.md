@@ -14,7 +14,46 @@
       - [Screen z-order](#screen-z-order)  
 
 <br>
+<br>
+<br>
 
+
+![bg](https://github.com/user-attachments/assets/71f7e49a-005e-45c5-bdc4-eba90e0f0857)
+
+# _VB Script Developer Guide_
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+## _Basics_
+
+VBS (Visual Basic Script) is used to program our VPXS pinball tables.
+
+There are however many issues that pop up when trying to run tables specifically on VPX Standalone that are not present when running on VPX.
+
+That means you often have to correct common 'mistakes' to get tables running on VPXS.
+
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+### _Variables declared after usage_
+
+Probably the single most common issue is variables being declared after they are used. 
+
+VBS when ran in VPX does not care where the variables are declared, so you can have them declared at the bottom of the script if you want. 
+
+VPXS however is more picky, you need to declare the variables ***before*** you use them. So its a good idea to have all, or most, variable declarations at the top of the VBS script.
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ![bg](https://github.com/user-attachments/assets/71f7e49a-005e-45c5-bdc4-eba90e0f0857)
 

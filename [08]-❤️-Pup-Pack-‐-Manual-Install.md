@@ -251,7 +251,7 @@ So what we want to do, is copy everything within the `use_these_pup_files` folde
 
 It will ask us if we want to override files, ***WE NEED TO CLICK 'YES'!***
 
-<img width="500" alt="Screenshot 2025-05-12 132823" src="https://github.com/user-attachments/assets/483fbabe-4485-4b72-befa-b604b8abd254" />
+<img width="500" alt="Screenshot 2025-05-12 132823" src="https://github.com/user-attachments/assets/a1fd32c2-4a58-4083-8ee0-68455278eb10" />
 
 ![Untitle33d](https://github.com/user-attachments/assets/9a066cff-d75b-471d-b019-607aaf6b75f6)
 

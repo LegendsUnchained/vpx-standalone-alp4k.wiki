@@ -225,6 +225,37 @@ Finally, extract those files too:
 
 ## _Step 5) Merge the Pup Pack Files and the 'use_these_pup_files' Files Together_
 
+Before uploading the folder to the TM, lets override the files with the ones in our `use_these_pup_files` folder!
+
+First things first, lets just have a look inside the `use_these_pup_files` folder and make sure there is no unnecessary root folder.
+
+<img width="600" alt="Screenshot 2025-05-12 132026" src="https://github.com/user-attachments/assets/12e55c05-ebae-41d3-b709-b582db029aa9" />
+
+<br>
+<br>
+
+That looks good! We always want the `playlists.pup`, `screens.pup`, and `triggers.pup` in the root of the folder, so we are good to go here!
+
+Next lets have a look in our pup pack folder `JWPUP`... we learned earlier that the 'important folder' in there is `johnwick`. 
+
+<img width="431" alt="Screenshot 2025-05-12 132407" src="https://github.com/user-attachments/assets/b87643ab-aea6-4bc8-9ea7-01f78afb474c" />
+
+<br>
+<br>
+
+This also looks good! we can see our `playlists.pup`, `screens.pup`, and `triggers.pup` files that we want to override in the root of our important folder `johnwick`!
+
+<br>
+
+So what we want to do, is copy everything within the `use_these_pup_files` folder, and paste it into the `johnwick` folder!
+
+It will ask us if we want to override files, ***WE NEED TO CLICK 'YES'!***
+
+<img width="500" alt="Screenshot 2025-05-12 132823" src="https://github.com/user-attachments/assets/483fbabe-4485-4b72-befa-b604b8abd254" />
+
+![Untitle33d](https://github.com/user-attachments/assets/9a066cff-d75b-471d-b019-607aaf6b75f6)
+
+<img width="400" alt="Untitled" src="https://github.com/user-attachments/assets/7f45c1ea-32eb-46ce-aec4-456219c7daa8" />
 
 <br>
 <br>

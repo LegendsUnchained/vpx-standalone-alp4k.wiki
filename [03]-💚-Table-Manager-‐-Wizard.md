@@ -212,6 +212,18 @@ _**Anonymous:** <br>Nostalgia is a hell of a drug. And I hate Rudy so much. On t
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
+_**[JP's Seawitch (Stern 1980)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-seawitch)**_
+
+_**shaver:** <br>Became a fan of this table during VPXS tournament play. Fast, fluid gameplay. Tough but fair. Rewarding “Riptide” orbit shot. If you love drop targets, check this one out. Love the crashing waves sound fx, too!_
+
+_**Ominous Osie 🌸:** <br>This table is absolutely incredible, it is the perfect showcase of a older table that can still blow the minds of modern audiences! Fast, furious, and with a deceptively simple yet incredibly challenging goal!_
+
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
 _**[Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-baywatch)**_
 
 _**Ominous Osie 🌸:** <br>Probably the single best table Sega produced! Fantastic theme integration, music, and layout, one of the best tables out there for a casual fun time! Contains the 'Shark Flipper', from which Stern's Jaws took major inspiration!_

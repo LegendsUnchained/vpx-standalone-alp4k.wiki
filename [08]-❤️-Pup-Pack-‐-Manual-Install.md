@@ -344,7 +344,7 @@ If your table does, then just make sure to delete the file!
 <br>
 <br>
 
-***Osie Note:*** I hope this helped!! Good Luck and...
+_I hope this helped!! Good Luck and..._
 
 <img width="300" src="https://github.com/user-attachments/assets/99297b59-572e-4d76-9f06-af70052113a8"/>
 

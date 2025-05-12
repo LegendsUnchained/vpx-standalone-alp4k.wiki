@@ -190,6 +190,28 @@ _**Onegoodball:** <br>Very funny if you don't mind the language. Playfield is so
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
+_**[Big Trouble in Little China (Original 2022)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-big_trouble)**_
+
+_**AtlasBearsAll:** <br>A true love letter to one of the best cult films of all time!  This table is a complete original created by some of the best in the craft, Balutito and TeamTuga.  Theme integration and artwork are top notch, with a unique take on a traditional fan layout.  Callouts are also well  incorporated and do a great job of bringing the movie to the table. Just remember, “I never drive faster than I can see.  Besides that, it’s all in the reflexes.”_
+
+_**shaver:** <br>Real showcase on the 4KP, proving you can have PuP-Pack video on the backglass and still have solid gameplay performance. All in all, an excellent original table. A must for fans of the movie. “It’s all in the reflexes!”_
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
+_**[Funhouse (Williams 1990)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-funhouse)**_
+
+_**pointdablame:** <br>A true classic that isn't just nostalgia. Fire it up to trigger some memories and you may lose hours trying to hit Rudy in his face._
+
+_**Anonymous:** <br>Nostalgia is a hell of a drug. And I hate Rudy so much. On the VPX everything is just so easy to see even thought the  resolution is turned down. It plays so nice. Its fair the gap isnt too big. It doesnt kill you for attempting a shot and failing. - QUIT PLAYING WITH THE CLOCK!!_
+
+<br>
+<br>
+
+![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
+
 _**[Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-baywatch)**_
 
 _**Ominous Osie 🌸:** <br>Probably the single best table Sega produced! Fantastic theme integration, music, and layout, one of the best tables out there for a casual fun time! Contains the 'Shark Flipper', from which Stern's Jaws took major inspiration!_

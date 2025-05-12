@@ -260,6 +260,10 @@ It will ask us if we want to override files, ***WE NEED TO CLICK 'YES'!***
 <br>
 <br>
 <br>
+
+There we go! the folder is now ready. Lets load the TM back up and navigate to our `external/vpx-johnwick` folder!
+
+<br>
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/50455bbe-98c1-4201-9071-9129d08e05ee)

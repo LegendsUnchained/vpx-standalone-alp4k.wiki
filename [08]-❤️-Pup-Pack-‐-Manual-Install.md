@@ -332,8 +332,13 @@ You can take this moment to double check that the files are right. Open one of t
 
 ## _Step 7) Delete any b2s Files_
 
+One last step, and this one isn't always *needed* but best to do, is to delete any `.directB2S` files you might have for the table!
 
+This table didn't have one, but I added one for an example below. 
 
+If your table does, then just make sure to delete the file!
+
+<img width="800" alt="Unti122212tled" src="https://github.com/user-attachments/assets/b14cd07a-9894-4357-abc4-41810dcdac72" />
 
 <br>
 <br>

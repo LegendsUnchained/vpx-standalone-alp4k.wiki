@@ -40,7 +40,7 @@
 
 - 💬 ***DO NOT DM OR @ PEOPLE!*** <br>
   DO NOT DM people directly asking for help unless you are asked to do so. <br>
-  If you are stuck, ask for help in `💬 vpx-beta-support`  and wait for a response. It may take a while to get a response, so please remember to be patient. <br> <br>
+  If you are stuck, ask for help in `#general-vpx-chat` or `💬 vpx-beta-support` and wait for a response. It may take a while to get a response, so please remember to be patient. <br> <br>
 
 - 🎉 ***HAVE FUN!*** <br>
   The fun is mandatory! Participate in the weekly tournaments, share your successes, and enjoy the community! <br> <br>

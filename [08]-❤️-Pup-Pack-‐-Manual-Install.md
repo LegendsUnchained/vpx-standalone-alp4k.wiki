@@ -278,6 +278,50 @@ There we go! the folder is now ready. Lets load the TM back up and navigate to o
 
 ## _Step 6) Create 'pupvideos' and Upload our Pup Folder_
 
+We are getting there! One of the final steps is uploading our edited puppack folder to the `external/vpx-johnwick` folder in the Table Manager!
+
+So here in the root of the folder, click on the `📁 New Folder` button. 
+
+<img width="600" alt="Untitl223ed" src="https://github.com/user-attachments/assets/b2659ab4-53d3-4929-98e0-3075487ae910" />
+
+<br>
+<br>
+<br>
+
+And this <u>***HAS***</u> to be called `pupvideos` specifically. The folder naming here is really really important.
+
+<img width="500" alt="Screenshot 2025-05-12 135952" src="https://github.com/user-attachments/assets/e35dbd73-e370-425b-b837-779f62ac6777" />
+
+<br>
+<br>
+<br>
+
+Once created we will automatically be placed inside the folder.
+
+This is where we want to drag our 'important', edited, `johnwick` pup pack folder! 
+
+You can select the `johnwick` folder on your PC, and just drag it right into the `pupvideos` page!
+
+This will take a while!
+
+<img width="1200" alt="Unti1212tled" src="https://github.com/user-attachments/assets/73b9ff03-df56-489c-81e2-85fec9c51025" />
+
+<br>
+<br>
+<br>
+
+<img width="576" alt="Screenshot 2025-05-12 140802" src="https://github.com/user-attachments/assets/af0b10bd-991f-4641-9f03-b5d700556714" />
+
+<br>
+<br>
+<br>
+
+That should be it! 
+
+You can take this moment to double check that the files are right. Open one of the files in the `use_these_pup_files` folder from earlier and see if the same file in the TM matches!
+
+<img width="800" alt="Unti1212tled" src="https://github.com/user-attachments/assets/fbea6878-12ef-4c18-a24e-061d191734fb" />
+
 
 <br>
 <br>

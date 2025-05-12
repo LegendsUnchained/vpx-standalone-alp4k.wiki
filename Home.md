@@ -18,6 +18,39 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Joining-the-Beta)
 
 <br>
+
+## _The Rules!_  
+
+- ***READ ALL INSTRUCTIONS... TWICE!*** <br>
+  Make sure to take the time to fully ready through the wiki and other support threads too. <br> <br>
+
+- ***DO NOT SHARE FILES!*** <br>
+  DO NOT share the Launcher, Table Manager, VPX files, B2S files, or ROMs with anyone. Get them from official sources. <br>
+  Doing so will trigger the DRM and ban your account along with anyone you share files with.  <br>
+  If you've invited users, the entire invite chain gets banned.  <br>
+  Seriously, DON'T DO IT. There are no warnings, no second chances... once banned, it cannot be reversed. <br> <br>
+
+- ***BE RESPECTFUL!***  <br>
+  Everyone here is doing this in their spare time and aren’t getting paid so be nice to one another. <br>
+  Please be respectful if you get a message from the mods that you didn't expect. There is always a reason, make sure to listen. <br> <br>
+
+- ***BE PATIENT!***  <br>
+  Your problems are not everyone else's problems. People are here to help, but helping you is not everyone's priority. <br>
+  Listen to the advice given to you, retry installs if something goes wrong, don't rush through setup. <br> <br>
+
+- ***DO NOT DM OR @ PEOPLE!*** <br>
+  DO NOT DM people directly asking for help unless you are asked to do so. <br>
+  If you are stuck, ask for help in `💬 vpx-beta-support`  and wait for a response. It may take a while to get a response, so please remember to be patient. <br> <br>
+
+- ***HAVE FUN!*** <br>
+  The fun is mandatory! Participate in the weekly tournaments, share your successes, and enjoy the community! <br> <br>
+
+ <br>
+
+> ***⚠️ Breaking the rules may result in a ban from the beta.*** <br>
+> You may not receive another warning outside of this message.
+
+<br>
 <br>
 <br>
 

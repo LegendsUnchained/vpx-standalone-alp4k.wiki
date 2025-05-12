@@ -344,12 +344,14 @@ If your table does, then just make sure to delete the file!
 <br>
 <br>
 
-Enjoy!! 
+***Osie Note:*** I hope this helped!! Good Luck and...
+
+<img width="300" src="https://github.com/user-attachments/assets/99297b59-572e-4d76-9f06-af70052113a8"/>
 
 
-<img width="600" src="https://github.com/user-attachments/assets/99297b59-572e-4d76-9f06-af70052113a8"/>
-
-
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>

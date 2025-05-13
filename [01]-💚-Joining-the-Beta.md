@@ -33,10 +33,10 @@
   Please be respectful if you get a message from the mods that you didn't expect. There is always a reason, make sure to listen. <br> <br>
 
 - 🕰️ ***BE PATIENT!***  <br>
-  Participate as often as possible.  This is the only way to get Beta access. <br>
-  Your problems are not everyone else's problems. People are here to help, but helping you is not everyone's priority. <br>
-  Listen to the advice given to you, retry installs if something goes wrong, don't rush through setup. <br>
-  **DO NOT** ask for a Beta Invite and / or ask when VPXS GL will be released!! <br> <br>
+  Participate as often as possible. This is the only way to get Beta access. <br>
+  **DO NOT** ask for a Beta Invite and / or ask when VPXS GL will be released!! <br>
+  Listen to the advice given to you, retry installs if something goes wrong, don't rush through setup. <br> 
+  Your problems are not everyone else's problems. People are here to help, but helping you is not everyone's priority. <br> <br> 
 
 - 💬 ***DO NOT DM OR @mention PEOPLE!*** <br>
   DO NOT DM people directly asking for help unless you are asked to do so. <br>

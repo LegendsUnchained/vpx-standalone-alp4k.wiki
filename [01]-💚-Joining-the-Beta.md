@@ -54,6 +54,11 @@
 > You may not receive another warning outside of this message.
 
 <br>
+
+> ***⚠️ Being banned from the Mox Discord Server will result in a Beta ban*** <br>
+> Do not break any of Discords T&C's. Follow the server rules found in the `🪧 Server Guide`  
+
+<br>
 <br>
 <br>
 

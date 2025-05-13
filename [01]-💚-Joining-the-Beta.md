@@ -37,7 +37,7 @@
   Listen to the advice given to you, retry installs if something goes wrong, don't rush through setup. <br>
   **DO NOT** ask for a Beta Invite and / or ask when VPXS GL will be released!! <br> <br>
 
-- 💬 ***DO NOT DM OR @ PEOPLE!*** <br>
+- 💬 ***DO NOT DM OR @mention PEOPLE!*** <br>
   DO NOT DM people directly asking for help unless you are asked to do so. <br>
   If you are stuck, ask for help in `#general-vpx-chat` or `💬 vpx-beta-support` and wait for a response. It may take a while to get a response, so please remember to be patient. <br>
   If you are stuck, read through the Wiki one more time, and then ask for help in `#general-vpx-chat` or `💬 vpx-beta-support`. If you are a Beta tester using the `💬 vpx-beta-support` channel, the please be sure to read the "How To Get Support" post before submitting.  It may take a while to get a response, so please remember to be patient. <br> <br>

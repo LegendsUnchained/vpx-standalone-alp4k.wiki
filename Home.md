@@ -48,7 +48,7 @@
   It may take a while to get a response, so please remember to be patient. <br> <br>
 
 - 🎉 ***HAVE FUN!*** <br>
-  The fun is mandatory! <br>
+  The fun is _mandatory_! 😁 <br>
   Once in the Beta, participate in the optional weekly tournaments, share your successes, and enjoy! <br> <br>
 
  <br>

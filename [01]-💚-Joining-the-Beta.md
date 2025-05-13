@@ -22,11 +22,11 @@
   Make sure to take the time to fully ready through the wiki and other support threads too. <br> <br>
 
 - 🚫 ***DO NOT SHARE FILES!*** <br>
-  DO NOT share any `VPXS Launcher` files, `Table Manager` files, `.vpx` files, `.directb2s` files, `.c7z` serum files, `puppack` files, or `ROM` files with anyone. <br> 
+  **DO NOT** share any `VPXS Launcher` files, `Table Manager` files, `.vpx` files, `.directb2s` files, `.c7z` serum files, `puppack` files, or `ROM` files with anyone. <br> 
   Get them from official sources; The README links and the Wizard download button links. <br>
   Doing so will trigger the DRM and ban your account along with anyone you share files with.  <br>
-  DO NOT share invite codes, if you do the entire invite chain gets banned.  <br>
-  Seriously, DON'T DO IT. There are no warnings, no second chances... once banned, it cannot be reversed. <br> <br>
+  **DO NOT** share invite codes, if you do the entire invite chain gets banned.  <br>
+  Seriously, <u>**DON'T DO IT**</u>. There are no warnings, no second chances... once banned, it cannot be reversed. <br> <br>
 
 - 🩷 ***BE RESPECTFUL!***  <br>
   Everyone here is doing this in their spare time and aren’t getting paid so be nice to one another. <br>
@@ -39,7 +39,7 @@
   Your problems are not everyone else's problems. People are here to help, but helping you is not everyone's priority. <br> <br> 
 
 - 💬 ***DO NOT DM OR @mention PEOPLE!*** <br>
-  DO NOT DM people directly asking for help unless you are asked to do so. <br>
+  **DO NOT** DM people directly asking for help unless you are asked to do so. <br>
   If you are stuck, read through the Wiki one more time, and then ask for help in `#general-vpx-chat` or `💬 vpx-beta-support`. <br>
   If you are a Beta tester using the `💬 vpx-beta-support` channel, the please be sure to read the "How To Get Support" post before submitting. <br>
   It may take a while to get a response, so please remember to be patient. <br> <br>

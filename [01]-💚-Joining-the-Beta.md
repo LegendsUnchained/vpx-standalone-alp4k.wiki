@@ -51,7 +51,7 @@
  <br>
 
 > ***⚠️ Breaking the rules may result in a ban from the beta.*** <br>
-> You may not receive another warning outside of this message.
+> You may not receive another warning. Bans cannot be challenged.
 
 <br>
 

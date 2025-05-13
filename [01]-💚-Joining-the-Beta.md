@@ -33,7 +33,8 @@
 
 - 🕰️ ***BE PATIENT!***  <br>
   Your problems are not everyone else's problems. People are here to help, but helping you is not everyone's priority. <br>
-  Listen to the advice given to you, retry installs if something goes wrong, don't rush through setup. <br> <br>
+  Listen to the advice given to you, retry installs if something goes wrong, don't rush through setup. <br>
+  DO NOT ask for a Beta Invite and / or ask when VPXS GL will be released!! <br> <br>
 
 - 💬 ***DO NOT DM OR @ PEOPLE!*** <br>
   DO NOT DM people directly asking for help unless you are asked to do so. <br>

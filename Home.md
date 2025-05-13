@@ -26,8 +26,8 @@
 
 - 🚫 ***DO NOT SHARE FILES!*** <br>
   **DO NOT** share any `VPXS Launcher` files, `Table Manager` files, `.vpx` files, `.directb2s` files, `.c7z` serum files, `puppack` files, or `ROM` files with anyone. <br> 
-  Get them from official sources; The README links and the Wizard download button links. <br>
   Doing so will trigger the DRM and ban your account along with anyone you share files with.  <br>
+  Download files from official sources. The README links and the Wizard download button links will point to official sources. <br>
   **DO NOT** share invite codes, if you do the entire invite chain gets banned.  <br>
   Seriously, <u>**DON'T DO IT**</u>. There are no warnings, no second chances... once banned, it cannot be reversed. <br> <br>
 

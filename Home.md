@@ -49,7 +49,7 @@
 
 - 🎉 ***HAVE FUN!*** <br>
   The fun is mandatory! <br>
-  Once in the Beta, participate in the weekly tournaments, share your successes, and enjoy! <br> <br>
+  Once in the Beta, participate in the optional weekly tournaments, share your successes, and enjoy! <br> <br>
 
  <br>
 

@@ -116,36 +116,36 @@ applyFixes:                  | [Array]
 backglassAuthorsOverride:    | [Array]
 backglassBundled:            | [Bool]
 backglassChecksum:           | [String]
-backglassNotes: [String]
-backglassUrlOverride: [String]
-backglassVPSId: 
-coloredROMBundled: 
-coloredROMChecksum:
-coloredROMNotes:
-coloredROMUrlOverride:
-coloredROMVersionOverride:
-coloredROMVPSId: 
-enabled:
-fps: 
-mainNotes: 
-pupArchiveRoot:
-pupChecksum:
-pupFileUrl:
-pupNotes:
-pupRequired:
-pupVersion:
-romBundled:
-romChecksum:
-romUrlOverride: 
-romVersionOverride:
-romVPSId: 
-tableNameOverride:
-tableNotes: 
-tableVPSId: 
-tagline: 
-testers:
-vpxChecksum: 
-vpxVPSId: 
+backglassNotes:              | [String]
+backglassUrlOverride:        | [String]
+backglassVPSId:              | [String]
+coloredROMBundled:           | [Bool]
+coloredROMChecksum:          | [String]
+coloredROMNotes:             | [String]
+coloredROMUrlOverride:       | [String]
+coloredROMVersionOverride:   | [String]
+coloredROMVPSId:             | [String]
+enabled:                     | [Bool]
+fps:                         | [Int]
+mainNotes:                   | [String]
+pupArchiveRoot:              | [String]
+pupChecksum:                 | [String]
+pupFileUrl:                  | [String]
+pupNotes:                    | [String]
+pupRequired:                 | [Bool]
+pupVersion:                  | [String]
+romBundled:                  | [Bool]
+romChecksum:                 | [String]
+romUrlOverride:              | [String]
+romVersionOverride:          | [String]
+romVPSId:                    | [String]
+tableNameOverride:           | [String]
+tableNotes:                  | [String]
+tableVPSId:                  | [String]
+tagline:                     | [String]
+testers:                     | [Array]
+vpxChecksum:                 | [String]
+vpxVPSId:                    | [String]
 ```
 <br>
 

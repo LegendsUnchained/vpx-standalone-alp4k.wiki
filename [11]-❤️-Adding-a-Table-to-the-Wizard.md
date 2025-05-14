@@ -112,22 +112,40 @@ Here is an example of every field possible:
 
 ```
 ---
+applyFixes:                  | [Array]
+backglassAuthorsOverride:    | [Array]
+backglassBundled:            | [Bool]
+backglassChecksum:           | [String]
+backglassNotes: [String]
+backglassUrlOverride: [String]
 backglassVPSId: 
-backglassChecksum: 
-backglassNotes: 
+coloredROMBundled: 
+coloredROMChecksum:
+coloredROMNotes:
+coloredROMUrlOverride:
+coloredROMVersionOverride:
 coloredROMVPSId: 
-coloredROMChecksum: 
+enabled:
 fps: 
+mainNotes: 
+pupArchiveRoot:
+pupChecksum:
+pupFileUrl:
+pupNotes:
+pupRequired:
+pupVersion:
+romBundled:
+romChecksum:
+romUrlOverride: 
+romVersionOverride:
 romVPSId: 
-romChecksum: 
+tableNameOverride:
+tableNotes: 
 tableVPSId: 
 tagline: 
 testers:
-- 
-vpxVPSId: 
 vpxChecksum: 
-tableNotes: 
-mainNotes: 
+vpxVPSId: 
 ```
 <br>
 

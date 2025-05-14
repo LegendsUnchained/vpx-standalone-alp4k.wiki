@@ -24,7 +24,7 @@
 
 ## _What is the TM (Table Manager) Wizard?_
 
-> ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[2] Getting Started - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-%F0%9F%92%9A-Getting-Started)
+> ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[02] 💚 Getting Started - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-%F0%9F%92%9A-Getting-Started#table-manager)
 
 <br>
 

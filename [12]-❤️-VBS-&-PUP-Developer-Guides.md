@@ -52,6 +52,7 @@ Further to JSMs fantastic repository, there are also further documentation avail
 
 - Common VPXS VBS Script Issues: [/master/standalone/docs/vbscript](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md)
 - Command Reference Guide: [/master/docs/CommandReference](https://github.com/vpinball/vpinball/blob/master/docs/CommandReference.txt)
+- Object Reference Guide: [/master/docs/Script API Reference](https://github.com/vpinball/vpinball/blob/master/docs/Script%20API%20Reference.md)
 - All Documents/Script Guides: [/master/docs](https://github.com/vpinball/vpinball/tree/master/docs)
 
 <br>

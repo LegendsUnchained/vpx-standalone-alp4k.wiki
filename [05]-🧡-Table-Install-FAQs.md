@@ -58,6 +58,7 @@ Alternatively, `convert-all.ps1` will detect all present vpx files in a director
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 ## Table Won't Start - I Can Add Coins But No Lights
 
@@ -87,6 +88,7 @@ Run through the below troubleshooting steps:
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 ## Increase / Lower Volume
 
@@ -166,6 +168,8 @@ As well as the below guides, there is also a list of guides on altering the volu
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
+
 ## Configure nudge buttons as magnasave
 
 Rebind the left and right nudge buttons using the following configuration in the ini:
@@ -180,6 +184,8 @@ JoyRMagnaSave                   = 15
 
 <br>
 <br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 ## Plunger is weak
 
@@ -204,6 +210,8 @@ plungerIM.Strength = 75   ' <-- Change strength here!
 
 <br>
 <br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 ## How do I add altsound / altcolor?
 
@@ -245,6 +253,8 @@ Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
+
 ## Part of my backglass is missing
 
 Try turning on the b2s grill by adding the following to the ini:
@@ -255,6 +265,8 @@ B2SHideGrill = 0
 
 <br>
 <br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 ## FullDMD is not working
 
@@ -299,6 +311,8 @@ WindowRenderMode = 0
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
+
 ## I want to hide the DMD as it is duplicated on the backglass
 
 **Note: This will not work on every table. If it doesn't work then there's nothing you can do.**
@@ -313,6 +327,8 @@ And add the line `.hidden = 1` to the list of settings for that tables initializ
 
 <br>
 <br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 ## How to add a custom DMD image to an empty DMD
 
@@ -333,6 +349,8 @@ _Examples:_
 
 <br>
 <br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
  
 ## My DMD is cut off on the left side
 

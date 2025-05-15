@@ -34,6 +34,8 @@ The `.ini` file that you want to edit will be called the _same name as your `.vp
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
+
 # Resolution settings
 
 The below fields controls the resolution of the table. 
@@ -91,6 +93,10 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 <br>
 <br>
+<br>
+<br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
 # _POV_
 
@@ -132,6 +138,9 @@ So, in Cam 2, you are essentially given a 3d object for which you can stretch th
 <br>
 <br>
 
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
+
+
 # Brightness
 
 ```
@@ -144,6 +153,10 @@ First is the flag that says to override the brightness, the second is the bright
 
 <br>
 <br>
+<br>
+<br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
 # Set coin button to multiple coins
 
@@ -159,6 +172,10 @@ First is the flag that says to override the brightness, the second is the bright
 
 <br>
 <br>
+<br>
+<br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
 # Button mapping settings
 
@@ -242,6 +259,10 @@ JoyExitGameKey =
 
 <br>
 <br>
+<br>
+<br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
 # Make Table DMD Fullscreen
 
@@ -257,6 +278,10 @@ FlexDMDWindowHeight = 1200
 
 <br>
 <br>
+<br>
+<br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
 # Example full table .ini
 

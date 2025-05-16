@@ -122,19 +122,15 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
 
-### Inputs
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/d2e00799-1399-4569-bbb2-478282b7e7c3)
+
+### Page Inputs
 
 <img alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
 
 <img alt="Untitled2" src="https://github.com/user-attachments/assets/eb31beb1-1351-4cad-b189-045b8383111e" />
 
-
-<br>
-<br>
 <br>
 <br>
 <br>

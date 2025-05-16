@@ -122,6 +122,9 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 <br>
 <br>
 
+<img width="1290" alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
+
+
 | Ref | Field Name | Type |  Example (from `vpx-aerosmith`) | Found from 
 |-----------|-----------|-----------|----------|-----------|
 | [#1](#1---general-loader-name) | **General Loader Name** | Text | `vpx-` `aerosmith` | Typed In (found in repo README)

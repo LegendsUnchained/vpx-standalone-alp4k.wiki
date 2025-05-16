@@ -121,9 +121,24 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 
-<img width="1290" alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
+### Inputs
 
+<img alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
+
+<img alt="Untitled2" src="https://github.com/user-attachments/assets/eb31beb1-1351-4cad-b189-045b8383111e" />
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 | Ref | Field Name | Type |  Example (from `vpx-aerosmith`) | Found from 
 |-----------|-----------|-----------|----------|-----------|

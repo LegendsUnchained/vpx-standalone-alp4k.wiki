@@ -4,7 +4,7 @@
 - [BASS Fix Table](#bass-fix-table)
 - [Extract VBS File](#extract-vbs-file)<br><br>
 - [Add Table - Manual](#add-table---manual)
-   - [Page Inputs Guide](#page-inputs)
+   - [Page Inputs Guide](#page-inputs-guide)
    - [General Loader Name](#1---general-loader-name) 
    - [General Loader Table Name](#2---general-loader-table-name) 
    - [General Loader Image](#3---general-loader-image) 
@@ -126,7 +126,7 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/d2e00799-1399-4569-bbb2-478282b7e7c3)
 
-## Page Inputs
+## Page Inputs Guide
 
 <img alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
 

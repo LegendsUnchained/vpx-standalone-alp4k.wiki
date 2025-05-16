@@ -4,6 +4,7 @@
 - [BASS Fix Table](#bass-fix-table)
 - [Extract VBS File](#extract-vbs-file)<br><br>
 - [Add Table - Manual](#add-table---manual)
+   - [Page Inputs Guide](#page-inputs)
    - [General Loader Name](#1---general-loader-name) 
    - [General Loader Table Name](#2---general-loader-table-name) 
    - [General Loader Image](#3---general-loader-image) 
@@ -125,7 +126,7 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/d2e00799-1399-4569-bbb2-478282b7e7c3)
 
-### Page Inputs
+## Page Inputs
 
 <img alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
 
@@ -134,6 +135,9 @@ You can extract the tables VBS file by clicking on the `.vpx` file, and selectin
 <br>
 <br>
 <br>
+
+> ***Note:*** You do not __have__ to fill in every input. But please try to fill in as many as possible using the Repo and the Readme... Every file is important! 
+
 <br>
 
 | Ref | Field Name | Type |  Example (from `vpx-aerosmith`) | Found from 

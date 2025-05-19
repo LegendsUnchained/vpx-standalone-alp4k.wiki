@@ -1,7 +1,7 @@
 **Table of Contents**
 - [The Rules](#the-rules)  <br><br>
 - [How do I join the beta?](#how-do-i-join-the-beta)  
-   - [Participation Code](#participation-code)  <br><br>
+   - [Participation Reward](#participation-reward)  <br><br>
    <!-- - [Event / One-Off Code Drops](#event--one-off-code-drops) -->
 - [Finding your 4KP UUID](#finding-your-4kp-uuid)  
    - [Via ArcadeNet](#via-arcadenet)  

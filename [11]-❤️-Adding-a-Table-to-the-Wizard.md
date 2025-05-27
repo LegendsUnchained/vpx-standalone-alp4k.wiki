@@ -342,7 +342,8 @@ backglassAuthorsOverride:
 Gotchas:
 ------------
 - Like all arrays, make sure that each item in the list has 2 spaces at the start: '  - "CoffeeAtJoes"'
-- Currently there is a bug in the TM, if the backglass authors list is empty it'll break js/images. Set this field to fix that. 
+- Currently there is a bug in the TM, if the backglass authors list is empty it'll break js/images. 
+  Set this field to fix that. 
   You can set it to an empty field '  - ""' to get around it.
 ```     
 

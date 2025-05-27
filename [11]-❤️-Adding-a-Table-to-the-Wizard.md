@@ -20,6 +20,10 @@
 
 <br>
 
+The `table.yml` file is the file needed to get a table onto the wizard. 
+
+This is where we use VPS and our repo info to fill out a set of fields, that the wizard can then use.
+
 In the `vpx-table` folder on your local repo cloned files, add a `table.yml` file.
 
 <img width="350" alt="Screenshot 2025-03-19 142804" src="https://github.com/user-attachments/assets/e026f106-df52-4692-a911-b4249599b592" />

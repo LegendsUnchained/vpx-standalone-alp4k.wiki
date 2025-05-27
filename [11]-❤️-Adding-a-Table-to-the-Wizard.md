@@ -161,6 +161,10 @@ Gotchas:
   You need to explain where to find the .directb2s file.
 ```     
 
+<br>
+
+> Note From Osie: To be continued...
+
 <!--
 backglassChecksum:           | [String]
 backglassNotes:              | [String]

@@ -400,7 +400,7 @@ To use the release, open the Table Manager, and the `external/lu-tablemanager/` 
 }
 ```
 
-so for me, its:
+so for the cool kids, its:
 
 ```
 {

@@ -189,15 +189,86 @@ Gotchas:
 - I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
   Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
 ```    
+  
+```
+########################
+backglassNotes
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Notes for the backglass field, displayed next to the download button. 
+Put useful information here, or even just the file name to make things clear.
+I recommend always setting it if you have a .directb2s file on the table.
+
+Example:
+------------
+backglassNotes: "Download version 1.2"
+
+Gotchas:
+------------
+- These notes fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+```    
+  
+```
+########################
+backglassUrlOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is a URL override for the backglass file. 
+If the b2s is in VPS there is no need for this field.
+Only use it when the b2s isn't on VPS yet, and make sure to request the b2s is added on the 'Visual Pinball Chat' discord, #vps channel
+
+Example:
+------------
+backglassUrlOverride: "https://vpuniverse.com/files/file/24657-pink-floyd-back-catalogue-backglass/"
+
+Gotchas:
+------------
+- These URL fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+```  
+
+```
+########################
+backglassVPSId
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+The VPS ID for the backglass.
+For more information, see the "Visual Pinball Spreadsheet (VPS)" section below
+
+Example:
+------------
+backglassVPSId: "2YD0f8I0Y2"
+
+Gotchas:
+------------
+- Same as the checksum, the only real problem seen here is accidently copying the ID from a different component!
+  So just double check you pasted the right value :)
+```  
 
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-backglassNotes:              | [String]
-backglassUrlOverride:        | [String]
-backglassVPSId:              | [String]
 coloredROMBundled:           | [Bool]
 coloredROMChecksum:          | [String]
 coloredROMNotes:             | [String]

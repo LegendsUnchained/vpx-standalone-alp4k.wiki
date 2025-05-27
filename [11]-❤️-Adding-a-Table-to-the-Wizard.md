@@ -165,13 +165,36 @@ Gotchas:
 - If this field is set then 'backglassNotes' becomes mandatory. 
   You need to explain where to find the .directb2s file.
 ```     
+  
+```
+########################
+backglassChecksum
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the MD5 checksum value for the .directb2s file, taken from QuickHash.
+See more info below on this page at "QuickHash (Checksums / Hash / MD5)"
+
+Example:
+------------
+backglassChecksum: "8435FDA49C4DFC2D82B9B361E8AA1155"
+
+Gotchas:
+------------
+- I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
+  Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
+```    
 
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-backglassChecksum:           | [String]
 backglassNotes:              | [String]
 backglassUrlOverride:        | [String]
 backglassVPSId:              | [String]

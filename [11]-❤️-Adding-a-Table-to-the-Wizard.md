@@ -110,7 +110,7 @@ And each component will also have an ID:
 
 ![bg2](https://github.com/user-attachments/assets/bf8f2e5b-9aa3-4e86-ad6b-1e6d99340ad0)
 
-## GitHub Releases
+## _GitHub Releases_
 <br>
 
 GitHub Releases are how we deploy wizard tables. 
@@ -224,7 +224,7 @@ You can see that name in `Your Profile`, its the same name you sent to the Legen
 
 ![bg](https://github.com/user-attachments/assets/4b202681-b0ed-4ee9-9e00-4277004dea40)
 
-# YML Files
+# _YML Files_
 
 ![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
@@ -241,7 +241,7 @@ In the `vpx-table` folder on your local repo cloned files, add a `table.yml` fil
 
 ![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
-## Every YML field 
+## _Every YML field_ 
 
 Here is an example of every field possible:
 
@@ -289,7 +289,7 @@ vpxVPSId:                    | [String]
 
 ![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
-## All YML Fields Explained
+## _All YML Fields Explained_
 
 Below is an explanation, and example, of each YML field
 
@@ -345,10 +345,36 @@ Gotchas:
 - Currently there is a bug in the TM, if the backglass authors list is empty it'll break js/images. 
   Set this field to fix that. 
   You can set it to an empty field '  - ""' to get around it.
+```   
+  
+```
+########################
+backglassBundled
+########################
+
+
+Type: 
+------------
+Boolean
+
+Description: 
+------------
+Set this field to 'true' if the backglass .directb2s file can be found in the same download as the .vpx file!
+This removes the download button from the backglass, to simplify the process for the end user.
+
+Example:
+------------
+backglassBundled: false
+
+Gotchas:
+------------
+- The wizard will assume the file is in the vpx download.
+  You cannot currently tell the wizard that it's in a different place like the rom/puppack download etc.
+- If this field is set then 'backglassNotes' becomes mandatory. 
+  You need to explain where to find the .directb2s file.
 ```     
 
 <!--
-backglassAuthorsOverride:    | [Array]
 backglassBundled:            | [Bool]
 backglassChecksum:           | [String]
 backglassNotes:              | [String]

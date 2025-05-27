@@ -34,7 +34,7 @@ This is caused by stereo sounds that we need to re-encode to mono, and you are l
 
 You can fix the BASS errors in the Table Manager.
 
-Full instructions here: [TM - BASS Fix Table](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-Table-Manager-%E2%80%90-Other-Features#bass-fix-table)
+Full instructions here: [TM - BASS Fix Table](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-%F0%9F%A7%A1-TM-%E2%80%90-Other-Features#bass-fix-table)
 <br>
 <br>
 

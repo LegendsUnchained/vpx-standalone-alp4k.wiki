@@ -1,12 +1,206 @@
 **Table of Contents**
-- [Before Making A YML!](#before-making-a-yml)
+- [Wizard Files (.yml)](#wizard-files-yml)  
+   - [Every YML field](#every-yml-field)
+   - [All YML Fields Explained](#all-yml-fields-explained) <br><br>
+- [Related Information](#related-information)
    - [QuickHash (Checksums / Hash / MD5)](#quickhash-checksums--hash--md5)
    - [Visual Pinball Spreadsheet (VPS)](#visual-pinball-spreadsheet-vps)
    - [GitHub Releases](#github-releases)
-- [YML Files](#yml-files)  
-   - [Every YML field](#every-yml-field)
-   - [All YML Fields Explained](#all-yml-fields-explained)
 
+<br>
+<br>
+<br>
+
+
+![bg](https://github.com/user-attachments/assets/4b202681-b0ed-4ee9-9e00-4277004dea40)
+
+# _Wizard Files (.yml)_
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
+
+<br>
+
+In the `vpx-table` folder on your local repo cloned files, add a `table.yml` file.
+
+<img width="350" alt="Screenshot 2025-03-19 142804" src="https://github.com/user-attachments/assets/e026f106-df52-4692-a911-b4249599b592" />
+
+<br>
+<br>
+<br>
+
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
+
+## _Every YML field_ 
+
+Here is an example of every field possible:
+
+```
+---
+applyFixes:                  | [Array]
+backglassAuthorsOverride:    | [Array]
+backglassBundled:            | [Bool]
+backglassChecksum:           | [String]
+backglassNotes:              | [String]
+backglassUrlOverride:        | [String]
+backglassVPSId:              | [String]
+coloredROMBundled:           | [Bool]
+coloredROMChecksum:          | [String]
+coloredROMNotes:             | [String]
+coloredROMUrlOverride:       | [String]
+coloredROMVersionOverride:   | [String]
+coloredROMVPSId:             | [String]
+enabled:                     | [Bool]
+fps:                         | [Int]
+mainNotes:                   | [String]
+pupArchiveRoot:              | [String]
+pupChecksum:                 | [String]
+pupFileUrl:                  | [String]
+pupNotes:                    | [String]
+pupRequired:                 | [Bool]
+pupVersion:                  | [String]
+romBundled:                  | [Bool]
+romChecksum:                 | [String]
+romUrlOverride:              | [String]
+romVersionOverride:          | [String]
+romVPSId:                    | [String]
+tableNameOverride:           | [String]
+tableNotes:                  | [String]
+tableVPSId:                  | [String]
+tagline:                     | [String]
+testers:                     | [Array]
+vpxChecksum:                 | [String]
+vpxVPSId:                    | [String]
+```
+
+<br>
+<br>
+
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
+
+## _All YML Fields Explained_
+
+Below is an explanation, and example, of each YML field
+
+
+
+```
+########################
+applyFixes    
+########################
+
+Type: 
+------------
+Array
+
+Description: 
+------------
+Applies fixes to the table. At the moment there is only BASS fix, but the field is open to future fixes
+
+Example:
+------------
+applyFixes: 
+  - "bass"
+
+Gotchas:
+------------
+- Like all arrays, make sure that each item in the list has 2 spaces at the start: '  - "bass"'
+```           
+
+```
+########################
+backglassAuthorsOverride 
+########################
+
+Type: 
+------------
+Array
+
+Description: 
+------------
+This is an optional list so that you can manually set the Backglass Authors list. 
+Some backglasses don't have the authors in VPS. 
+
+Example:
+------------
+backglassAuthorsOverride: 
+  - "CoffeeAtJoes"
+
+Gotchas:
+------------
+- Like all arrays, make sure that each item in the list has 2 spaces at the start: '  - "CoffeeAtJoes"'
+- Currently there is a bug in the TM, if the backglass authors list is empty it'll break js/images. 
+  Set this field to fix that. 
+  You can set it to an empty field '  - ""' to get around it.
+```   
+  
+```
+########################
+backglassBundled
+########################
+
+Type: 
+------------
+Boolean
+
+Description: 
+------------
+Set this field to 'true' if the backglass .directb2s file can be found in the same download as the .vpx file!
+This removes the download button from the backglass, to simplify the process for the end user.
+
+Example:
+------------
+backglassBundled: false
+
+Gotchas:
+------------
+- The wizard will assume the file is in the vpx download.
+  You cannot currently tell the wizard that it's in a different place like the rom/puppack download etc.
+- If this field is set then 'backglassNotes' becomes mandatory. 
+  You need to explain where to find the .directb2s file.
+```     
+
+<!--
+backglassChecksum:           | [String]
+backglassNotes:              | [String]
+backglassUrlOverride:        | [String]
+backglassVPSId:              | [String]
+coloredROMBundled:           | [Bool]
+coloredROMChecksum:          | [String]
+coloredROMNotes:             | [String]
+coloredROMUrlOverride:       | [String]
+coloredROMVersionOverride:   | [String]
+coloredROMVPSId:             | [String]
+enabled:                     | [Bool]
+fps:                         | [Int]
+mainNotes:                   | [String]
+pupArchiveRoot:              | [String]
+pupChecksum:                 | [String]
+pupFileUrl:                  | [String]
+pupNotes:                    | [String]
+pupRequired:                 | [Bool]
+pupVersion:                  | [String]
+romBundled:                  | [Bool]
+romChecksum:                 | [String]
+romUrlOverride:              | [String]
+romVersionOverride:          | [String]
+romVPSId:                    | [String]
+tableNameOverride:           | [String]
+tableNotes:                  | [String]
+tableVPSId:                  | [String]
+tagline:                     | [String]
+testers:                     | [Array]
+vpxChecksum:                 | [String]
+vpxVPSId:                    | [String]
+
+-->
+
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -14,7 +208,7 @@
 
 ![bg](https://github.com/user-attachments/assets/f777d042-403c-4718-a626-b8f1a6c0068f)
 
-# _Before Making A YML!_
+# _Related Information_
 
 There are some processes / sites / apps we need to have installed or be familiar with!
 
@@ -216,198 +410,7 @@ so for me, its:
 
 You can see that name in `Your Profile`, its the same name you sent to the Legends Unchained bot, and its the name in the repo fork url!
 
-
 <br>
-<br>
-<br>
-<br>
-
-![bg](https://github.com/user-attachments/assets/4b202681-b0ed-4ee9-9e00-4277004dea40)
-
-# _YML Files_
-
-![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
-
-<br>
-
-In the `vpx-table` folder on your local repo cloned files, add a `table.yml` file.
-
-<img width="350" alt="Screenshot 2025-03-19 142804" src="https://github.com/user-attachments/assets/e026f106-df52-4692-a911-b4249599b592" />
-
-<br>
-<br>
-<br>
-
-
-![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
-
-## _Every YML field_ 
-
-Here is an example of every field possible:
-
-```
----
-applyFixes:                  | [Array]
-backglassAuthorsOverride:    | [Array]
-backglassBundled:            | [Bool]
-backglassChecksum:           | [String]
-backglassNotes:              | [String]
-backglassUrlOverride:        | [String]
-backglassVPSId:              | [String]
-coloredROMBundled:           | [Bool]
-coloredROMChecksum:          | [String]
-coloredROMNotes:             | [String]
-coloredROMUrlOverride:       | [String]
-coloredROMVersionOverride:   | [String]
-coloredROMVPSId:             | [String]
-enabled:                     | [Bool]
-fps:                         | [Int]
-mainNotes:                   | [String]
-pupArchiveRoot:              | [String]
-pupChecksum:                 | [String]
-pupFileUrl:                  | [String]
-pupNotes:                    | [String]
-pupRequired:                 | [Bool]
-pupVersion:                  | [String]
-romBundled:                  | [Bool]
-romChecksum:                 | [String]
-romUrlOverride:              | [String]
-romVersionOverride:          | [String]
-romVPSId:                    | [String]
-tableNameOverride:           | [String]
-tableNotes:                  | [String]
-tableVPSId:                  | [String]
-tagline:                     | [String]
-testers:                     | [Array]
-vpxChecksum:                 | [String]
-vpxVPSId:                    | [String]
-```
-
-<br>
-<br>
-
-
-![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
-
-## _All YML Fields Explained_
-
-Below is an explanation, and example, of each YML field
-
-
-
-```
-########################
-applyFixes    
-########################
-
-Type: 
-------------
-Array
-
-Description: 
-------------
-Applies fixes to the table. At the moment there is only BASS fix, but the field is open to future fixes
-
-Example:
-------------
-applyFixes: 
-  - "bass"
-
-Gotchas:
-------------
-- Like all arrays, make sure that each item in the list has 2 spaces at the start: '  - "bass"'
-```           
-
-```
-########################
-backglassAuthorsOverride 
-########################
-
-Type: 
-------------
-Array
-
-Description: 
-------------
-This is an optional list so that you can manually set the Backglass Authors list. 
-Some backglasses don't have the authors in VPS. 
-
-Example:
-------------
-backglassAuthorsOverride: 
-  - "CoffeeAtJoes"
-
-Gotchas:
-------------
-- Like all arrays, make sure that each item in the list has 2 spaces at the start: '  - "CoffeeAtJoes"'
-- Currently there is a bug in the TM, if the backglass authors list is empty it'll break js/images. 
-  Set this field to fix that. 
-  You can set it to an empty field '  - ""' to get around it.
-```   
-  
-```
-########################
-backglassBundled
-########################
-
-Type: 
-------------
-Boolean
-
-Description: 
-------------
-Set this field to 'true' if the backglass .directb2s file can be found in the same download as the .vpx file!
-This removes the download button from the backglass, to simplify the process for the end user.
-
-Example:
-------------
-backglassBundled: false
-
-Gotchas:
-------------
-- The wizard will assume the file is in the vpx download.
-  You cannot currently tell the wizard that it's in a different place like the rom/puppack download etc.
-- If this field is set then 'backglassNotes' becomes mandatory. 
-  You need to explain where to find the .directb2s file.
-```     
-
-<!--
-backglassChecksum:           | [String]
-backglassNotes:              | [String]
-backglassUrlOverride:        | [String]
-backglassVPSId:              | [String]
-coloredROMBundled:           | [Bool]
-coloredROMChecksum:          | [String]
-coloredROMNotes:             | [String]
-coloredROMUrlOverride:       | [String]
-coloredROMVersionOverride:   | [String]
-coloredROMVPSId:             | [String]
-enabled:                     | [Bool]
-fps:                         | [Int]
-mainNotes:                   | [String]
-pupArchiveRoot:              | [String]
-pupChecksum:                 | [String]
-pupFileUrl:                  | [String]
-pupNotes:                    | [String]
-pupRequired:                 | [Bool]
-pupVersion:                  | [String]
-romBundled:                  | [Bool]
-romChecksum:                 | [String]
-romUrlOverride:              | [String]
-romVersionOverride:          | [String]
-romVPSId:                    | [String]
-tableNameOverride:           | [String]
-tableNotes:                  | [String]
-tableVPSId:                  | [String]
-tagline:                     | [String]
-testers:                     | [Array]
-vpxChecksum:                 | [String]
-vpxVPSId:                    | [String]
-
--->
-
-<br>
-
 
 <br>
 <br>

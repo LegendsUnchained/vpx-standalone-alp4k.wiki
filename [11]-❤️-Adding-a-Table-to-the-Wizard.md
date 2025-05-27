@@ -300,7 +300,6 @@ Below is an explanation, and example, of each YML field
 applyFixes    
 ########################
 
-
 Type: 
 ------------
 Array
@@ -323,7 +322,6 @@ Gotchas:
 ########################
 backglassAuthorsOverride 
 ########################
-
 
 Type: 
 ------------
@@ -352,7 +350,6 @@ Gotchas:
 backglassBundled
 ########################
 
-
 Type: 
 ------------
 Boolean
@@ -375,7 +372,6 @@ Gotchas:
 ```     
 
 <!--
-backglassBundled:            | [Bool]
 backglassChecksum:           | [String]
 backglassNotes:              | [String]
 backglassUrlOverride:        | [String]

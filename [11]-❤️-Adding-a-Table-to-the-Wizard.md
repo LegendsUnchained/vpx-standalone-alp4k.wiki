@@ -37,7 +37,7 @@ In the `vpx-table` folder on your local repo cloned files, add a `table.yml` fil
 
 ## _Every YML field_ 
 
-Here is an example of every field possible:
+Here is an example of every field possible (as of 27 May 2025):
 
 ```
 ---

@@ -1,7 +1,8 @@
 **Table of Contents**
 - [Wizard Files (.yml)](#wizard-files-yml)  
    - [Every YML field](#every-yml-field)
-   - [All YML Fields Explained](#all-yml-fields-explained) <br><br>
+   - [All YML Fields Explained](#all-yml-fields-explained)
+   - [YML PR Issues](#yml-pr-issues) <br><br>
 - [Related Information](#related-information)
    - [QuickHash (Checksums / Hash / MD5)](#quickhash-checksums--hash--md5)
    - [Visual Pinball Spreadsheet (VPS)](#visual-pinball-spreadsheet-vps)
@@ -298,6 +299,27 @@ vpxChecksum:                 | [String]
 vpxVPSId:                    | [String]
 
 -->
+
+<br>
+<br>
+
+
+![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
+
+## _YML PR Issues_
+
+We have YML validation that runs whenever you make a PR that contains an updated .yml file.
+
+### 1) Max line length from 80 to 120
+So now you should run into that issue less regardless.
+
+### 2) Disable the check for one line
+Adding this line above the line you want excluded from the check will stop it checking the length.
+```
+# yamllint disable-line rule:line-length
+romUrlOverride: "https://super-long-url-here"
+```
+
 
 <br>
 <br>

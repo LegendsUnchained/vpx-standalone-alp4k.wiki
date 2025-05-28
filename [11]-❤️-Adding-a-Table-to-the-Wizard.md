@@ -772,15 +772,88 @@ Gotchas:
 - If 'romBundled' is true, then this field is mandatory. 
 ```    
 
+```
+########################
+romUrlOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is a URL override for the rom file. 
+If the rom is in VPS there is no need for this field.
+Only use it when the rom isn't on VPS yet, and make sure to request the rom is added on the 'Visual Pinball Chat' discord, #vps channel
+
+Example:
+------------
+romUrlOverride: "https://vpuniverse.com/files/file/25567-truck-stop-bally-1988-dmd-65k-serum-v2-format/"
+
+Gotchas:
+------------
+- These URL fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+- If you set this field, then 'romVersionOverride' becomes mandatory
+```  
+
+```
+########################
+romVersionOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is mandatory when 'coloredROMUrlOverride' is used. 
+It is how we know what the ROM should be called, so that we can 
+update the name if they upload it with and altered name like 'romname (1)' etc.
+So this needs to be the romname, with no file extension like '.zip'.
+
+Example:
+------------
+romVersionOverride: "baywatch"
+
+Gotchas:
+------------
+- It is very very common to see someone accidently put the file extension 
+  in this field (for example romVersionOverride: "baywatch.zip")
+  This WILL NOT work, you need to remove all file extensions. otherwise it will be named 'baywatch.zip.zip'
+```  
+
+```
+########################
+romVPSId
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+The VPS ID for the rom file.
+For more information, see the "Visual Pinball Spreadsheet (VPS)" section below
+
+Example:
+------------
+romVPSId: "2YD0f8I0Y2"
+
+Gotchas:
+------------
+- Same as the checksum, the only real problem seen here is accidently copying the ID from a different component!
+  So just double check you pasted the right value :)
+``` 
 
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-romUrlOverride:              | [String]
-romVersionOverride:          | [String]
-romVPSId:                    | [String]
 tableNameOverride:           | [String]
 tableNotes:                  | [String]
 tableVPSId:                  | [String]

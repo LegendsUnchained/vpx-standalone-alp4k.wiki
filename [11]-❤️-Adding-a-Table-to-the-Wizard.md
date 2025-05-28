@@ -475,7 +475,7 @@ fps
 
 Type: 
 ------------
-int
+Integer
 
 Description: 
 ------------

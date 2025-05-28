@@ -343,12 +343,36 @@ Gotchas:
   Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
 ``` 
 
+```
+########################
+coloredROMNotes
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Notes for the serum field, displayed next to the download button. 
+Put useful information here, or even just the file name to make things clear.
+I recommend always setting it if you have a .c7z file on the table.
+
+Example:
+------------
+coloredROMNotes: "Download version 1.2"
+
+Gotchas:
+------------
+- These notes fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+```    
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-coloredROMNotes:             | [String]
 coloredROMUrlOverride:       | [String]
 coloredROMVersionOverride:   | [String]
 coloredROMVPSId:             | [String]

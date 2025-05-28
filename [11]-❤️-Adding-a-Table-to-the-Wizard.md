@@ -236,7 +236,14 @@ I recommend always setting it if you have a .directb2s file on the table.
 
 Example:
 ------------
-backglassNotes: "Download version 1.2"
+backglassNotes: "These are short notes..."
+
+- or - 
+
+backglassNotes: >-
+  Note: these are long notes that
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
 
 Gotchas:
 ------------
@@ -360,7 +367,14 @@ I recommend always setting it if you have a .c7z file on the table.
 
 Example:
 ------------
-coloredROMNotes: "Download version 1.2"
+coloredROMNotes: "These are short notes..."
+
+- or - 
+
+coloredROMNotes: >-
+  Note: these are long notes that
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
 
 Gotchas:
 ------------
@@ -611,7 +625,14 @@ I recommend always setting it if you have a puppack download.
 
 Example:
 ------------
-pupNotes: "Download version 1.2"
+pupNotes: "These are short notes..."
+
+- or - 
+
+pupNotes: >-
+  Note: these are long notes that
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
 
 Gotchas:
 ------------
@@ -641,6 +662,8 @@ vpxVPSId:                    | [String]
 
 -->
 
+<br>
+<br>
 <br>
 <br>
 

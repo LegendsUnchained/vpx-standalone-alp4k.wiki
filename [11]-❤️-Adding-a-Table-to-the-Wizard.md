@@ -490,12 +490,42 @@ Gotchas:
 - Please make sure when this field is updated, you also update both the table README and the main README!!
 ``` 
 
+```
+########################
+mainNotes
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Field for general table notes. Not specific to any one file (.vpx/.directb2s etc) but for the table itself.
+Displayed above all the download inputs on the wizard page, under the image/name/info.
+
+Example:
+------------
+mainNotes: "These are short notes..."
+
+- or - 
+
+mainNotes: >-
+  Note: There is a known issue regarding the 1-2-3
+  POW! gate motor, it fails to resest occasionally.
+  Only occurred once during hours of testing.
+
+Gotchas:
+------------
+- These notes fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below. 
+``` 
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-mainNotes:                   | [String]
 pupArchiveRoot:              | [String]
 pupChecksum:                 | [String]
 pupFileUrl:                  | [String]

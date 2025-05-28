@@ -640,13 +640,57 @@ Gotchas:
   If you do, check the "Line Length Issue" section below.
 ``` 
 
+```
+########################
+pupRequired
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Specifies if the puppack is mandatory, like Space Cadet or John Wick for example.
+
+Example:
+------------
+pupRequired: true
+
+``` 
+
+```
+########################
+pupVersion
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is mandatory for pup packs
+It is how we know what the puppack folder should be called, so that we can 
+update the name if they upload it with and altered name like 'puppack (1)' etc.
+So this needs to be the puppack folder name (likely same as rom), with no file extension like '.zip'.
+
+Example:
+------------
+pupVersion: "spacecadet"
+
+Gotchas:
+------------
+- It is very very common to see someone accidently put the file extension 
+  in this field (for example pupVersion: "spacecadet.zip")
+  This WILL NOT work, you need to remove all file extensions. otherwise it will be named 'spacecadet.zip.zip'
+``` 
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-pupRequired:                 | [Bool]
-pupVersion:                  | [String]
 romBundled:                  | [Bool]
 romChecksum:                 | [String]
 romUrlOverride:              | [String]

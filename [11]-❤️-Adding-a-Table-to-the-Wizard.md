@@ -337,11 +337,37 @@ vpxVPSId:                    | [String]
 
 We have YML validation that runs whenever you make a PR that contains an updated .yml file.
 
-### 1) Max line length from 80 to 120
-So now you should run into that issue less regardless.
+### _Line Length Issue_
 
-### 2) Disable the check for one line
+In the `.yamllint` we have `line-length: max: 120` set. So any lines over 120 characters will flag an issue.
+
+This can be updated in that file if 120 is too little, but there are a couple ways around the issue anyway:
+
+<br>
+
+_**Using the multi line syntax to break up long lines. Great for note fields.**_
+
+*Before:*
+```
+tableNotes: "this line is far too loooooooooooong!"
+```
+
+*After:*
+```
+tableNotes: >-
+  This line is
+  far too loooooooooooong!
+```
+
+Note: Make sure to indent the lines by 2 spaces. <br>
+Note: You don't need to use double-quotes here. If you do, they will be displayed.
+
+<br>
+
+_**Using a comment to disable the check. Great for URLs**_
+
 Adding this line above the line you want excluded from the check will stop it checking the length.
+
 ```
 # yamllint disable-line rule:line-length
 romUrlOverride: "https://super-long-url-here"

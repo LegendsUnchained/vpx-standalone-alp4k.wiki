@@ -368,16 +368,133 @@ Gotchas:
   If you do, check the "Line Length Issue" section below.
 ```    
 
+```
+########################
+coloredROMUrlOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is a URL override for the serum file. 
+If the c7z is in VPS there is no need for this field.
+Only use it when the c7z isn't on VPS yet, and make sure to request the c7z is added on the 'Visual Pinball Chat' discord, #vps channel
+
+Example:
+------------
+coloredROMUrlOverride: "https://vpuniverse.com/files/file/25567-truck-stop-bally-1988-dmd-65k-serum-v2-format/"
+
+Gotchas:
+------------
+- These URL fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+- If you set this field, then 'coloredROMVersionOverride' becomes mandatory
+```  
+
+```
+########################
+coloredROMVersionOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is mandatory when 'coloredROMUrlOverride' is used. 
+It is how we know what the ROM should be called, so that we can 
+update the name if they upload it with and altered name like 'romname (1)' etc.
+So this needs to be the romname, with no file extension like '.zip'.
+
+Example:
+------------
+coloredROMVersionOverride: "baywatch"
+
+Gotchas:
+------------
+- This has to match the rom name / romVersionOverride
+- It is very very common to see someone accidently put the file extension 
+  in this field (for example coloredROMVersionOverride: "baywatch.zip")
+  This WILL NOT work, you need to remove all file extensions. otherwise it will be named 'baywatch.zip.zip'
+```  
+
+```
+########################
+coloredROMVPSId
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+The VPS ID for the serum file.
+For more information, see the "Visual Pinball Spreadsheet (VPS)" section below
+
+Example:
+------------
+coloredROMVPSId: "2YD0f8I0Y2"
+
+Gotchas:
+------------
+- Same as the checksum, the only real problem seen here is accidently copying the ID from a different component!
+  So just double check you pasted the right value :)
+``` 
+
+```
+########################
+enabled
+########################
+
+Type: 
+------------
+Boolean
+
+Description: 
+------------
+We can use this field to disable/hide tables from appearing in the TM wizard.
+
+Example:
+------------
+enabled: false
+
+Gotchas:
+------------
+- By default tables will appear in the TM wizard, so you dont need to put 'enabled: true'
+``` 
+
+```
+########################
+fps
+########################
+
+Type: 
+------------
+int
+
+Description: 
+------------
+This is the FPS for the table. This will display in the TM wizard page.
+
+Example:
+------------
+fps: 60
+
+Gotchas:
+------------
+- Please make sure when this field is updated, you also update both the table README and the main README!!
+``` 
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-coloredROMUrlOverride:       | [String]
-coloredROMVersionOverride:   | [String]
-coloredROMVPSId:             | [String]
-enabled:                     | [Bool]
-fps:                         | [Int]
 mainNotes:                   | [String]
 pupArchiveRoot:              | [String]
 pupChecksum:                 | [String]

@@ -511,9 +511,9 @@ mainNotes: "These are short notes..."
 - or - 
 
 mainNotes: >-
-  Note: There is a known issue regarding the 1-2-3
-  POW! gate motor, it fails to resest occasionally.
-  Only occurred once during hours of testing.
+  Note: these are long notes that
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
 
 Gotchas:
 ------------

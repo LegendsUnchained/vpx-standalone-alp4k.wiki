@@ -293,13 +293,61 @@ Gotchas:
   So just double check you pasted the right value :)
 ```  
 
+```
+########################
+coloredROMBundled
+########################
+
+Type: 
+------------
+Boolean
+
+Description: 
+------------
+Set this field to 'true' if the serum .c7z file can be found in the same download as the .vpx file!
+This removes the download button from the serum, to simplify the process for the end user.
+
+Example:
+------------
+coloredROMBundled: false
+
+Gotchas:
+------------
+- The wizard will assume the file is in the vpx download.
+  You cannot currently tell the wizard that it's in a different place like the rom/puppack download etc.
+- If this field is set then 'coloredROMNotes' becomes mandatory. 
+  You need to explain where to find the .c7z file.
+```     
+  
+```
+########################
+coloredROMChecksum
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the MD5 checksum value for the .c7z file, taken from QuickHash.
+See more info below on this page at "QuickHash (Checksums / Hash / MD5)"
+
+Example:
+------------
+coloredROMChecksum: "8435FDA49C4DFC2D82B9B361E8AA1155"
+
+Gotchas:
+------------
+- I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
+  Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
+``` 
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-coloredROMBundled:           | [Bool]
-coloredROMChecksum:          | [String]
 coloredROMNotes:             | [String]
 coloredROMUrlOverride:       | [String]
 coloredROMVersionOverride:   | [String]

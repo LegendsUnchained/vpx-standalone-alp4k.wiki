@@ -47,6 +47,7 @@ applyFixes:                  | [Array]
 backglassAuthorsOverride:    | [Array]
 backglassBundled:            | [Bool]
 backglassChecksum:           | [String]
+backglassImageOverride       | [String]
 backglassNotes:              | [String]
 backglassUrlOverride:        | [String]
 backglassVPSId:              | [String]
@@ -191,6 +192,31 @@ Gotchas:
   Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
 ```    
   
+```
+########################
+backglassImageOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is a field used to fix broken images when using a 'backglass.png', as we wont have a backglassVpsId to get the image from.
+
+Example:
+------------
+backglassImageOverride: "https://virtualpinballspreadsheet.github.io/vps-db/img/b31KZ92B_b2s_1661263797943.webp"
+
+Gotchas:
+------------
+- These image urls are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+- Only needs to be used if your backglass image is broken or missing in the wizard.
+- The image URL *has* to be from VPS, using a VPU or google image url will not work due to CORS.
+```    
+
 ```
 ########################
 backglassNotes

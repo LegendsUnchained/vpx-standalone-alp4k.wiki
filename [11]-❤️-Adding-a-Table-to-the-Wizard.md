@@ -2,7 +2,8 @@
 - [Wizard Files (.yml)](#wizard-files-yml)  
    - [Every YML field](#every-yml-field)
    - [All YML Fields Explained](#all-yml-fields-explained)
-   - [YML PR Issues](#yml-pr-issues) <br><br>
+   - [YML PR Issues](#yml-pr-issues) 
+      - [Line Length Issue](#line-length-issue)<br><br>
 - [Related Information](#related-information)
    - [QuickHash (Checksums / Hash / MD5)](#quickhash-checksums--hash--md5)
    - [Visual Pinball Spreadsheet (VPS)](#visual-pinball-spreadsheet-vps)
@@ -343,6 +344,7 @@ In the `.yamllint` we have `line-length: max: 120` set. So any lines over 120 ch
 
 This can be updated in that file if 120 is too little, but there are a couple ways around the issue anyway:
 
+<br>
 <br>
 
 _**Using the multi line syntax to break up long lines. Great for note fields.**_

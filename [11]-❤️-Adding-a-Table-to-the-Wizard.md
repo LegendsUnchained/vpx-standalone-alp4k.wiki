@@ -203,7 +203,8 @@ String
 
 Description: 
 ------------
-This is a field used to fix broken images when using a 'backglass.png', as we wont have a backglassVpsId to get the image from.
+This is a field used to fix broken images when using a 'backglass.png', 
+as we wont have a backglassVpsId to get the image from.
 
 Example:
 ------------

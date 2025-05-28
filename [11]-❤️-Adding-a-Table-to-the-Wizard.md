@@ -69,6 +69,7 @@ pupRequired:                 | [Bool]
 pupVersion:                  | [String]
 romBundled:                  | [Bool]
 romChecksum:                 | [String]
+romNotes:                    | [String]
 romUrlOverride:              | [String]
 romVersionOverride:          | [String]
 romVPSId:                    | [String]
@@ -249,6 +250,7 @@ Gotchas:
 ------------
 - These notes fields are the common ones to run into 'line-length' validation issues.
   If you do, check the "Line Length Issue" section below.
+- If 'backglassBundled' is true, then this field is mandatory. 
 ```    
   
 ```
@@ -380,6 +382,7 @@ Gotchas:
 ------------
 - These notes fields are the common ones to run into 'line-length' validation issues.
   If you do, check the "Line Length Issue" section below.
+- If 'coloredROMBundled' is true, then this field is mandatory. 
 ```    
 
 ```
@@ -686,13 +689,95 @@ Gotchas:
   This WILL NOT work, you need to remove all file extensions. otherwise it will be named 'spacecadet.zip.zip'
 ``` 
 
+```
+########################
+romBundled
+########################
+
+Type: 
+------------
+Boolean
+
+Description: 
+------------
+Set this field to 'true' if the rom zip file can be found in the same download as the .vpx file!
+This removes the download button from the rom, to simplify the process for the end user.
+
+Example:
+------------
+romBundled: false
+
+Gotchas:
+------------
+- The wizard will assume the file is in the vpx download.
+  You cannot currently tell the wizard that it's in a different place like the b2s/puppack download etc.
+- If this field is set then 'romNotes' becomes mandatory. 
+  You need to explain where to find the .zip file.
+```  
+
+```
+########################
+romChecksum
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the MD5 checksum value for the .zip file, taken from QuickHash.
+See more info below on this page at "QuickHash (Checksums / Hash / MD5)"
+
+Example:
+------------
+romChecksum: "8435FDA49C4DFC2D82B9B361E8AA1155"
+
+Gotchas:
+------------
+- I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
+  Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
+``` 
+
+```
+########################
+romNotes
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Notes for the rom field, displayed next to the download button. 
+Put useful information here, or even just the file name to make things clear.
+I recommend always setting it if you have a .zip file on the table.
+
+Example:
+------------
+romNotes: "These are short notes..."
+
+- or - 
+
+romNotes: >-
+  Note: these are long notes that
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
+
+Gotchas:
+------------
+- These notes fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+- If 'romBundled' is true, then this field is mandatory. 
+```    
+
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-romBundled:                  | [Bool]
-romChecksum:                 | [String]
 romUrlOverride:              | [String]
 romVersionOverride:          | [String]
 romVPSId:                    | [String]

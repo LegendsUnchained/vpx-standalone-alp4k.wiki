@@ -521,15 +521,109 @@ Gotchas:
   If you do, check the "Line Length Issue" section below. 
 ``` 
 
+```
+########################
+pupArchiveRoot
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is a field used by the wizard to navigate through a zip to the location of the important pup folder.
+Used if the author puts the pup files deeper into the zip then just the root.
+
+Example:
+------------
+pupArchiveRoot: "TableMedia/PupFiles/"
+
+Gotchas:
+------------
+- THE TABLE MANAGER IS NOT SET UP TO USE THIS FIELD ATM!
+``` 
+
+```
+########################
+pupChecksum
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the MD5 checksum value for the .zip/.rar file of the puppack media, taken from QuickHash.
+See more info below on this page at "QuickHash (Checksums / Hash / MD5)"
+
+Example:
+------------
+pupChecksum: "8435FDA49C4DFC2D82B9B361E8AA1155"
+
+Gotchas:
+------------
+- I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
+  Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
+- Do the checksum on the unaltered zip/rar file you get from the puppack download
+``` 
+
+```
+########################
+pupFileUrl
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the download URL for the puppack zip/rar. 
+Currently this is the only way to link a puppack, as there is no pupFileVpsId field.
+
+Example:
+------------
+pupFileUrl: "https://mega.nz/file/yZAEAawT#XlXXV5F_vwgCNGuQNfGKgbWjPha5C8CJP48QpfVcMiY"
+
+Gotchas:
+------------
+- These URL fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+- The download urls are usually in the .vpx table description, so you can use the direct link from there here.
+``` 
+
+```
+########################
+pupNotes
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Notes for the puppack field, displayed next to the download button. 
+Put useful information here, or even just the file name to make things clear.
+I recommend always setting it if you have a puppack download.
+
+Example:
+------------
+pupNotes: "Download version 1.2"
+
+Gotchas:
+------------
+- These notes fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+``` 
+
 <br>
 
 > Note From Osie: To be continued...
 
 <!--
-pupArchiveRoot:              | [String]
-pupChecksum:                 | [String]
-pupFileUrl:                  | [String]
-pupNotes:                    | [String]
 pupRequired:                 | [Bool]
 pupVersion:                  | [String]
 romBundled:                  | [Bool]

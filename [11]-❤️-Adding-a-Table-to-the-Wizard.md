@@ -86,6 +86,7 @@ vpxVPSId:                    | [String]
 
 Below is each yml field explained, with an example, and any 'gotchas' that you need to know to use successfully!
 
+<br>
 
 ```
 ########################

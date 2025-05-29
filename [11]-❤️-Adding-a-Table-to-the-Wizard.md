@@ -899,8 +899,8 @@ tableNotes: >-
   far too loooooooooooong!
 ```
 
-Note: Make sure to indent the lines by 2 spaces. <br>
-Note: You don't need to use double-quotes here. If you do, they will be displayed.
+> 1) Make sure to indent the lines by 2 spaces. <br>
+> 2) You don't need to use double-quotes here. If you do, they will be displayed.
 
 <br>
 <br>

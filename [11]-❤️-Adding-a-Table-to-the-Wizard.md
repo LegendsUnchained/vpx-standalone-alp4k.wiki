@@ -849,21 +849,191 @@ Gotchas:
   So just double check you pasted the right value :)
 ``` 
 
+```
+########################
+tableNameOverride
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is an override for the table name. 
+Try not to use this one, its only if there are big mistakes i.e. the name is wrong / misleading.
+
+Example:
+------------
+tableNameOverride: "James Bond"
+
+``` 
+
+```
+########################
+tableNotes
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Notes for the .vpx field, displayed next to the download button. 
+Put useful information here, or even just the file name to make things clear.
+I recommend always setting this.
+
+Example:
+------------
+tableNotes: "These are short notes..."
+
+- or - 
+
+tableNotes: >-
+  Note: these are long notes that
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
+
+Gotchas:
+------------
+- These notes fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+``` 
+
+```
+########################
+tableVPSId
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+The VPS ID for the overall table itself in VPS.
+So this will be right at the top of the page once you've found the table in VPS.
+For more information, see the "Visual Pinball Spreadsheet (VPS)" section below
+
+Example:
+------------
+tableVPSId: "2YD0f8I0Y2"
+
+Gotchas:
+------------
+- Same as the checksum, the only real problem seen here is accidently copying the ID from a different component!
+  So just double check you pasted the right value :)
+``` 
+
+```
+########################
+tagline
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the fun quote or message we put on every table! 
+For example "Baywatch will be right back..." for Baywatch.
+
+Example:
+------------
+tagline: "This is a short tagline"
+
+- or - 
+
+tagline: >-
+  This tagline is much much longer and
+  would go over the 120 character limit!
+  Used the yml multi line, dont forget the 2 space indent!
+
+Gotchas:
+------------
+- These string fields are the common ones to run into 'line-length' validation issues.
+  If you do, check the "Line Length Issue" section below.
+``` 
+
+```
+########################
+testers 
+########################
+
+Type: 
+------------
+Array
+
+Description: 
+------------
+The list of beta users who tested the table, and also who got it onto the wizard. 
+This includes the original testers who submitted the table to the repo.
+
+Example:
+------------
+testers: 
+  - "CoffeeAtJoes"
+  - "OminousOsie"
+
+Gotchas:
+------------
+- Like all arrays, make sure that each item in the list has 2 spaces at the start: '  - "CoffeeAtJoes"'
+- Make sure to include the original tester who submitted the table! We don't leave anyone out.
+  If they didn't write their name in the README then you can find it in the git history for the file.
+``` 
+
+```
+########################
+vpxChecksum
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+This is the MD5 checksum value for the .vpx file, taken from QuickHash.
+See more info below on this page at "QuickHash (Checksums / Hash / MD5)"
+
+Example:
+------------
+vpxChecksum: "8435FDA49C4DFC2D82B9B361E8AA1155"
+
+Gotchas:
+------------
+- I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
+  Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
+``` 
+
+```
+########################
+vpxVPSId
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+The VPS ID for the .vpx file.
+For more information, see the "Visual Pinball Spreadsheet (VPS)" section below
+
+Example:
+------------
+vpxVPSId: "2YD0f8I0Y2"
+
+Gotchas:
+------------
+- Same as the checksum, the only real problem seen here is accidently copying the ID from a different component!
+  So just double check you pasted the right value :)
+``` 
+
+
 <br>
-
-> Note From Osie: To be continued...
-
-<!--
-tableNameOverride:           | [String]
-tableNotes:                  | [String]
-tableVPSId:                  | [String]
-tagline:                     | [String]
-testers:                     | [Array]
-vpxChecksum:                 | [String]
-vpxVPSId:                    | [String]
-
--->
-
 <br>
 <br>
 <br>

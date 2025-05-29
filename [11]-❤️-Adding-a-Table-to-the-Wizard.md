@@ -1,7 +1,6 @@
 **Table of Contents**
 - [Wizard Files (.yml)](#wizard-files-yml)  
-   - [Every YML field](#every-yml-field)
-   - [All YML Fields Explained](#all-yml-fields-explained)
+   - [All YML Fields - In Detail](#all-yml-fields---in-detail)
    - [YML PR Issues](#yml-pr-issues) 
       - [Line Length Issue](#line-length-issue)<br><br>
 - [Related Information](#related-information)
@@ -37,7 +36,7 @@ In the `vpx-table` folder on your local repo cloned files, add a `table.yml` fil
 
 ![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
 
-## _Every YML field_ 
+## _All YML Fields - In Detail_ 
 
 Here is an example of every field possible: <br>
 <sub>(as of 27 May 2025)</sub><br><br>
@@ -85,14 +84,9 @@ vpxVPSId:                    | [String]
 <br>
 <br>
 
+Below is each yml field explained, with an example, and any 'gotchas' that you need to know to use successfully!
 
-![bg2](https://github.com/user-attachments/assets/2b97f01b-3c1f-43af-8ad5-2f87b5b99dba)
-
-## _All YML Fields Explained_
-
-Below is an explanation, and example, of each YML field
-
-
+<br>
 
 ```
 ########################
@@ -1069,8 +1063,8 @@ tableNotes: >-
   far too loooooooooooong!
 ```
 
-Note: Make sure to indent the lines by 2 spaces. <br>
-Note: You don't need to use double-quotes here. If you do, they will be displayed.
+> 1) Make sure to indent the lines by 2 spaces. <br>
+> 2) You don't need to use double-quotes here. If you do, they will be displayed.
 
 <br>
 <br>

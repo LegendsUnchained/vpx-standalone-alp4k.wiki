@@ -551,7 +551,7 @@ Description:
 Default: zip
 Available values: zip | rar | 7z
 
-You can use this to specify if the puppack archive is a different format then zip
+You can use this to specify if the puppack archive is a different format than zip
 
 
 Example:

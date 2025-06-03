@@ -60,6 +60,7 @@ coloredROMVPSId:             | [String]
 enabled:                     | [Bool]
 fps:                         | [Int]
 mainNotes:                   | [String]
+pupArchiveFormat:            | [String]
 pupArchiveRoot:              | [String]
 pupChecksum:                 | [String]
 pupFileUrl:                  | [String]
@@ -530,6 +531,29 @@ Gotchas:
 ------------
 - These notes fields are the common ones to run into 'line-length' validation issues.
   If you do, check the "Line Length Issue" section below. 
+``` 
+
+```
+########################
+pupArchiveFormat
+########################
+
+Type: 
+------------
+String
+
+Description: 
+------------
+Default: zip
+Available values: zip | rar | 7z
+
+You can use this to specify if the puppack archive is a different format then zip
+
+
+Example:
+------------
+pupArchiveFormat: "rar"
+
 ``` 
 
 ```

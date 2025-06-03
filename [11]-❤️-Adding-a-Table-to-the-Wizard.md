@@ -475,6 +475,10 @@ Example:
 ------------
 enabled: false
 
+Note - Its good to add a note too:
+
+enabled: false # Osie: Disabled till new bundle is released
+
 Gotchas:
 ------------
 - By default tables will appear in the TM wizard, so you dont need to put 'enabled: true'

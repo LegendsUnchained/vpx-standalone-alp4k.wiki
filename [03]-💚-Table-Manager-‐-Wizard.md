@@ -292,9 +292,10 @@ You can see a full list of tables available in the wizard on our repo README!
 
 ## _What were the recently added / updated tables?_
 
-All the beta testers will be notified via the Discord server when new tables are added, so be sure to keep an eye out!
+All the beta testers will be notified via the Discord server when new tables are added, the announcements will be in the `#📢 [announcements]` in the `VPXS GL` channel group.
 
-If you want the list, you can find it on the repo's releases page!
+
+You can also find the list on the repo's releases page!
 
 [Full Wizard Releases](https://github.com/LegendsUnchained/vpx-standalone-alp4k/releases)
 

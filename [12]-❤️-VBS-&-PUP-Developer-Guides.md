@@ -129,7 +129,7 @@ WScript.Shell or WshShell are Windows-only functions that allow writing to the f
 
 In the specific case of Taito do Brasil tables, there is a function in all of the VBS for those tables that gets around an issue involving NVRAM persistence. In plain English, if you quit out of a Taito do Brasil table mid-game, the state of the game persists when you reload the table. The functions unfortunately are tied to resetting the table lamps at the end of game, causing each additional game to not function properly. 
 
-Look for the following lines in these tables:
+To correct this, look for the following lines in these tables:
 
 Under `Sub table1_Init` delete or comment out(put a straight single quote at the beginning of a line `'`):  
 `NVramPatchLoad`  

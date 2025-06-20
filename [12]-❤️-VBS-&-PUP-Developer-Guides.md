@@ -5,7 +5,8 @@
    - [Basics](#basics)  
       - [How to find error messages](#how-to-find-error-messages)
       - [Line 1 Error Message](#line-1-error-message)
-      - [Variables declared after usage](#variables-declared-after-usage) <br><br>
+      - [Variables declared after usage](#variables-declared-after-usage) 
+      - [WScript related errors](#wscript-related-errors)<br><br>
 - [Pup Pack Developer Guide](#pup-pack-developer-guide)
    - [Missing features and bugs](#missing-features-and-bugs)  
       - [General](#general)  
@@ -117,6 +118,136 @@ VPXS however is more picky, you need to declare the variables ***before*** you u
 
 For more information: [master/standalone/docs/vbscript.md - declaration-and-definition-issues](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md#declaration-and-definition-issues)
 
+<br>
+<br>
+<br>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+### _WScript related errors_
+WScript.Shell or WshShell are Windows-only functions that allow writing to the filesystem, reading the Windows Registry, and so on. These features will never be implemented in VPXS and must be commented out of Table VBS files.
+
+In the specific case of Taito do Brasil tables, there is a function in all of the VBS for those tables that gets around an issue involving NVRAM persistence. In plain English, if you quit out of a Taito do Brasil table mid-game, the state of the game persists when you reload the table. The functions unfortunately are tied to resetting the table lamps at the end of game, causing each additional game to not function properly. 
+
+Look for the following lines in these tables:
+
+Under `Sub table1_Init` delete or comment out(put a straight single quote at the beginning of a line `'`):  
+`NVramPatchLoad`  
+and  
+`Sub table1_exit:NVramPatchExit:Controller.stop:End Sub`  
+
+Replace the `Sub table1_exit` line with:
+
+`Sub table1_exit:Controller.stop:End Sub`
+
+Under `Sub LampTimer_Timer()` delete or comment out:  
+`NVramPatchKeyCheck`
+
+
+Comment or remove this entire block:
+```
+' =============================================================================================================
+'                 NVram patch for Taito do Brasil tables by Pmax65
+'
+' NVramPatchExit	' Must be placed before the Controler.Stop statement into the Table1_Exit Sub
+' NVramPatchLoad	' Must be placed before the VPinMAME controller initialization
+' NVramPatchKeyCheck' Must be placed in the lamptimer timer
+' =============================================================================================================
+
+Const GameOverLampID = 149 ' set this constant to the ID number of the game-over lamp
+
+Dim NVramPatchCoinCnt
+
+Function GetNVramPath()
+    Dim WshShell
+    Set WshShell = CreateObject("WScript.Shell")
+    GetNVramPath = WshShell.RegRead("HKCU\Software\Freeware\Visual PinMame\globals\nvram_directory")
+End function
+
+Function FileExists(FileName)
+    DIM FSO
+    FileExists = False
+    Set FSO = CreateObject("Scripting.FileSystemObject")
+    FileExists = FSO.FileExists(FileName)
+    Set FSO = Nothing
+End Function
+
+Sub Kill(FileName)
+    Dim ObjFile, FSO
+    On Error Resume Next
+    Set FSO = CreateObject("Scripting.FileSystemObject")
+    Set ObjFile = FSO.GetFile(FileName)
+    ObjFile.Delete
+    On Error Goto 0
+    Set FSO = Nothing
+End Sub
+
+Sub Copy(SourceFileName, DestFileName)
+    Dim FSO
+    On Error Resume Next
+    Set FSO = CreateObject("Scripting.FileSystemObject")
+    FSO.CopyFile SourceFileName, DestFileName, True
+    On Error Goto 0
+    Set FSO = Nothing
+End Sub
+
+Sub NVramPatchLoad
+    NVramPatchCoinCnt = 0
+    If FileExists(GetNVramPath + "\" + cGameName + ".nvb")Then
+        Copy GetNVramPath + "\" + cGameName + ".nvb", GetNVramPath + "\" + cGameName + ".nv"
+    Else
+        Copy GetNVramPath + "\" + cGameName + ".nv", GetNVramPath + "\" + cGameName + ".nvb"
+    End If
+End Sub
+
+Sub NVramPatchExit
+    If LampState(GameOverLampID)Then
+        Kill GetNVramPath + "\" + cGameName + ".nvb"
+        Do
+            LampTimer_Timer          ' This loop is needed to avoid the NVram reset (losing the hi-score and credits)
+        Loop Until LampState(20) = 1 ' when the game is over but the match procedure isn't still ended
+    End If
+End Sub
+
+' =============================================================================================================
+' To completely erase the NVram file keep the Start Game button pushed while inserting
+' two coins into the first coin slit (this resets the high scores too)
+' =============================================================================================================
+
+Sub NVramPatchKeyCheck
+    If Controller.Switch(swStartButton)then
+        If Controller.Switch(swCoin1)then
+            If NVramPatchCoinCnt = 2 Then
+                Controller.Stop
+                Kill GetNVramPath + "\" + cGameName + ".nv"
+                Kill GetNVramPath + "\" + cGameName + ".nvb"
+                QuitPlayer 2
+            Else
+                NVramPatchCoinCnt = 1
+            End If
+        Else
+            If NVramPatchCoinCnt = 1 Then
+                NVramPatchCoinCnt = 2
+            End If
+        End If
+    Else
+        NVramPatchCoinCnt = 0
+    End If
+End Sub
+```
+
+Replace it with(paying attention to the GameOverLampID value at the top of the above code block):
+```
+Const GameOverLampID = 149 ' set this constant to the ID number of the game-over lamp
+
+Sub LampReset
+    If LampState(GameOverLampID)Then
+        Do
+            LampTimer_Timer          ' This loop is needed to avoid the NVram reset (losing the hi-score and credits)
+        Loop Until LampState(20) = 1 ' when the game is over but the match procedure isn't still ended
+    End If
+End Sub
+```
 
 <br>
 <br>

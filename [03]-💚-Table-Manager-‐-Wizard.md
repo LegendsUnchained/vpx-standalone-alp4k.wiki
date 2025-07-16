@@ -59,7 +59,7 @@ The tables added via the wizard will:
 
 The Wizard can be found in the Table Manager. 
 
-If you need help getting onto the Table Manager, then review this wiki page: [USB Setup - TM](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-Set-up-your-USB-Drive#table-manager).
+If you need help getting onto the Table Manager, then review this wiki page: [2 Getting Started - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-%F0%9F%92%9A-Getting-Started#table-manager).
 
 Once in the TM, select the `Add Table` button on the left hand side nav bar:
 

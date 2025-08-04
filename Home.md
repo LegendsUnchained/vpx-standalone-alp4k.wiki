@@ -9,7 +9,7 @@
 ## _Let's start with some basics!_
 
 - 💬 The project primarily lives on Discord. Join in the conversation there! <br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mox's Game Room Server](https://discord.com/invite/moxsgameroom) 
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mox's Game Room Server](https://discord.com/invite/moxs) 
 
 - ℹ️ For more information on the project as a whole, check out this page: <br>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VPXS 4KP Project](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B00%5D-%F0%9F%92%9A-VPXS-4KP-Project)

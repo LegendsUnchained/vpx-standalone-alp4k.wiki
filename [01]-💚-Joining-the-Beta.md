@@ -68,7 +68,7 @@
 
 <br>
 
-The beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxsgameroom) discord server.
+The beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxs) discord server.
 
 <br>
 

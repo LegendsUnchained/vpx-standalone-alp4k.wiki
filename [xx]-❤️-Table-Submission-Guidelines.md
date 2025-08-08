@@ -1,4 +1,4 @@
-# Wizard table submission guidelines
+# Table submission guidelines
 
 ## Required:
 ### Must look good
@@ -13,6 +13,10 @@
 We understand that there will be some blurriness and pixelation because we have to scale the tables down for them to be playable on this hardware.
 * MaxTexDimension no lower than 2048.
 * AAFactor no lower than .9. We will accept +- .05 depending on the case.
+
+
+***
+
 	 
 ### Must play well
 
@@ -27,8 +31,14 @@ Preferably there should be none at all but some tables do have stutter in some s
 **No teleporting balls**
 
 See the above section. This indicates either incorrect settings or the hardware simply can't handle the table.
+
+
+***
+
 	
 **Must be able to be installed through the wizard**
+
+This includes having a properly formatted table.yml, a properly made launcher image (launcher.png), and a DMD image if needed (DMD.png). Art guidelines are here: [[10] ❤️ Repo Artwork Guidelines](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B10%5D-%E2%9D%A4%EF%B8%8F-Repo-Artwork-Guidelines). We can assist with the art, you just need to ask in the Discord.
 
 If a table needs more than one rom, Music, etc it cannot be used for wizard submission at this time.
 	

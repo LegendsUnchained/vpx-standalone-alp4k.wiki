@@ -7,7 +7,7 @@
 	 - We prefer Window view(Mode 2) but Legacy(0) or Camera(1) are acceptable if the POV is good. 
 	 - LoadedWeapon POVs are very nice to use, and we do not restrict their use as long as they are sourced from VPUniverse. Rotation needs to be set at 180 if you use these, and vertical distance may need to be adjusted.
 	 
-**All tables should not look overly blurry or pixelated: **
+**All tables should not look overly blurry or pixelated:**
 	 - We understand that there will be some blurriness and pixelation because we have to scale the tables down for them to be playable on this hardware.
 	 - MaxTexDimension no lower than 2048.
 	 - AAFactor no lower than .9. We will accept +- .05 depending on the case.

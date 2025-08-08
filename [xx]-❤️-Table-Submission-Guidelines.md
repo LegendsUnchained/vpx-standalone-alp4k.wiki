@@ -1,6 +1,7 @@
 # Table submission guidelines
 
-## Required:
+## Required
+
 ### Must look good
 
 **Tables must have a proper POV set**
@@ -11,6 +12,7 @@
 **Tables must not look overly blurry or pixelated:**
 
 We understand that there will be some blurriness and pixelation because we have to scale the tables down for them to be playable on this hardware.
+
 * MaxTexDimension no lower than 2048.
 * AAFactor no lower than .9. We will accept +- .05 depending on the case.
 
@@ -35,6 +37,7 @@ See the above section. This indicates either incorrect settings or the hardware 
 
 ***
 
+### Other
 	
 **Must be able to be installed through the wizard**
 
@@ -53,7 +56,7 @@ We added support for dif files to modify tables that would either not run on the
 
 If you make changes to a VBS file, add comments on where you made the changes. Add your name and short description on changes in a comment at the top of the file. Be descriptive in the Github commits on what changes you made. This helps us track what's changed for approving commits and updating tables later.
 
-## Preferred:
+## Preferred
 
 **Sidewalls**
 
@@ -71,7 +74,7 @@ Same as Siderails. The option to turn this off is usually embedded with the Side
 
 Normally saved in the nvram file with the table, should be set either in the in-game rom menu(use 7 or 0 on a keyboard, 9 for coin door), in F6 menu on a PC, or sometimes in the table VBS.
 
-## Optional:
+## Optional
 
 **VBS improvements**
 

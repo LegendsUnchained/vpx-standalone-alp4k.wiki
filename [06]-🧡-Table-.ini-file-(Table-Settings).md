@@ -270,7 +270,7 @@ JoyExitGameKey =
 
 # Make Table DMD Fullscreen
 
-You can edit the size of the DMD screen by using the `FlexDMDWindowWidth` and `FlexDMDWindowHeight` settings.
+You can edit the size of the DMD screen by using the `...WindowWidth` and `...WindowHeight` settings.
 
 If you want the DMD to be fullscreen, set the width to `1920` and the height to `1200`. Just a warning though, it will stretch the image.
 
@@ -278,6 +278,8 @@ If you want the DMD to be fullscreen, set the width to `1920` and the height to 
 [Standalone]
 FlexDMDWindowWidth = 1920
 FlexDMDWindowHeight = 1200
+PinMAMEWindowWidth = 1920
+PinMAMEWindowHeight = 1200
 ```
 
 <br>

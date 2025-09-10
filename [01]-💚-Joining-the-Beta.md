@@ -90,7 +90,7 @@ Currently, the only only way to gain access to the beta is through server partic
    - When you have gained enough XP, you level up
    - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta!
    - To gain access, simply type `/vpx-invite` while in the `#general-vpx-chat` channel
-   - Your server level can be found on [lurkr.gg/mox](https://lurkr.gg/levels/mox) (search page for your name, you might be on page 2/3)
+   - Your server level can be found on [lurkr.gg](https://lurkr.gg/levels/mox) (search page for your name, you might be on page 2/3)
 
 <!-- 2) #### Event / One-Off Code Drops
    - This method is rarer, codes can be dropped during events, or through the occasional random one off drops 

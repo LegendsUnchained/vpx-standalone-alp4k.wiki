@@ -86,7 +86,7 @@ Currently, the only only way to gain access to the beta is through server partic
 ### _Participation Reward_
    - Automatic access is given to those server members who reach the 'Apprentice' server participation role.
    - You gain server XP by chatting
-   - All you have to do is chat in any channel in the [Mox's Game Room](https://discord.com/invite/moxs) discord server, and every message will gain you some XP!
+   - All you have to do is chat in any channel in the [Mox's Game Room](https://discord.com/invite/moxs) discord server, and messages will gain you some XP! (`#counting` channel does not count for XP)
    - When you have gained enough XP, you level up
    - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta!
    - To gain access, simply type `/vpx-invite` while in the `#general-vpx-chat` channel

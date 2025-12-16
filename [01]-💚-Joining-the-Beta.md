@@ -94,7 +94,9 @@ Currently, the only only way to gain access to the beta is through server partic
 
    - First you need to join our discord server. Here is the link: [Mox's Game Room](https://discord.com/invite/moxs)
 
-   - Once in the server, all you have to do is chat in any channel, and messages will gain you some XP! (`#counting` channel does not count for XP)
+   - Once in the server, ensure you read through all the server and VPXS beta rules, and verify your account.
+
+   - Once verified, all you have to do is chat in any channel! Messaging will gain you some XP! (`#counting` channel does not count for XP)
 
    - When you have gained enough XP, you level up!
 

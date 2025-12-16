@@ -97,7 +97,7 @@ Currently, the only only way to gain access to the beta is through server partic
    - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta!
    - Your server level can be found on [lurkr.gg](https://lurkr.gg/levels/mox) (search page for your discord username, you might be on page 2/3)
    - To gain access, simply type `/vpx-invite` while in the `#general-vpx-chat` channel
-   - Please note, there is inactive timers. Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
+   - Please note, there are inactivity timers in the beta. Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
 
 <!-- 2) #### Event / One-Off Code Drops
    - This method is rarer, codes can be dropped during events, or through the occasional random one off drops 

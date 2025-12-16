@@ -3,7 +3,7 @@
 
 ![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
 
-## _Community Ratings_
+## _Community VPXS Table Ratings_
 
 
 | Table | Rating (X/10) | Number of Votes

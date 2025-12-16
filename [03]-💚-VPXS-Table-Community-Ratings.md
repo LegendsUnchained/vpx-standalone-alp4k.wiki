@@ -21,39 +21,39 @@
 | [Ali (JP's, Stern 1980)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-alijp) | 8.5 | 3 votes
 | [Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-baywatch) | 8.5 | 8 votes
 | [Who Dunnit (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-whodunnit) | 8.5 | 4 votes
-| Austin Powers | 8.5 | 7 votes
-| Gilligans Island | 8.5 | 4 votes
+| [Austin Powers (Stern 2001)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-austinpowers) | 8.5 | 7 votes
+| [Gilligan's Island (Bally 1991)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-gilligansisland) | 8.5 | 4 votes
 | No Fear | 8 | 5 votes
-| Avangers | 8 | 2 votes
-| Big Buck Hunter Pro | 8 | 1 vote
-| Black Knight | 8 | 1 vote
-| ID4 | 7.5 | 6 votes
-| Big Trouble | 7.5 | 5 votes
-| Fish Tales | 7.5 | 7 votes
-| Bram Stokers Dracula | 7.5 | 3 votes
+| [Avengers, JP's The (Stern 2012)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-avengersclassic) | 8 | 2 votes
+| [Big Buck Hunter Pro (Stern 2010)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bigbuckhunter) | 8 | 1 vote
+| [Black Knight (Williams 1980)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-blackknight) | 8 | 1 vote
+| [Independence Day (Sega 1996)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-id4) | 7.5 | 6 votes
+| [Big Trouble in Little China (Original 2022)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-big_trouble) | 7.5 | 5 votes
+| [Fish Tales (Williams 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-fishtales) | 7.5 | 7 votes
+| [Bram Stoker's Dracula (Williams 1993)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bsdracula) | 7.5 | 3 votes
 | Ripleys | 7 | 9 votes
-| King Kong | 7 | 4 votes
-| Big Bang Bar | 7 | 8 votes
-| 24 | 7 | 1 vote
-| Rocky And Bullwinkle | 7 | 1 vote
-| Batman (DE) | 7 | 2 votes
-| Batman Forever  | 7 | 1 vote
-| Black Knight 2000 | 7 | 1 vote
-| Als Garage Band | 7 | 3 votes
+| [King Kong (Data East 1990)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-kingkong) | 7 | 4 votes
+| [Big Bang Bar (Capcom 1996)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bigbangbar) | 7 | 8 votes
+| [24 (Stern 2009)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-24) | 7 | 1 vote
+| [Adventures of Rocky and Bullwinkle and Friends (Data East - 1993)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-aorab) | 7 | 1 vote
+| [Batman (Data East 1991)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-batman) | 7 | 2 votes
+| [Batman Forever (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-batmanforever) | 7 | 1 vote
+| [Black Knight 2000 (Williams 1989)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-blackknight2000) | 7 | 1 vote
+| [Al's Garage Band Goes on a World Tour (Gottlieb 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-alsgarageband) | 7 | 3 votes
 | Medieval Madness | 6.5 | 4 votes
 | Whoa Nellie | 6.5 | 6 votes
-| Addams Family | 6.5 | 3 votes
-| Batman 66 | 6.5 | 3 votes
-| Drakor | 6 | 6 votes
-| Tron Legacy | 6 | 3 votes
-| Deadpool | 6 | 3 votes
-| Back to the Future | 6 | 1 vote
-| Bob Cuspe | 6 | 2 votes
-| Bugs Bunny Birthday Ball | 6 | 1 vote
-| Slimer Ghostbusters | 5.5 | 8 votes
-| Friday the 13th | 5 | 6 votes
-| 2001 - A Space Odyssey | 5 | 1 vote
-| Asteroid Annie | 4.5 | 5 votes
-| El Dorado | 4 | 5 votes
-| John Carpenters Christine | 4 | 7 votes
-| Aaron Spelling | 3 | 1 vote
+| [Addams Family, The (Bally 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-taf) | 6.5 | 3 votes
+| [Batman '66 (Original 2018)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-batman66flash) | 6.5 | 3 votes
+| [Drakor (Taito do Brasil 1979)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-drakor) | 6 | 6 votes
+| [Disney TRON Legacy Limited Edition (Stern 2011)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-tronlegacy) | 6 | 3 votes
+| [Deadpool, JP's (Original 2021)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-deadpool) | 6 | 3 votes
+| [Back to the Future: The Pinball (Data East 1990)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bttf) | 6 | 1 vote
+| [Bob Cuspe (Original 2025)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bobcuspe) | 6 | 2 votes
+| [Bugs Bunny's Birthday Ball (Bally 1990)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bugs) | 6 | 1 vote
+| [Ghostbusters Slimer, JP's (Original 2017)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-slimerjp) | 5.5 | 8 votes
+| [Friday the 13th, JP's (Original 2021)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-fridaythe13th) | 5 | 6 votes
+| [2001 - A Space Odyssey (Original 2025)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-2001) | 5 | 1 vote
+| [Asteroid Annie and the Aliens (Gottlieb 1980)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-astannie) | 4.5 | 5 votes
+| [El Dorado City of Gold (Gottlieb 1984)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-eldorado84) | 4 | 5 votes
+| [John Carpenter's Christine (Original 2019)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-christine) | 4 | 7 votes
+| [Aaron Spelling (Data East 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-aaronspelling) | 3 | 1 vote

@@ -96,11 +96,11 @@ Currently, the only only way to gain access to the beta is through server partic
 
    - Once in the server, ensure you read through all the server and VPXS beta rules, and verify your account.
 
-   - Once verified, all you have to do is chat in any channel! <br> Messaging will gain you some XP! (`#counting` channel does not count for XP)
+   - Once verified, all you have to do is chat in any channel! <br> Messaging will grant you some XP. (`#counting` channel does not count for XP)
 
    - When you have gained enough XP, you level up!
 
-   - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta!
+   - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta
 
    - Your server level can be found on [lurkr.gg](https://lurkr.gg/levels/mox) (search page for your discord username, you might be on page 2/3)
 

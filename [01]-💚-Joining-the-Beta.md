@@ -68,9 +68,11 @@
 
 <br>
 
- <br>
 
 > ***⚠️ Please note, currently the HDP is not supported.*** <br>
+
+ <br>
+ <br>
 
 The beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxs) discord server.
 

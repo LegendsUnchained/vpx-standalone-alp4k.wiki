@@ -23,7 +23,7 @@
 | [Who Dunnit (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-whodunnit) | 8.5 | 4 votes
 | [Austin Powers (Stern 2001)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-austinpowers) | 8.5 | 7 votes
 | [Gilligan's Island (Bally 1991)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-gilligansisland) | 8.5 | 4 votes
-| No Fear | 8 | 5 votes
+| [No Fear - Dangerous Sports (Williams 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-nofear) | 8 | 5 votes
 | [Avengers, JP's The (Stern 2012)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-avengersclassic) | 8 | 2 votes
 | [Big Buck Hunter Pro (Stern 2010)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bigbuckhunter) | 8 | 1 vote
 | [Black Knight (Williams 1980)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-blackknight) | 8 | 1 vote
@@ -31,7 +31,7 @@
 | [Big Trouble in Little China (Original 2022)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-big_trouble) | 7.5 | 5 votes
 | [Fish Tales (Williams 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-fishtales) | 7.5 | 7 votes
 | [Bram Stoker's Dracula (Williams 1993)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bsdracula) | 7.5 | 3 votes
-| Ripleys | 7 | 9 votes
+| [Ripley's Believe it or Not! (Stern 2004)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-ripleys) | 7 | 9 votes
 | [King Kong (Data East 1990)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-kingkong) | 7 | 4 votes
 | [Big Bang Bar (Capcom 1996)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-bigbangbar) | 7 | 8 votes
 | [24 (Stern 2009)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-24) | 7 | 1 vote
@@ -40,8 +40,8 @@
 | [Batman Forever (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-batmanforever) | 7 | 1 vote
 | [Black Knight 2000 (Williams 1989)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-blackknight2000) | 7 | 1 vote
 | [Al's Garage Band Goes on a World Tour (Gottlieb 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-alsgarageband) | 7 | 3 votes
-| Medieval Madness | 6.5 | 4 votes
-| Whoa Nellie | 6.5 | 6 votes
+| [Medieval Madness (Williams 1997)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-mm) | 6.5 | 4 votes
+| [Whoa Nellie! Big Juicy Melons (Stern 2015)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-whoanellie) | 6.5 | 6 votes
 | [Addams Family, The (Bally 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-taf) | 6.5 | 3 votes
 | [Batman '66 (Original 2018)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-batman66flash) | 6.5 | 3 votes
 | [Drakor (Taito do Brasil 1979)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-drakor) | 6 | 6 votes

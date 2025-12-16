@@ -78,7 +78,7 @@ The beta can be joined via the [Mox's Game Room](https://discord.com/invite/moxs
 
 <br>
 
-Once you've joined the server, ensure you have the `VPX GL` channel role via `Channels & Roles` > `VPX GL`
+Once you've joined the server, verify your account, and then ensure you have the `VPX GL` channel role via `Channels & Roles` > `VPX GL`
 
 <img src="https://i.imgur.com/FBa1D9B.png" width="550">
 

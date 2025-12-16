@@ -8,13 +8,10 @@
 
 | Table | Rating (X/10) | Number of Votes
 |:------|:---------:|:---:|
-| [Attack from Mars, JP's (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) | 10 | (1 vote) |
-
-Attack From Mars, LE JPs - 10 (1 vote)
-
-Black Rose - 10 (1 vote)
-
-Batman The Dark Knight - 9.5 (9 votes)
+| [Attack from Mars, JP's (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) | 10 | 1 vote |
+| Attack From Mars, LE JPs | 10 | 1 vote |
+| Black Rose | 10 | 1 vote | 
+| Batman The Dark Knight  | 9.5  | 9 votes | 
 
 Genie - 9.5 (1 vote)
 

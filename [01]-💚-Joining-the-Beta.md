@@ -109,11 +109,13 @@ Currently, the only only way to gain access to the beta is through server partic
  <br>
 
 ***Please Note:***
-- There are inactivity timers in the beta. <br> Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. <br> Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
+- We have tried many other methods of joining the beta. <br> This method produces the best results for us. Making sure users are comfortable chatting with us makes sure that we get active beta testers who are also comfortable reporting issues and working through tasks. <br> _Please respect our decision on this matter. Complaining too heavily about the participation method will result in you breaking rule #3 'Be respectful' and may result in a warning or ban._
 
 - The amount of XP gained is determined by a bot called Lurkr. <br> We do not have detailed information regarding the exact amount of messages you will need. It is purposefully obtuse so that it cannot be gamed. Please just follow the process and don't try to calculate it.
 
-- We have tried many other methods of joining the beta. <br> This method produces the best results for us. Making sure users are comfortable chatting with us makes sure that we get active beta testers who are also comfortable reporting issues and working through tasks. <br> Please respect our decision on this matter. Complaining too heavily about the participation method will result in you breaking rule #3 'Be respectful' and may result in a warning or ban.
+- There are inactivity timers in the beta. <br> Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. <br> Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
+
+
 
 <!-- 2) #### Event / One-Off Code Drops
    - This method is rarer, codes can be dropped during events, or through the occasional random one off drops 

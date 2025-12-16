@@ -5,7 +5,9 @@
 
 ## _Community VPXS Table Ratings_
 
-The below tables have been given a score out of 10, as voted by the community members at the end of tournaments or in surveys.
+The below tables have been given a score out of 10. 
+
+Voted by the community members at the end of tournaments or in surveys.
 
 <br>
 

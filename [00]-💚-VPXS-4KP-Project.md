@@ -25,6 +25,8 @@ The main goals of the project:
 
 <br>
 
+![20250217_162537222](https://github.com/user-attachments/assets/2d47d4c1-8ee7-4431-8cc3-4469cba0b368)
+
 
 ![bg](https://github.com/user-attachments/assets/edad943a-5a85-4eaa-b369-0a1b275322f3)
 
@@ -34,10 +36,6 @@ I'm sorry, but currently we only support the 4KP.
 This project was already in it's second year when the HDP came out, so we would rather focus on finishing the project then increase the scope.
 
 Maybe in the future we can look into it!
-
-<br>
-
-![20250217_162537222](https://github.com/user-attachments/assets/2d47d4c1-8ee7-4431-8cc3-4469cba0b368)
 
 
 <br>

@@ -6,9 +6,9 @@
 ## _Community Ratings_
 
 
-|Table|Rating X/10|Number of Votes
-|--|--|
-[Attack from Mars, JP's (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) | 10 (1 vote)
+| Table | Rating (X/10) | Number of Votes
+|:------|:---------:|:---:|
+| [Attack from Mars, JP's (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) | 10 | (1 vote) |
 
 Attack From Mars, LE JPs - 10 (1 vote)
 

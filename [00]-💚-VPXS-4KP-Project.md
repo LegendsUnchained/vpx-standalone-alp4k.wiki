@@ -1,6 +1,7 @@
 
 **Table of Contents**
 - [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
+- [Do you support the HDP?](#what-is-vpx-standalone-for-4kp)  
 - [How does it work?](#how-does-it-work)  
 - [Why isn't this public yet?](#why-isnt-this-public-yet)
 - [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)  
@@ -21,6 +22,18 @@ The main goals of the project:
 - _Get VPXS tables running, and optimised, for the 4KP!_
 - _Build supporting tools that make it as easy as possible for the average person to install VPX tables!_
 - _Build a lovely supporting community alongside the project!_
+
+<br>
+
+
+![bg](https://github.com/user-attachments/assets/edad943a-5a85-4eaa-b369-0a1b275322f3)
+
+
+## _Do you support the HDP?_
+I'm sorry, but currently we only support the 4KP. 
+This project was already in it's second year when the HDP came out, so we would rather focus on finishing the project then increase the scope.
+
+Maybe in the future we can look into it!
 
 <br>
 

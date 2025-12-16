@@ -92,9 +92,9 @@ Currently, the only only way to gain access to the beta is through server partic
 ### _Participation Reward_
    - Automatic access is given to those server members who reach the 'Apprentice' server participation role.
 
-   - The 'Apprentice' role is based off your Mox Discord server level
+   - First you need to join our discord server. Here is the link: [Mox's Game Room](https://discord.com/invite/moxs)
 
-   - All you have to do is chat in any channel in the [Mox's Game Room](https://discord.com/invite/moxs) discord server, and messages will gain you some XP! (`#counting` channel does not count for XP)
+   - Once in the server, all you have to do is chat in any channel, and messages will gain you some XP! (`#counting` channel does not count for XP)
 
    - When you have gained enough XP, you level up!
 

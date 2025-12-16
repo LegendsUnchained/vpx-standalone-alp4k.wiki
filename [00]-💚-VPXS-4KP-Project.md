@@ -1,7 +1,7 @@
 
 **Table of Contents**
 - [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
-- [Do you support the HDP?](#what-is-vpx-standalone-for-4kp)  
+- [Do you support the HDP?](#do-you-support-the-hdp)  
 - [How does it work?](#how-does-it-work)  
 - [Why isn't this public yet?](#why-isnt-this-public-yet)
 - [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)  

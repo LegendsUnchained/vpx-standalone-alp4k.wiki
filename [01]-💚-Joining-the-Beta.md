@@ -92,13 +92,18 @@ Currently, the only only way to gain access to the beta is through server partic
 ### _Participation Reward_
    - Automatic access is given to those server members who reach the 'Apprentice' server participation role.
 
-   - You gain server XP by chatting
+   - The 'Apprentice' role is based off your Mox Discord server level
 
    - All you have to do is chat in any channel in the [Mox's Game Room](https://discord.com/invite/moxs) discord server, and messages will gain you some XP! (`#counting` channel does not count for XP)
-   - When you have gained enough XP, you level up
+
+   - When you have gained enough XP, you level up!
+
    - At level 10, you unlock the 'Apprentice' role, your name will turn green, and you will automatically be able to join the beta!
+
    - Your server level can be found on [lurkr.gg](https://lurkr.gg/levels/mox) (search page for your discord username, you might be on page 2/3)
+
    - To gain access, simply type `/vpx-invite` while in the `#general-vpx-chat` channel
+
    - Please note, there are inactivity timers in the beta. Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
 
 <!-- 2) #### Event / One-Off Code Drops

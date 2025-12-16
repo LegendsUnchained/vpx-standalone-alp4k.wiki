@@ -5,7 +5,7 @@
 
 ## _Community Ratings_
 
-Attack From Mars JPs - 10 (1 vote)
+[Attack From Mars JPs](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) - 10 (1 vote)
 
 Attack From Mars, LE JPs - 10 (1 vote)
 

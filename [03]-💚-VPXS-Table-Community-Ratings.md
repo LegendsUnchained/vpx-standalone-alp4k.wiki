@@ -9,18 +9,18 @@
 | Table | Rating (X/10) | Number of Votes
 |:------|:---------:|:---:|
 | [Attack from Mars, JP's (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) | 10 | 1 vote |
-| Attack From Mars, LE JPs | 10 | 1 vote |
-| Black Rose | 10 | 1 vote | 
-| Batman The Dark Knight  | 9.5  | 9 votes | 
-| Genie | 9.5 | 1 vote
-| Twister | 9.5 | 9 votes
-| Star Wars Trilogy | 9.5 | 7 votes
-| Cactus Canyon | 9 | 10 votes
-| South Park | 9 | 5 votes
-| Apollo 13  | 9 | 1 vote
-| Ali | 8.5 | 3 votes
-| Baywatch | 8.5 | 8 votes
-| Who Dunnit | 8.5 | 4 votes
+| [Attack from Mars LE, JP's (Chicago Gaming Company 2017)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommarsle) | 10 | 1 vote |
+| [Black Rose (Bally 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-blackrose) | 10 | 1 vote | 
+| [Batman - The Dark Knight (Stern 2008)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-darkknight)  | 9.5  | 9 votes | 
+| [Genie (Gottlieb 1979)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-genie) | 9.5 | 1 vote
+| [Twister (Sega 1996)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-twister) | 9.5 | 9 votes
+| [Star Wars Trilogy (Sega 1997)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-starwarstrilogy) | 9.5 | 7 votes
+| [Cactus Canyon (Bally 1998)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-cactuscanyon) | 9 | 10 votes
+| [South Park (Sega 1999)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-southpark) | 9 | 5 votes
+| [Apollo 13 (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-apollo13)  | 9 | 1 vote
+| [Ali (JP's, Stern 1980)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-alijp) | 8.5 | 3 votes
+| [Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-baywatch) | 8.5 | 8 votes
+| [Who Dunnit (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-whodunnit) | 8.5 | 4 votes
 | Austin Powers | 8.5 | 7 votes
 | Gilligans Island | 8.5 | 4 votes
 | No Fear | 8 | 5 votes

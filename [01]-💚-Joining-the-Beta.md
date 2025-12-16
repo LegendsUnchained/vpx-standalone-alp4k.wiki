@@ -106,7 +106,10 @@ Currently, the only only way to gain access to the beta is through server partic
 
    - To gain access, simply type `/vpx-invite` while in the `#general-vpx-chat` channel
 
-   - Please note, there are inactivity timers in the beta. Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
+***Please Note:****
+- There are inactivity timers in the beta. Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
+
+- The amount of XP gained is 
 
 <!-- 2) #### Event / One-Off Code Drops
    - This method is rarer, codes can be dropped during events, or through the occasional random one off drops 

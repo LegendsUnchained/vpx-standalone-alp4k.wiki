@@ -110,28 +110,28 @@ Let me run through the various pages of the wiki:
 
 🧡🧡 These pages should be read once you are a little more familiar with your USB, and have successfully installed some Wizard tables!
 
-- [[04] 🧡 TM ‐ Other Features](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B04%5D-%F0%9F%A7%A1-TM-%E2%80%90-Other-Features) <br>
+- [[05] 🧡 TM ‐ Other Features](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B05%5D-%F0%9F%A7%A1-TM-%E2%80%90-Other-Features) <br>
   Here you can learn about the other features built into the Table Manager, and even how to manually install tables! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Table has missing sounds? BASS fix it!_ <br>
   &nbsp;&nbsp;- _How do I get the .VBS file?_ <br>
   &nbsp;&nbsp;- _How do use the 'Add Table - Manual' page!_<br><br>
 
-- [[05] 🧡 Table Install FAQs](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B05%5D-%F0%9F%A7%A1-Table-Install-FAQs) <br>
+- [[06] 🧡 Table Install FAQs](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B06%5D-%F0%9F%A7%A1-Table-Install-FAQs) <br>
   This atricle is to help you diagnose and resolve any issues you are having with your tables. <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Help conveniently divided between Table / Backglass / DMD categories!_ <br>
   &nbsp;&nbsp;- _Guides on how to change the volume!_ <br>
   &nbsp;&nbsp;- _Fix for your DMD getting cut off the left side!_<br><br>
 
-- [[06] 🧡 Table .ini file (Table Settings)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B06%5D-%F0%9F%A7%A1-Table-.ini-file-(Table-Settings)) <br>
+- [[07] 🧡 Table .ini file (Table Settings)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B07%5D-%F0%9F%A7%A1-Table-.ini-file-(Table-Settings)) <br>
   This page contains all the information you need to tweak your table settings! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _How to increase FPS or Resolution!_ <br>
   &nbsp;&nbsp;- _How to remap buttons!_ <br>
   &nbsp;&nbsp;- _How to make the DMD fullscreen!_<br><br>
 
-- [[07] 🧡 Extra Table Customisation](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B07%5D-%F0%9F%A7%A1-Extra-Table-Customisation) <br>
+- [[08] 🧡 Extra Table Customisation](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B08%5D-%F0%9F%A7%A1-Extra-Table-Customisation) <br>
   Here you can further customise your tables! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _How to change the DMD colours!_ <br>
@@ -149,14 +149,14 @@ Let me run through the various pages of the wiki:
 
 ❤️❤️ These pages are for VPXS users with some decent hours under their belt, and should only be attempted once you are very comfortable with VPXS and how it all works.
 
-- [[08] ❤️ Pup Pack ‐ Manual Install](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B08%5D-%E2%9D%A4%EF%B8%8F-Pup-Pack-%E2%80%90-Manual-Install) <br>
+- [[09] ❤️ Pup Pack ‐ Manual Install](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B09%5D-%E2%9D%A4%EF%B8%8F-Pup-Pack-%E2%80%90-Manual-Install) <br>
   This page runs through how to manually install a pup pack to your table! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _A warning!!_ <br>
   &nbsp;&nbsp;- _An overview on how pup packs work!_ <br>
   &nbsp;&nbsp;- _An in depth guide on installing the pup pack for Deadpool!_<br><br>
 
-- [[09] ❤️ Add a New Table to the Repo](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B09%5D-%E2%9D%A4%EF%B8%8F-Add-a-New-Table-to-the-Repo) <br>
+- [[10] ❤️ Add a New Table to the Repo](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B10%5D-%E2%9D%A4%EF%B8%8F-Add-a-New-Table-to-the-Repo) <br>
   And finally once you are ready, this page explains how to add your own tables to our repository! <br><br>
   This article contains:<br>
   &nbsp;&nbsp;- _Video guides!_ <br>

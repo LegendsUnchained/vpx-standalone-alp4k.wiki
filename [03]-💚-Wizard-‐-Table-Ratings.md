@@ -7,7 +7,7 @@
 
 The below tables have been given a score out of 10. 
 
-Voted by the community members at the end of tournaments or in surveys.
+Voted by the community members at the end of tournaments, or in rating surveys.
 
 <br>
 

@@ -4,6 +4,7 @@
 - [Resolution settings](#resolution-settings)
    - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
+   - [[AAFactor] - Performance](#AAFactor---Performance)
    - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing) <br><br>
 - [POV](#pov)
    - [How to Edit the POV](#how-to-edit-the-pov)
@@ -77,6 +78,19 @@ _Setting this setting, to one of the values above that is below 0.5, is a really
 ## [MaxTexDimension] - How to set max resolution
 
 `MaxTexDimension` is the maximum resolution at which textures will display. 2048 and 4096 are also valid settings, but things start getting pretty fuzzy at 2048. This doesn't have a huge impact directly on performance, but setting it below 4096 does seem to improve frame consistency, and will get some tables to run without locking up which would otherwise. 
+
+<br>
+
+## [AAFactor] - Performance
+
+You can lower the anti anliasing via this setting. 
+
+It's defaulted to 1, and lowering it can help with FPS. I would keep it at 0.9 or above. 0.8 if you need to push it.
+
+```
+[Player]
+AAFactor = 0.95
+```
 
 <br>
 

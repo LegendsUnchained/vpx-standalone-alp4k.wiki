@@ -242,7 +242,7 @@ _**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites f
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
-_**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-slimerjp)**_
+_**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/tree/main/external/vpx-jpslimer)**_
 
 _**AtlasBearsAll:** <br>Considered to be one of the more difficult real world pins, this virtual version, built on the real table’s code, holds true to its predecessor’s reputation.  Large flipper gaps, unrelenting shots, and the Scoleri Brothers pop-up targets all contribute to the difficulty of this table.  Don’t let that scare you off though, this table has great movie assets with hilarious call outs, beautiful artwork, and exceptionally fun, if not challenging, modes. “We came. We saw. We kicked its ass.”_
 

@@ -33,7 +33,7 @@ We need to test this thoroughly before we release VPXS to the general public!
 
 To get this new firmware early, and help us test it, you will need to join AtGames beta. 
 
-<br/><br/>
+<br/>
 
 ### How to join: 
 

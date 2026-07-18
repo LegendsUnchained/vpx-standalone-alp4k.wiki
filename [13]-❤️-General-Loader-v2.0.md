@@ -35,7 +35,7 @@ To get this new firmware early, and help us test it, you will need to join AtGam
 
 <br/><br/>
 
-How to join: 
+### How to join: 
 
 **Step 1)** Visit [https://www.atgames.net/](https://www.atgames.net/)
 

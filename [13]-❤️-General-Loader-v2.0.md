@@ -46,5 +46,5 @@ Step 3) Click the Account button at the top right
 
 Step 4) Click 'Devices' 
 
-<img width="1400" height="359" alt="image" src="https://github.com/user-attachments/assets/d18d6e16-c01b-4d35-bfd4-10039bf4d70e" />
+<img width="700" height="195" alt="image" src="https://github.com/user-attachments/assets/d18d6e16-c01b-4d35-bfd4-10039bf4d70e" />
 

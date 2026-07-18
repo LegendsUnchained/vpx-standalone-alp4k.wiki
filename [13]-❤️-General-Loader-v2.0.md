@@ -1,8 +1,7 @@
 **Table of Contents**
-- [General Loader v2.0](#vb-script-developer-guide)  
-   - [Has someone already fixed this?](#has-someone-already-fixed-this)
-   - [Further Documentation](#further-documentation)
-   - [Basics](#basics)  
+- [General Loader v2.0](#general-loader-v20)  
+   - [What is General Loader v2.0?](#what-is-general-loader-v20)
+   - [How to join the GL v2.0 beta](#how-to-join-the-gl-v20-beta)
 <br>
 <br>
 <br>
@@ -37,3 +36,15 @@ To get this new firmware early, and help us test it, you will need to join AtGam
 How to join: 
 
 Step 1) Visit [https://www.atgames.net/](https://www.atgames.net/)
+
+Step 2) Sign into your AtGames account 
+
+Step 3) Click the Account button at the top right
+
+<img width="479" height="287" alt="image" src="https://github.com/user-attachments/assets/bd6ba6bf-7829-4880-9267-3562f9e8d397" />
+
+
+Step 4) Click 'Devices' 
+
+<img width="1301" height="359" alt="image" src="https://github.com/user-attachments/assets/d18d6e16-c01b-4d35-bfd4-10039bf4d70e" />
+

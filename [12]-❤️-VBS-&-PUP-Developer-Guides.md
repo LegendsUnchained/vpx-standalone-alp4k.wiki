@@ -49,7 +49,7 @@ Check there first!
 
 ## _Further Documentation_
 
-Further to JSMs fantastic repository, there are also further documentation available directly on the vpx standalone reposioty:
+Further to JSMs fantastic repository, there are also further documentation available directly on the vpx standalone repository:
 
 - Common VPXS VBS Script Issues: [/master/standalone/docs/vbscript](https://github.com/vpinball/vpinball/blob/master/standalone/docs/vbscript.md)
 - Command Reference Guide: [/master/docs/CommandReference](https://github.com/vpinball/vpinball/blob/master/docs/CommandReference.txt)

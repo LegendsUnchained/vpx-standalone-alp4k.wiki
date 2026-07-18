@@ -72,5 +72,8 @@ You can find a guide to find your UUID [here](https://github.com/LegendsUnchaine
 
 <br/><br/>
 <br/><br/>
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
 <br/><br/>
 <br/><br/>

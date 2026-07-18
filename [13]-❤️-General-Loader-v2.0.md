@@ -33,31 +33,44 @@ We need to test this thoroughly before we release VPXS to the general public!
 
 To get this new firmware early, and help us test it, you will need to join AtGames beta. 
 
+<br/><br/>
+
 How to join: 
 
-Step 1) Visit [https://www.atgames.net/](https://www.atgames.net/)
+**Step 1)** Visit [https://www.atgames.net/](https://www.atgames.net/)
 
 <br/><br/>
 
-Step 2) Sign into your AtGames account 
+**Step 2)** Sign into your AtGames account 
 
 <br/><br/>
 
-Step 3) Click the Account button at the top right
+**Step 3)** Click the Account button at the top right
 
 <img width="479" height="287" alt="image" src="https://github.com/user-attachments/assets/bd6ba6bf-7829-4880-9267-3562f9e8d397" />
 
 <br/><br/><br/><br/>
 
-Step 4) Click 'Devices' 
+**Step 4)** Click 'Devices' 
 
 <img width="700" height="195" alt="image" src="https://github.com/user-attachments/assets/d18d6e16-c01b-4d35-bfd4-10039bf4d70e" />
 
 <br/><br/>
 <br/><br/>
 
-Step 5) Toggle 'Beta Program' on your 4KP. <br/>
+**Step 5)** Toggle 'Beta Program' on your 4KP. <br/>
 If you have multiple devices, it will be the one that starts with 44. <br/>
 You can find a guide to find your UUID [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Joining-the-Beta#finding-your-4kp-uuid)
 
 <img width="700" height="383" alt="image" src="https://github.com/user-attachments/assets/ffe72949-b843-4eee-ab68-6e5ecaf0e9d8" />
+
+<br/><br/>
+<br/><br/>
+
+**Step 6)** Restart your 4KP. Once it's back on, you should see a firmware update! Make sure you are logged in and connected to the internet. <br/>
+
+
+<br/><br/>
+<br/><br/>
+<br/><br/>
+<br/><br/>

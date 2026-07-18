@@ -1,5 +1,5 @@
 **Table of Contents**
-- [VB Script Developer Guide](#vb-script-developer-guide)  
+- [General Loader v2.0](#vb-script-developer-guide)  
    - [Has someone already fixed this?](#has-someone-already-fixed-this)
    - [Further Documentation](#further-documentation)
    - [Basics](#basics)  

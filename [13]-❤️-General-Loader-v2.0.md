@@ -73,9 +73,9 @@ You can find a guide to find your UUID [here](https://github.com/LegendsUnchaine
 <br/><br/>
 <br/><br/>
 
+**Note:** If your 4KP devices are not showing on the page but other Legends devices you own are, remove any device that is *not* a 4KP. This should free up a slot in the beta list and show a new device. Keep removing devices if you need to until you see your 4KP.
+
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
 <br/><br/>
 <br/><br/>
-
-**Note:** If your 4KP devices are not showing on the page but other Legends devices you own are, remove any device that is *not* a 4KP. This should free up a slot in the beta list and show a new device. Keep removing devices if you need to until you see your 4KP.

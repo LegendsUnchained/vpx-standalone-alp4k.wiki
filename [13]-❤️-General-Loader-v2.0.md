@@ -99,6 +99,10 @@ The only file that can be backed up is the `vpx-sessions.json` in the root of yo
 While the beta firmware has an annoying "piracy" warning when launching External Applications, it's otherwise working fine for everyone who has tried it.<br/><br/>
 If you choose to continue, first thank you, and second your devices will still need to be online at least once every 2 weeks. This really shouldn't be an issue since Table Manager requires internet to be functional. Your device will be issued a license which expires in 14 days. This license will auto renew for as long as you meet the requirements for the beta so no more "expired launchers".
 
+<br>
+
+> DRM is super strict. All files contain DRM and file integrity is checked everywhere! If you install a file using the Wizard you cannot modify it afterwards. If you plan on modifying tables, you'll need to use the Manual Install instead. DRM violations are detected locally and your device will self-ban using the devices secure storage. <br/><br/> DO NOT: <br/><br/> - Share any files with any other users <br/> - Use a drive on any other cabinets but the one it's registered to <br/> - Modify any of the VPX files on your drive after install <br/>  <br/><br/> There are no second chances with DRM violations (there weren't before either).  <br/><br/>It will be solely my discretion whether or not a violation is a bug or a feature.
+
 <br/><br/>
 
 If you would like to save your `vpx-sessions.json`, open up the TM and download a copy onto your PC. Once you have the new Table Manager version you can paste it back onto the drive.
@@ -114,6 +118,10 @@ If you would like to save your `vpx-sessions.json`, open up the TM and download 
 ## _How to install the latest Table Manager_
 
 <br>
+
+Note, while the software is still in beta, you will have to have the `GL Beta` role on your Discord account to gain access. 
+
+Once the software is installed on your USB Drive, you will need to log into your Discord account so that we can verify your drive.
 
 Simply follow the below link, click `Install`, and follow the instructions!
 

@@ -3,8 +3,8 @@
    - [What is General Loader v2.0?](#what-is-general-loader-v20)
    - [How to join the GL v2.0 beta](#how-to-join-the-gl-v20-beta)
 - [Table Manager Update](#table-manager-update)  
-   - [Update Information and Warnings](#what-is-general-loader-v20)
-   - [How to install the latest Table Manager](#how-to-join-the-gl-v20-beta)
+   - [Update Information and Warnings](#update-information-and-warnings)
+   - [How to install the latest Table Manager](#how-to-install-the-latest-table-manager)
 <br>
 <br>
 <br>
@@ -118,3 +118,23 @@ If you would like to save your `vpx-sessions.json`, open up the TM and download 
 Simply follow the below link, click `Install`, and follow the instructions!
 
 https://vpxtablemanager.com/
+
+<br>
+<br>
+
+Enjoy!! 🩷 
+
+Let us know via Discord if you find any bugs or issues. 
+
+And feel free to thank the team on Discord if you enjoy the release!
+
+<br>
+<br>
+<br>
+<hr>
+
+[Back to the top](#repo-content-pjax-container)
+
+<br>
+<br>
+

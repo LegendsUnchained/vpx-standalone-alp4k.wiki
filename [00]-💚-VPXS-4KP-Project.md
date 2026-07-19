@@ -65,14 +65,15 @@ Leveraging the 4KP's external applications functionality, and VPX Standalone's a
 
 ## _Why isn't this public yet?_
 
-The point of the project is not to simply _'run VPX tables on the 4KP'_... The goal is to vastly simplify how difficult it is to get a VPX table running for everyday users.
+We are in final preparations / testing for the Release version!
 
-Anyone who's tried it knows just how insanely hard it is to get VPX running nicely on OTG, and even harder to *keep* it running nicely
+Keep an eye on this space! 👀
 
-We are building supporting tools like the Table Manager and Wizard to specifically make it almost 'fool proof' to install a VPX table, and one that is tweaked specifically for the 4KP with the best FPS, POV, and bug fixes. 
+<img width="745" height="285" alt="image" src="https://github.com/user-attachments/assets/ff76a66b-a413-44b6-8e69-260306ec2366" />
 
-Having a library of tables, that can all be installed in ~30 seconds or less, with no VPX knowledge needed. _That's_ the goal!
 
+<br>
+<br>
 
 <br>
 <br>

@@ -73,7 +73,27 @@ You can find a guide to find your UUID [here](https://github.com/LegendsUnchaine
 
 **Step 6)** Restart your 4KP. Once it's back on, you should see a firmware update! Make sure you are logged in and connected to the internet. <br/>
 
+<br/><br/>
+<br/><br/>
+
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
-<br/><br/>
-<br/><br/>
+
+## _How to install the latest Table Manager_
+
+It is then finally time to install the latest version of the Table Manager onto your USB drive!
+
+> GL 2.0 will be the only supported version of VPX Standalone and Table Manager. You will be required to update to the beta firmware to continue beta testing VPX Standalone.
+
+If you decide not to install the beta firmware, that's fine. You'll have until July 22nd to continue using the software you currently have. The Wizard will stop working today, but the launcher will continue working until the 22nd. I will not be releasing any further updates or expiration extensions for the current version.
+
+You will be required to wipe your drives. Your current tables will not work with the DRM in the GL 2.0 release. All tables need to be reinstalled through Table Manager. Any backups you have will not work and cannot be restored.
+
+The only file that can be backed up is the vpx-sessions.json in the root of your drive if you want to retain your play history dashboard.
+
+While the beta firmware has an annoying "piracy" warning when launching External Applications, it's otherwise working fine for everyone who has tried it.
+
+If you choose to continue, first thank you, and second your devices will still need to be online at least once every 2 weeks. This really shouldn't be an issue since Table Manager requires internet to be functional. Your device will be issued a license which expires in 14 days. This license will auto renew for as long as you meet the requirements for the beta so no more "expired launchers".
+
+
+https://vpxtablemanager.com/

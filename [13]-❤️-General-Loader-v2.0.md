@@ -71,9 +71,6 @@ You can find a guide to find your UUID [here](https://github.com/LegendsUnchaine
 
 **Step 6)** Restart your 4KP. Once it's back on, you should see a firmware update! Make sure you are logged in and connected to the internet. <br/>
 
-<br/><br/>
-<br/><br/>
-
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
 <br/><br/>

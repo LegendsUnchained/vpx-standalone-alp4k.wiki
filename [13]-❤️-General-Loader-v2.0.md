@@ -63,7 +63,7 @@ If you have multiple devices, it will be the one that starts with 99. <br/>
 You can find a guide to find your UUID [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Joining-the-Beta#finding-your-4kp-uuid)
 
 <img width="700" height="383" alt="image" src="https://github.com/user-attachments/assets/ffe72949-b843-4eee-ab68-6e5ecaf0e9d8" />
-
+<br/><br/>
 **Note:** If your 4KP devices are not showing on the page but other Legends devices you own are, remove any device that is *not* a 4KP. This should free up a slot in the beta list and show a new device. Keep removing devices if you need to until you see your 4KP.
 
 <br/><br/>

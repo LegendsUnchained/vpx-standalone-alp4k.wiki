@@ -128,6 +128,8 @@ Simply follow the below link, click `Install`, and follow the instructions!
 
 https://vpxtablemanager.com/
 
+If it's not working, make sure you are using Google Chrome or Microsoft Edge. Some Chromium based browsers like Brave won't work and Safari on Mac definitely won't work.
+
 <br>
 <br>
 

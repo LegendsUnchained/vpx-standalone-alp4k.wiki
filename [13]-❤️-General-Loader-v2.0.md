@@ -2,6 +2,9 @@
 - [General Loader v2.0](#general-loader-v20)  
    - [What is General Loader v2.0?](#what-is-general-loader-v20)
    - [How to join the GL v2.0 beta](#how-to-join-the-gl-v20-beta)
+- [Table Manager Update](#table-manager-update)  
+   - [Update Information and Warnings](#what-is-general-loader-v20)
+   - [How to install the latest Table Manager](#how-to-join-the-gl-v20-beta)
 <br>
 <br>
 <br>
@@ -76,24 +79,42 @@ You can find a guide to find your UUID [here](https://github.com/LegendsUnchaine
 <br/><br/>
 <br/><br/>
 
+![bg](https://github.com/user-attachments/assets/71f7e49a-005e-45c5-bdc4-eba90e0f0857)
+
+# _Table Manager Update_
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+## _Update Information and Warnings_
+
+It is then finally time to install the latest version of the Table Manager onto your USB drive!
+
+<br/>
+
+Please first review the warnings directly from Nix:
+> GL 2.0 will be the only supported version of VPX Standalone and Table Manager. You will be required to update to the beta firmware to continue beta testing VPX Standalone. <br/><br/>
+If you decide not to install the beta firmware, that's fine. You'll have until July 22nd to continue using the software you currently have. The Wizard will stop working today, but the launcher will continue working until the 22nd. I will not be releasing any further updates or expiration extensions for the current version.<br/><br/>
+You will be required to wipe your drives. Your current tables will not work with the DRM in the GL 2.0 release. All tables need to be reinstalled through Table Manager. Any backups you have will not work and cannot be restored.<br/><br/>
+The only file that can be backed up is the `vpx-sessions.json` in the root of your drive if you want to retain your play history dashboard.<br/><br/>
+While the beta firmware has an annoying "piracy" warning when launching External Applications, it's otherwise working fine for everyone who has tried it.<br/><br/>
+If you choose to continue, first thank you, and second your devices will still need to be online at least once every 2 weeks. This really shouldn't be an issue since Table Manager requires internet to be functional. Your device will be issued a license which expires in 14 days. This license will auto renew for as long as you meet the requirements for the beta so no more "expired launchers".
+
+<br/><br/>
+
+If you would like to save your `vpx-sessions.json`, open up the TM and download a copy onto your PC. Once you have the new Table Manager version you can paste it back onto the drive.
+
+
+<br>
+<br>
+<br>
+
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 
 
 ## _How to install the latest Table Manager_
 
-It is then finally time to install the latest version of the Table Manager onto your USB drive!
+<br>
 
-> GL 2.0 will be the only supported version of VPX Standalone and Table Manager. You will be required to update to the beta firmware to continue beta testing VPX Standalone.
-
-If you decide not to install the beta firmware, that's fine. You'll have until July 22nd to continue using the software you currently have. The Wizard will stop working today, but the launcher will continue working until the 22nd. I will not be releasing any further updates or expiration extensions for the current version.
-
-You will be required to wipe your drives. Your current tables will not work with the DRM in the GL 2.0 release. All tables need to be reinstalled through Table Manager. Any backups you have will not work and cannot be restored.
-
-The only file that can be backed up is the vpx-sessions.json in the root of your drive if you want to retain your play history dashboard.
-
-While the beta firmware has an annoying "piracy" warning when launching External Applications, it's otherwise working fine for everyone who has tried it.
-
-If you choose to continue, first thank you, and second your devices will still need to be online at least once every 2 weeks. This really shouldn't be an issue since Table Manager requires internet to be functional. Your device will be issued a license which expires in 14 days. This license will auto renew for as long as you meet the requirements for the beta so no more "expired launchers".
-
+Simply follow the below link, click `Install`, and follow the instructions!
 
 https://vpxtablemanager.com/

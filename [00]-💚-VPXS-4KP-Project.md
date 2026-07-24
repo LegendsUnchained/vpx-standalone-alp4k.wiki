@@ -38,7 +38,7 @@ The main goals of the project:
 I'm sorry, but currently we only support the 4KP. 
 This project was already in it's second year when the HDP came out, so we would rather focus on finishing the project then increase the scope.
 
-Maybe in the future we can look into it!
+We are hoping to get HDP support soon enough though, keep an eye on this space!
 
 <br>
 <br>
@@ -49,13 +49,19 @@ Maybe in the future we can look into it!
 
 ## _How does it work?_
 
-For you, it will be simply a case of copying the 'Table Manager' folder onto your USB, plugging it in, and then using the Wizard to install tables!
+**Simple anwser:**
 
-But if you would like a more in-depth explanation of how this all works then:
+Simply copy the 'Table Manager' folder onto your USB, plugging it in, and then using the Wizard to install tables!
 
-> AtGames Legends 4KP has a subset of features called 'Advanced Features'. One of those features allows you to run external applications on the 4KP.
-Alongside that, recently the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. ([Link to VPXS project](https://github.com/vpinball/vpinball/tree/master/standalone)) <br><br>
-Leveraging the 4KP's external applications functionality, and VPX Standalone's ability to run on any device, we have found a way to get a VPX Standalone build running via a USB drive!
+<br>
+<br>
+
+**Technical anwser:**
+
+AtGames Legends 4KP has the ability to run 'General Loader' apps. These programs can technically be anything, and allow developers to build custom apps that can be ran directly on the 4KP. 
+
+Alongside that, the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. ([Link to VPXS project](https://github.com/vpinball/vpinball/tree/master/standalone)) <br><br>
+Leveraging the 4KP's general loader functionality, and VPX Standalone's ability to run on any device, Nix found a way to get a VPX Standalone build running via a USB drive!
 
 <br>
 <br>
@@ -69,7 +75,7 @@ We are in final preparations / testing for the Release version!
 
 Keep an eye on this space! 👀
 
-<img width="745" height="285" alt="image" src="https://github.com/user-attachments/assets/ff76a66b-a413-44b6-8e69-260306ec2366" />
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/ff76a66b-a413-44b6-8e69-260306ec2366" />
 
 
 <br>
@@ -107,29 +113,34 @@ This is the 'everyman' solution to VPX gameplay on the 4KP.
 ## _So what exactly are we building here?_
 
 There are 3 components to VPXs on the 4KP:
-- VPX Standalone
-- Legends Unchained Launcher
-- Legends Unchained Table Manager
+- Table Manager
+- Launcher
+- Bundle
 
 <br>
 
-<u><b>VPX Standalone</b></u> <br>
-VPX Standalone, as mentioned earlier, is a version of VPX that can run on any device. It can be found here: [VPXS GitHub](https://github.com/vpinball/vpinball/tree/master/standalone). <br>
-**VPXS is <u>not</u> developed by us.** <br>
-We take no credit for this application, we are simply using what the talented developers over at VPX have made!
+<u><b>Table Manager</b></u> <br>
+The Table Manager is a application that runs on the 4KP and starts a local website on your home network. <br>
+Navigating to the website on your own PC/Mobile gives you tools to edit files on your USB, add new VPX tables, and other utilities. <br>
+This is the 'secret sauce' to making VPXS so easy to use on the 4KP. No more difficult VPX folder structures!!
 
 <br>
 
-<u><b>Legends Unchained Launcher</b></u> <br>
-Legends Unchained Launcher, is a application that runs on the 4KP, and effectively tells the 4KP to start VPX. <br>
-This application was developed by us! <br>
-You can find a tutorial on how to create your own General Loader app if you are curious here: [Wagner Tutorial](https://wagnerstechtalk.com/algl/)
+<u><b>Launcher</b></u> <br>
+The launcher is the General Loader application Nix built that runs the VPXS bundle. <br>
+There is one launcher for every VPXS table you have installed on your machine. <br>
+Launchers have built in DRM and security features to protect the VPX community. <br>
+You can find more information on how to build your own General Loader app here: [Wagner Tutorial](https://wagnerstechtalk.com/algl/)
 
 <br>
 
-<u><b>Legends Unchained Table Manager</b></u> <br>
-Legends Unchained Table Manager, is a application that runs on the 4KP, that starts a local website on your home network. Navigating to the website on your own PC/Mobile gives you tools to edit files on your USB, add new VPX tables, and other utilities. <br>
-Table Manager is also developed by us! New features are being added constantly.
+<u><b>Bundle</b></u> <br>
+The bundle is the specific version of VPXS that we run. <br>
+This is a big collaboration between the VPX developers, the VPX standalone developers, and ourselves! <br>
+They build the main VPX/VPXS versions, and we make our own tweaks to get it working smoother and faster specifically on the 4KP. <br>
+Any useful fixes or changes we make are then passed back into the main VPXS builds for everyone to benefit from!
+
+
 
 
 
@@ -143,12 +154,13 @@ Table Manager is also developed by us! New features are being added constantly.
 
 The safety of the VPX community is taken extremely seriously within this project.
 Below are just a few of the ways we are taking security into consideration:
-- When you join the beta, your 4KPs UUID must be provided. This prevents reselling of the USB drives as they will not run on unauthorised machines.
-- The applications contain further DRM measures to further prevent reselling of USB drives.
-- Tables are added to the USB via a 'Table Manager' application that is ran directly from the 4KP. This means that the USB storage can be encrypted, and direct editing of the files via a PC prohibited .
+- Your 4KPs UUID numbers are recorded, and this gives us the ability to block unauthorised machines.
+- The launcher contain further DRM measures to further prevent reselling of USB drives.
+- Tables can only be added via the Table Manager. This means you cannot add tables directly via plugging the USB into a computer, further preventing USB stick sellers.
 - Direct links, to safe trusted websites, are used for all table file download links. MD5 Hash's are commonly provided for Rom files so that those a little more technically minded can confirm you have the correct file.
 - The Table Manager Wizard uses the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) to get even safer direct links
-- Table authors are given credit on every table added to the repository
+- Table authors are given credit on every table added to the repository.
+- The Table Manager Wizard download links have cool-down timers to make it difficult to bulk load tables (aka given a folder of files to upload via Table Manager)
 
 <br>
 <br>
@@ -162,7 +174,11 @@ _<ins>**Do not pay for this software!**</ins>_
 
 VPX Standalone and the Legends Unchained Launcher are free!
 
-If you like what we're doing, consider making a donation of any amount to St. Jude at https://www.stjude.org/give.html.
+If you like what we're doing, consider making a donation to one of the below charaties chosen by the team:
+
+- Nixs charity of choice is [St Jude's](https://www.stjude.org/)
+- Wraiths is [Child's Play](https://www.childsplaycharity.org/) and [MSF/Doctors Without Borders](https://msf.org.uk/)
+- and Osies is [Trans Actual](https://transactual.org.uk/) and [Mermaids](https://mermaidsuk.org.uk/)
 
 
 <br>

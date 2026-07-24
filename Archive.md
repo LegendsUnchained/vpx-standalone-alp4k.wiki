@@ -1,6 +1,6 @@
 # ARCHIVE
 
-# [01] 💚 Joining the Beta
+# Removed 24/07/2026: [01] 💚 Joining the Beta
 
 
 **Table of Contents**
@@ -254,7 +254,7 @@ If you are not, then please read this article for more information on how to joi
 <br>
 
 
-# [02] 💚 Getting Started
+#  Removed 24/07/2026: [02] 💚 Getting Started
 
 **Table of Contents**
 - [Setting up your USB - Video Guides](#Video-Guides)

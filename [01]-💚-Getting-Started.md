@@ -140,8 +140,7 @@ In fact, its easier then ever to add / edit / remove those files as the Table Ma
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
 
-<img width="1259" height="209" alt="step-two-tm" src="https://github.com/user-attachments/assets/8ddbd896-e419-4748-9002-db192940a8b8" />
-
+<img width="1260" height="280" alt="step-two-tm" src="https://github.com/user-attachments/assets/1afc8eed-0f72-42d6-af4b-c44138d7a57c" />
 
 
 
@@ -190,8 +189,31 @@ Once on the website, you will have all the functions you need to add/manage/remo
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+
+![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
+
+
+<img width="1327" height="299" alt="step-three" src="https://github.com/user-attachments/assets/37edf009-2e88-4d1b-8009-c34daf1dda39" />
+
+
+
+# _Installing Table Manager_
+
 
 ## _Connecting to the Table Manager_ 
 

@@ -14,9 +14,6 @@
 - ℹ️ For more information on the project as a whole, check out this page: <br>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VPXS 4KP Project](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B00%5D-%F0%9F%92%9A-VPXS-4KP-Project)
 
-- 🗝️ If you would like to join the beta, follow the steps on this guide: <br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Joining the Beta](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Joining-the-Beta)
-
 <br>
 
 ## _The Rules!_  
@@ -53,12 +50,12 @@
 
  <br>
 
-> ***⚠️ Breaking the rules may result in a ban from the beta.*** <br>
+> ***⚠️ Breaking the rules may result in a ban from the Table Manager / VPXS software.*** <br>
 > You may not receive another warning. Bans cannot be challenged.
 
 <br>
 
-> ***⚠️ Being banned from the Mox Discord Server will also result in a Beta ban*** <br>
+> ***⚠️ Being banned from the Mox Discord Server may also result in a ban from the Table Manager / VPXS software*** <br>
 > Do not break any of Discords T&C's. Follow the Mox Discord server rules found in the `🪧 Server Guide`  
 
 <br>
@@ -67,15 +64,6 @@
 
 ![bg](https://github.com/user-attachments/assets/50cbef85-6e34-4b37-84fc-a8ea194007bf)
 
-## _Just Joined The Beta?_
-
-Congratulations on joining! 🎉
-
-The Wiki is your go-to place for all VPXS 4KP info!
-
-_... But it can be a little daunting_
-
-Let me run through the various pages of the wiki: 
 
 <br>
 <br>

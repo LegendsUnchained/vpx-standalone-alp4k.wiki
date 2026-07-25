@@ -19,6 +19,13 @@
 
 <img width="1035" height="207" alt="getting-started" src="https://github.com/user-attachments/assets/d979ccfd-aa13-44ae-8b60-77d19eb530b5" />
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
 <br>

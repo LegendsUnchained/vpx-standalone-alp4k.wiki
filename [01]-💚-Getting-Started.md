@@ -31,8 +31,10 @@
 VPXS on the 4KP runs directly off the USB stick, so it's really important to get one with good enough read/write speeds, and have it formatted correctly!
 
 **Basic Requirements:**
-1) Fast! We recommend at the very least USB 3 1, 400 MB/s read and 110 MB/s write speeds. If you're unsure then use one of the below tested compatible drives.
-2) Formatted! The USB stick needs to be formatted as exFAT (or FAT32). You can find plenty of guides online, here are a few: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
+1) Fast! <br>
+We recommend at the very least USB 3 1, 400 MB/s read and 110 MB/s write speeds. If you're unsure then use one of the below tested compatible drives.<br><br>
+2) Formatted! <br>
+The USB stick needs to be formatted as exFAT (or FAT32). Most USBs will already come as EXFAT or FAT32, but if it isn't you can find plenty of formatting guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
 
 <br>
 <br>
@@ -73,29 +75,45 @@ The benefits are 2 fold:
 
 ## _Partition USB for VPXS_
 
-Once you have your USB, you need to format/partition it.
+The USB stick needs to be in EXFAT (or FAT32) format. 
+Most USB are already EXFAT or FAT32, but if they aren't you can format them using guides online. 
 
-- Option 1) Single Partition (Just VPXS/BOYG) <br>
-  [Wagners Guide - Single Partition](https://wagnerstechtalk.com/algl/#Single-Partition_Method)
-
-- Option 2) Dual Partition (VPXS/BOYG, and FDX/AtGames additional storage) <br>
-  [Wagners Guide - Dual Partition](https://wagnerstechtalk.com/algl/#Dual-Partition_Method)
+Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
 
 
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 
-<img width="1035" height="207" alt="faq" src="https://github.com/user-attachments/assets/a5d93d85-57bb-499c-bfa0-5c993b9d2a2a" />
+<img width="1035" height="207" alt="faq" src="https://github.com/user-attachments/assets/743a6dfb-08d3-4f31-9cfa-e227276f0b93" />
 
 <br>
 
-## _Can I still have my Attract Mode videos/BYOGs/Menu music files?_ 
+## _Can I still have my Attract Mode videos / BYOGs / Menu music files on the USB?_ 
 
 Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
 
+In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
+
+<br>
+<br>
+
+<img width="656" height="380" alt="11" src="https://github.com/user-attachments/assets/d805b402-d83f-425a-b695-802386c2df91" />
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -108,6 +126,12 @@ Yes! All those folders can continue to exist on the same partition as the VPXS t
 
 
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
+
+
+<img width="1259" height="209" alt="step-two-tm" src="https://github.com/user-attachments/assets/8ddbd896-e419-4748-9002-db192940a8b8" />
+
+
+
 
 # _Installing Table Manager_
 

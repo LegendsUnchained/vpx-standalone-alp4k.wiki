@@ -83,3 +83,6 @@ This is a bit tricky because it skirts the line between tweaking the table and o
 * Replacing the Sound code. This can help with audio issues such as directional audio not working correctly or ball rolling sounds not working. In some cases, this can be done easily, as there are a lot of table authors who use versions of JPSalas' VBS functions. Even then, the sound functions sometimes have to be modified. This can be difficult and time-consuming. 
 
 * Replacing table physics. This can also sometimes be a drop-in replacement, using the JPSalas example above. This is sometimes done to make tables play a little better, but drags the line between tweaking a table and making something new, as in not what the author intended. We have done this from time to time to address obvious play issues but should be used carefully.
+
+<img width="1035" height="207" alt="getting-started" src="https://github.com/user-attachments/assets/e111cbb2-f327-49a3-8e2d-8da67f672f5c" />
+

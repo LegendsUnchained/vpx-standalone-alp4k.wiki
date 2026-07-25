@@ -20,6 +20,11 @@
 <img width="1035" height="207" alt="getting-started" src="https://github.com/user-attachments/assets/d979ccfd-aa13-44ae-8b60-77d19eb530b5" />
 
 <br>
+
+<img width="1043" height="423" alt="steps" src="https://github.com/user-attachments/assets/61c8635e-9ec2-4eb2-93df-11177fa3ac17" />
+
+
+<br>
 <br>
 <br>
 <br>

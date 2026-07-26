@@ -51,11 +51,10 @@
 <br>
 
 
+<!-- STEP ONE USB -->
 <p align="center">
 <picture>
-  <!-- Mobile: a smaller version of the screenshot -->
   <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/d40f1748-383b-4f6f-9831-176b5ec1715b">
-  <!-- Desktop default: the larger version -->
   <img src="https://github.com/user-attachments/assets/74c7bbc7-e58f-4b87-a06d-fd98a598282d" alt="steps">
 </picture>
 </p>
@@ -79,9 +78,8 @@ You can find below the official supported list:
 
 
 <a id="usb-faqs"></a>
-<p align="center">
-<img width="282" height="147" alt="faq" src="https://github.com/user-attachments/assets/2248788d-1a78-417c-a883-81e870e1827a" />
-</p>
+
+<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
 
 <details>
 <summary>ℹ️ Does it HAVE to be one of the supported USB drives?</summary>

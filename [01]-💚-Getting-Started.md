@@ -1,5 +1,5 @@
 **Table of Contents** 
-- [Get your USB](#get-your-usb)
+- [Step One: Get your USB](#get-your-usb)
    - [USB FAQs](#usb-faqs)
 
 <br>

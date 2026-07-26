@@ -5,8 +5,14 @@
 <br>
 <br>
 
-
-![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
+<p align="center">
+<picture>
+  <!-- Mobile: a smaller version of the screenshot -->
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <!-- Desktop default: the larger version -->
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 <p align="center">
 <picture>

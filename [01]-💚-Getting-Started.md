@@ -18,8 +18,14 @@
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
 <p align="center">
-<img width="459" height="232" alt="getting-started2" src="https://github.com/user-attachments/assets/3383134e-4ebd-40f4-9ab8-89542ffbe66d" />
+<picture>
+  <!-- Mobile: a smaller version of the screenshot -->
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/3383134e-4ebd-40f4-9ab8-89542ffbe66d">
+  <!-- Desktop default: the larger version -->
+  <img src="https://github.com/user-attachments/assets/951145ca-9712-4df0-bd74-ae9ecf1d040c" alt="steps">
+</picture>
 </p>
+
 
 <p align="center">
 <img width="265" height="853" alt="steps" src="https://github.com/user-attachments/assets/fe064027-4f06-459d-acf1-e1c770e0d99b" />

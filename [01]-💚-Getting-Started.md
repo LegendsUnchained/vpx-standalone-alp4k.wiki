@@ -1,6 +1,6 @@
-**Table of Contents**
+**Table of Contents** 
 - [Get your USB](#get-your-usb)
-- [USB FAQs](#usb-faqs)
+   - [USB FAQs](#usb-faqs)
 
 <br>
 <br>

@@ -76,10 +76,6 @@ You can find below the official supported list:
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
 
 
 <a id="usb-faqs"></a>
@@ -137,6 +133,13 @@ You can find below the official supported list:
 
 </details>
 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 <!-- LARGE GAP -->
 <p align="center">

@@ -80,7 +80,7 @@ You can find below the official supported list:
 <details>
 <summary>ℹ️ Does it HAVE to be one of the supported USB drives?</summary>
 
-> No, it does not **have** to be. But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+> No, it does not **have** to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
 
 </details>
 <details>
@@ -95,14 +95,14 @@ You can find below the official supported list:
 <details>
 <summary>ℹ️ What format does the USB need to be?</summary>
 
-> It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br>
+> It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br><br>
 > If you need to reformat your drive there are plenty of guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
 
 </details>
 <details>
 <summary>ℹ️ Can I still put my BOYG / Attract Videos etc on the USB?</summary>
 
-> Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
+> Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! <br><br> 
 > In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
 
 </details>

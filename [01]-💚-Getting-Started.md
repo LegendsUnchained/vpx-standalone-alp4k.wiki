@@ -1,15 +1,6 @@
 **Table of Contents**
-- [Setting up your USB](#Text-Guides)
-   - [Compatible USBs](#compatible-usbs) 
-   - [Partition USB for VPXS](#Partition-USB-for-VPXs)  
-      - [Single Partition [Just VPXS]](#single-partition-just-vpxs)
-      - [Dual Partition [VPXS, and FDX/AtGames additional storage]](#dual-partition-vpxs-and-fdxatgames-additional-storage)
-      - [Can I still have my Attract Mode videos/BYOGs/Menu music files? ](#can-i-still-have-my-attract-mode-videosbyogsmenu-music-files)<br><br>
-- [Installing Table Manager](#table-manager)  
-   - [What is the Table Manager?](#what-is-the-table-manager)
-   - [How do I add the Table Manager to my USB?](#how-do-i-add-the-table-manager-to-my-usb)
-   - [Connecting to the Table Manager](#connecting-to-the-table-manager)
-   - [Updating your files using Table Manager](#updating-your-files-using-table-manager)
+- [Get your USB](#get-your-usb)
+- [USB FAQs](#usb-faqs)
 
 <br>
 <br>

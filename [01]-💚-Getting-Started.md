@@ -60,7 +60,7 @@
 </p>
 
 
-# Step One) Buy a USB
+# Step One) Get Your USB
 
 Step one is very simple, buy a USB stick! 
 

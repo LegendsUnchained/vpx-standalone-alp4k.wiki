@@ -28,8 +28,14 @@
 
 
 <p align="center">
-<img width="265" height="853" alt="steps" src="https://github.com/user-attachments/assets/fe064027-4f06-459d-acf1-e1c770e0d99b" />
+<picture>
+  <!-- Mobile: a smaller version of the screenshot -->
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/fe064027-4f06-459d-acf1-e1c770e0d99b">
+  <!-- Desktop default: the larger version -->
+  <img src="https://github.com/user-attachments/assets/d59fcae2-d8b1-43cc-8e7a-1f4491db1606" alt="steps">
+</picture>
 </p>
+
 
 
 <br>

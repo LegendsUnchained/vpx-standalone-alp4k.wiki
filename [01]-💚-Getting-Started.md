@@ -141,36 +141,6 @@ You can find below the official supported list:
 <br>
 <br>
 <br>
-
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
-
-<img width="1035" height="207" alt="fast" src="https://github.com/user-attachments/assets/fddb628b-1bae-4358-b8f5-4761ec40144b" />
-
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<br>
-
-## _Can I still have my Attract Mode videos / BYOGs / Menu music files on the USB?_ 
-
-Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
-
-In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
-
-<br>
-<br>
-
-<img width="656" height="380" alt="11" src="https://github.com/user-attachments/assets/d805b402-d83f-425a-b695-802386c2df91" />
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
 <br>
 <br>
 <br>

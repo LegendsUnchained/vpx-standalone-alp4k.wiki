@@ -30,11 +30,12 @@
 <p align="center">
 <picture>
   <!-- Mobile: a smaller version of the screenshot -->
-  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/5f6cee0f-0185-4e05-9915-e13c47f4c22e">
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/7d22db83-fadc-4351-880f-dec96795129a">
   <!-- Desktop default: the larger version -->
   <img src="https://github.com/user-attachments/assets/d59fcae2-d8b1-43cc-8e7a-1f4491db1606" alt="steps">
 </picture>
 </p>
+
 
 
 <br>

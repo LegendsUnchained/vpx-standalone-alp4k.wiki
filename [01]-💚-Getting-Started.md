@@ -18,7 +18,7 @@
 ![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
 
 <p align="center">
-<img width="1035" height="207" alt="getting-started" src="https://github.com/user-attachments/assets/d979ccfd-aa13-44ae-8b60-77d19eb530b5" />
+<img width="459" height="232" alt="getting-started2" src="https://github.com/user-attachments/assets/3383134e-4ebd-40f4-9ab8-89542ffbe66d" />
 </p>
 
 <p align="center">

@@ -21,7 +21,8 @@
 
 <br>
 
-<img width="1043" height="423" alt="steps" src="https://github.com/user-attachments/assets/61c8635e-9ec2-4eb2-93df-11177fa3ac17" />
+
+<img width="713" height="256" alt="steps" src="https://github.com/user-attachments/assets/9de14db1-f525-45f7-9f71-cf9515b3c446" />
 
 
 <br>

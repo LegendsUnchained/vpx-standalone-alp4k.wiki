@@ -19,9 +19,6 @@
 
 <img width="1035" height="207" alt="getting-started" src="https://github.com/user-attachments/assets/d979ccfd-aa13-44ae-8b60-77d19eb530b5" />
 
-<br>
-
-
 <img width="713" height="256" alt="steps" src="https://github.com/user-attachments/assets/9de14db1-f525-45f7-9f71-cf9515b3c446" />
 
 
@@ -60,7 +57,7 @@ The USB stick needs to be formatted as exFAT (or FAT32). Most USBs will already 
 <img width="1035" height="207" alt="fast" src="https://github.com/user-attachments/assets/fddb628b-1bae-4358-b8f5-4761ec40144b" />
 
 
-## _Compatible USBs_
+## _What USB to buy_
 
 VPXs will work on most USB 3.0 drives, but it is highly recommended you use a USB drive specifically from the list of compatible USBs below:
 
@@ -86,7 +83,10 @@ The benefits are 2 fold:
 <img width="1035" height="207" alt="formatted" src="https://github.com/user-attachments/assets/7c5e18f9-32e8-4bc1-8da9-cf443736b501" />
 
 
-## _Partition USB for VPXS_
+## _Formatting the USB_
+
+> [!NOTE]
+> Most USBs will already come in the right format. So you can skip this step entirely if so!
 
 The USB stick needs to be in EXFAT (or FAT32) format. 
 Most USB are already EXFAT or FAT32, but if they aren't you can format them using guides online. 

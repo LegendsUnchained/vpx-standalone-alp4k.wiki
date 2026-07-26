@@ -5,30 +5,27 @@
 <br>
 <br>
 
+<!-- LARGE GAP -->
 <p align="center">
 <picture>
-  <!-- Mobile: a smaller version of the screenshot -->
   <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
-  <!-- Desktop default: the larger version -->
   <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
 </picture>
 </p>
 
+<!-- GETTING STARTED -->
 <p align="center">
 <picture>
-  <!-- Mobile: a smaller version of the screenshot -->
   <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/3383134e-4ebd-40f4-9ab8-89542ffbe66d">
-  <!-- Desktop default: the larger version -->
   <img src="https://github.com/user-attachments/assets/951145ca-9712-4df0-bd74-ae9ecf1d040c" alt="steps">
 </picture>
 </p>
 
 
+<!-- STEPS -->
 <p align="center">
 <picture>
-  <!-- Mobile: a smaller version of the screenshot -->
   <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/73f40193-4e1c-45bb-874b-93f4e0e7e6a3">
-  <!-- Desktop default: the larger version -->
   <img src="https://github.com/user-attachments/assets/d59fcae2-d8b1-43cc-8e7a-1f4491db1606" alt="steps">
 </picture>
 </p>
@@ -41,7 +38,14 @@
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
 
 <br>
 <br>
@@ -134,26 +138,13 @@ You can find below the official supported list:
 </details>
 
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-
-![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 
 <img width="1260" height="280" alt="step-two-tm" src="https://github.com/user-attachments/assets/1afc8eed-0f72-42d6-af4b-c44138d7a57c" />

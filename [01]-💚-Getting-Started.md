@@ -81,6 +81,7 @@ You can find below the official supported list:
 <br>
 
 
+<a id="usb-faqs"></a>
 <p align="center">
 <img width="282" height="147" alt="faq" src="https://github.com/user-attachments/assets/2248788d-1a78-417c-a883-81e870e1827a" />
 </p>

@@ -50,7 +50,16 @@
 <br>
 <br>
 
-<img width="1035" height="207" alt="step-one-usb" src="https://github.com/user-attachments/assets/74c7bbc7-e58f-4b87-a06d-fd98a598282d" />
+
+<p align="center">
+<picture>
+  <!-- Mobile: a smaller version of the screenshot -->
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/d40f1748-383b-4f6f-9831-176b5ec1715b">
+  <!-- Desktop default: the larger version -->
+  <img src="https://github.com/user-attachments/assets/74c7bbc7-e58f-4b87-a06d-fd98a598282d" alt="steps">
+</picture>
+</p>
+
 
 # Step One) Buy a USB
 

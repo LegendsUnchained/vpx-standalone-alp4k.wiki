@@ -52,15 +52,61 @@
 
 <img width="1035" height="207" alt="step-one-usb" src="https://github.com/user-attachments/assets/74c7bbc7-e58f-4b87-a06d-fd98a598282d" />
 
-## The USB
+# Step One) Buy a USB
 
-VPXS on the 4KP runs directly off the USB stick, so it's really important to get one with good enough read/write speeds, and have it formatted correctly!
+Step one is very simple, buy a USB stick! 
 
-**Basic Requirements:**
-1) Fast! <br>
-We recommend at the very least USB 3 1, 400 MB/s read and 110 MB/s write speeds. If you're unsure then use one of the below tested compatible drives.<br><br>
-2) Formatted! <br>
-The USB stick needs to be formatted as exFAT (or FAT32). Most USBs will already come as EXFAT or FAT32, but if it isn't you can find plenty of formatting guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
+You can find below the official supported list: 
+
+- Kingston DataTraveler Max 256GB [Amazon US](https://amzn.to/42Ygu1k) | [Amazon UK](https://www.amazon.co.uk/Kingston-DataTraveler-Type-Flash-256GB/dp/B0B57T5G5L/ref=sr_1_4?crid=315CRMHOUO8CK&dib=eyJ2IjoiMSJ9.nYs6eArqp1rbUN8HVL0fsZ4kolmlWN0y4wxwPyShbfMFaMKUw-Ut6_S3xVTQj_uWsPJty-dpt_AqZBCploj1yKOhnEop_bhRtlDZqVPeVsN7ufr-dtCfuAIxSwepI83b2gh3kE-6faAqczA5jnctcV7pAVDA223BFw2xwLiNyA1cd3-H-TxtXgEEGqPrwCUZmHcp7tj9M4W7MH7L9w-UCmsRfKOkz9xn_9jp4uO_l94.KBdZLVfqvPpdn8UVwR3cntzEvzUKmrR0tspXU3h2lGs&dib_tag=se&keywords=Kingston%2BDataTraveler%2BMax%2B256GB&qid=1746177043&sprefix=kingston%2Bdatatraveler%2Bmax%2B256gb%2Caps%2C93&sr=8-4&th=1) | [Amazon CA](https://amzn.to/4ePtk9o)
+- Kingston DataTraveler Max 512GB [Amazon US](https://amzn.to/3ECtzFi) | [Amazon UK](https://www.amazon.co.uk/Kingston-DataTraveler-Type-Flash-256GB/dp/B0B57TXS4J/ref=sr_1_4?crid=315CRMHOUO8CK&dib=eyJ2IjoiMSJ9.nYs6eArqp1rbUN8HVL0fsZ4kolmlWN0y4wxwPyShbfMFaMKUw-Ut6_S3xVTQj_uWsPJty-dpt_AqZBCploj1yKOhnEop_bhRtlDZqVPeVsN7ufr-dtCfuAIxSwepI83b2gh3kE-6faAqczA5jnctcV7pAVDA223BFw2xwLiNyA1cd3-H-TxtXgEEGqPrwCUZmHcp7tj9M4W7MH7L9w-UCmsRfKOkz9xn_9jp4uO_l94.KBdZLVfqvPpdn8UVwR3cntzEvzUKmrR0tspXU3h2lGs&dib_tag=se&keywords=Kingston%2BDataTraveler%2BMax%2B256GB&qid=1746177043&sprefix=kingston%2Bdatatraveler%2Bmax%2B256gb%2Caps%2C93&sr=8-4&th=1) | [Amazon CA](https://amzn.to/3OBXgeK)
+- Samsung FIT 256GB Flash Drive [Amazon US](https://amzn.to/3ymA382) | [Amazon UK](https://www.amazon.co.uk/dp/B07HPX38XC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://amzn.to/3PbBBtZ)
+- Samsung FIT 512GB Flash Drive [Amazon US](https://amzn.to/46uLC9M) | [Amazon UK](https://www.amazon.co.uk/dp/B0CY5GCGY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://amzn.to/3QEc1hD)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+<p align="center">
+<img width="282" height="147" alt="faq" src="https://github.com/user-attachments/assets/2248788d-1a78-417c-a883-81e870e1827a" />
+</p>
+
+<details>
+<summary>ℹ️ Does it HAVE to be one of the supported USB drives?</summary>
+
+> No, it does not **have** to be. But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+
+</details>
+<details>
+<summary>ℹ️ What are the minimum specs of the USB?</summary>
+
+> The USB needs to be at least:
+> - USB 3.1
+> - 400 MB/s Read Speed
+> - 110 MB/s Write Speed
+
+</details>
+<details>
+<summary>ℹ️ What format does the USB need to be?</summary>
+
+> It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br>
+> If you need to reformat your drive there are plenty of guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
+
+</details>
+<details>
+<summary>ℹ️ Can I still put my BOYG / Attract Videos etc on the USB?</summary>
+
+> Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! 
+> In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
+
+</details>
+
 
 <br>
 <br>
@@ -72,54 +118,11 @@ The USB stick needs to be formatted as exFAT (or FAT32). Most USBs will already 
 
 <img width="1035" height="207" alt="fast" src="https://github.com/user-attachments/assets/fddb628b-1bae-4358-b8f5-4761ec40144b" />
 
-
-## _What USB to buy_
-
-VPXs will work on most USB 3.0 drives, but it is highly recommended you use a USB drive specifically from the list of compatible USBs below:
-
-
-
-- Kingston DataTraveler Max 256GB [Amazon US](https://amzn.to/42Ygu1k) | [Amazon UK](https://www.amazon.co.uk/Kingston-DataTraveler-Type-Flash-256GB/dp/B0B57T5G5L/ref=sr_1_4?crid=315CRMHOUO8CK&dib=eyJ2IjoiMSJ9.nYs6eArqp1rbUN8HVL0fsZ4kolmlWN0y4wxwPyShbfMFaMKUw-Ut6_S3xVTQj_uWsPJty-dpt_AqZBCploj1yKOhnEop_bhRtlDZqVPeVsN7ufr-dtCfuAIxSwepI83b2gh3kE-6faAqczA5jnctcV7pAVDA223BFw2xwLiNyA1cd3-H-TxtXgEEGqPrwCUZmHcp7tj9M4W7MH7L9w-UCmsRfKOkz9xn_9jp4uO_l94.KBdZLVfqvPpdn8UVwR3cntzEvzUKmrR0tspXU3h2lGs&dib_tag=se&keywords=Kingston%2BDataTraveler%2BMax%2B256GB&qid=1746177043&sprefix=kingston%2Bdatatraveler%2Bmax%2B256gb%2Caps%2C93&sr=8-4&th=1) | [Amazon CA](https://amzn.to/4ePtk9o)
-- Kingston DataTraveler Max 512GB [Amazon US](https://amzn.to/3ECtzFi) | [Amazon UK](https://www.amazon.co.uk/Kingston-DataTraveler-Type-Flash-256GB/dp/B0B57TXS4J/ref=sr_1_4?crid=315CRMHOUO8CK&dib=eyJ2IjoiMSJ9.nYs6eArqp1rbUN8HVL0fsZ4kolmlWN0y4wxwPyShbfMFaMKUw-Ut6_S3xVTQj_uWsPJty-dpt_AqZBCploj1yKOhnEop_bhRtlDZqVPeVsN7ufr-dtCfuAIxSwepI83b2gh3kE-6faAqczA5jnctcV7pAVDA223BFw2xwLiNyA1cd3-H-TxtXgEEGqPrwCUZmHcp7tj9M4W7MH7L9w-UCmsRfKOkz9xn_9jp4uO_l94.KBdZLVfqvPpdn8UVwR3cntzEvzUKmrR0tspXU3h2lGs&dib_tag=se&keywords=Kingston%2BDataTraveler%2BMax%2B256GB&qid=1746177043&sprefix=kingston%2Bdatatraveler%2Bmax%2B256gb%2Caps%2C93&sr=8-4&th=1) | [Amazon CA](https://amzn.to/3OBXgeK)
-- Samsung FIT 256GB Flash Drive [Amazon US](https://amzn.to/3ymA382) | [Amazon UK](https://www.amazon.co.uk/dp/B07HPX38XC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://amzn.to/3PbBBtZ)
-- Samsung FIT 512GB Flash Drive [Amazon US](https://amzn.to/46uLC9M) | [Amazon UK](https://www.amazon.co.uk/dp/B0CY5GCGY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://amzn.to/3QEc1hD)
-
-The benefits are 2 fold:
-1) The Read/Write speeds on these USBs are fantastic, so you will spend less time waiting for files to upload, and it will run smoother.
-2) It helps eliminate one potential issue if you did have any problems running a table.
-
 <br>
 <br>
 <br>
 <br>
 <br>
-
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
-
-<img width="1035" height="207" alt="formatted" src="https://github.com/user-attachments/assets/7c5e18f9-32e8-4bc1-8da9-cf443736b501" />
-
-
-## _Formatting the USB_
-
-> [!NOTE]
-> Most USBs will already come in the right format. So you can skip this step entirely if so!
-
-The USB stick needs to be in EXFAT (or FAT32) format. 
-Most USB are already EXFAT or FAT32, but if they aren't you can format them using guides online. 
-
-Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
-
-<img width="1035" height="207" alt="faq" src="https://github.com/user-attachments/assets/743a6dfb-08d3-4f31-9cfa-e227276f0b93" />
 
 <br>
 

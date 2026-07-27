@@ -433,9 +433,9 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-<img alt="update popup" src="https://github.com/user-attachments/assets/0c8268c1-1738-4531-a959-f2e6523b4e66" />
-
 <img alt="update tab" src="https://github.com/user-attachments/assets/bdb04df6-3c8b-46c8-a87c-ba676146c222" />
+
+<img alt="update popup" src="https://github.com/user-attachments/assets/0c8268c1-1738-4531-a959-f2e6523b4e66" />
 
 
 <br>

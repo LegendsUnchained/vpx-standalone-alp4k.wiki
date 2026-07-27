@@ -11,6 +11,8 @@ Voted by the community members at the end of tournaments, or in rating surveys.
 
 <br>
 
+> As of Dec 16, 2025
+
 | Table | Rating (X/10) | Number of Votes
 |:------|:---------:|:---:|
 | [Attack from Mars, JP's (Bally 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-jpattackfrommars) | 10 | 1 vote |

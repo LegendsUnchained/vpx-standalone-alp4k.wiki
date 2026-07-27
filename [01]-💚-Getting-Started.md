@@ -160,9 +160,9 @@ You can find below the official supported list:
 
 # _Table Manager_
 
-Step two is installing the Table Manager (TM for short) onto your USB drive!
+Next we need to install the Table Manager (TM for short) onto your USB drive.
 
-All you need to do is plug your USB drive into your PC, visit the installation website below, and follow the steps to install the TM!
+To do this, first plug your USB drive into your PC. Then visit the installation website below, and follow the steps to install the TM!
 
 <br>
 

@@ -5,6 +5,8 @@
    - [USB FAQs](#usb-faqs)
 - [Step Two: Table Manager Install](#table-manager)
    - [Install FAQs](#tm-install-faqs)
+- [Step Three: Table Manager Update](#table-manager-update)
+   - [Update FAQs](#tm-update-faqs)
 
 [Jump to the bottom](#bottom)
 
@@ -145,11 +147,12 @@ You can find below the official supported list:
 <br>
 <br>
 
-<!-- LARGE GAP -->
+
+<!-- THIN GAP -->
 <p align="center">
 <picture>
-  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
-  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
 </picture>
 </p>
 
@@ -294,11 +297,12 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-<!-- LARGE GAP -->
+
+<!-- THIN GAP -->
 <p align="center">
 <picture>
-  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
-  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
 </picture>
 </p>
 

@@ -351,19 +351,13 @@ On the website and you can add / update / remove VPX tables, update software, an
 
 Last of all, we need to update the Table Manager, and the rest of the required software, before we start adding tables!
 
-Plug your USB into your 4KP. Make sure its the blue port at the back. 
-
-Next, navigate to `External Applications` on your 4KP and run the `Table Manager` app.
-
-You will see a URL on screen, navigate to that URL via your phone or PC.
-
-<br>
-
-Log into the Table Manager (username and password can be found below in the FAQs).
-
-Then go to the `Updates` tab on the left hand side, or click `Update` on the blue popup at the bottom. 
-
-Click `Update` on the `Table Manager`, `Bundle`, and the `Launcher`. 
+1. Plug your USB into the blue usb port on your 4KP
+2. Start the Table Manager app on your 4KP (`External Applications` > `Table Manager`)
+3. Open the website on your phone or PC
+4. Log in (details in FAQ)
+5. Go to the `Updates` tab
+6. Update each component 
+7. Close and reopen the Table Manager on your 4KP
 
 <br>
 

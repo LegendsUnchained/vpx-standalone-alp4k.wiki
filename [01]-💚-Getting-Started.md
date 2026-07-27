@@ -386,7 +386,71 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-> ...
+> **Step One)** Plug your USB into your 4KP. Make sure it's the blue USB port. 
+
+> **Step Two)** Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch`
+
+<br>
+
+<img alt="external applications tab" src="https://github.com/user-attachments/assets/f060e5d2-3563-4487-b3fb-d9cf0cca41c6" />
+
+<br>
+<br>
+
+<img alt="Table Manager" src="https://github.com/user-attachments/assets/c442f50c-9ed7-42fc-af16-7a06b0cbd846" />
+
+<br>
+<br>
+
+<img alt="Launch" src="https://github.com/user-attachments/assets/a5db435b-de24-4d01-966d-734dab218cc0" />
+
+
+<br>
+<br>
+<br>
+
+> **Step Three)** Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser
+
+<br>
+
+<img alt="table manager url" src="https://github.com/user-attachments/assets/cbde0e21-41c0-482f-9dc0-51630f0a3f43" />
+
+<br>
+<br>
+<br>
+
+> **Step Four)** Log into the TM using the below details: 
+
+<br>
+
+> Username: `legends`<br>
+> Password: `unchained`
+
+
+<br>
+
+> **Step Five)** Click on `Updates` (either the popup box or the tab menu on the left hand side)
+
+<br>
+
+<img alt="update popup" src="https://github.com/user-attachments/assets/0c8268c1-1738-4531-a959-f2e6523b4e66" />
+
+<img alt="update tab" src="https://github.com/user-attachments/assets/bdb04df6-3c8b-46c8-a87c-ba676146c222" />
+
+
+<br>
+<br>
+
+> **Step Six)** Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`
+
+<img alt="updates" src="https://github.com/user-attachments/assets/ea1a801b-de24-4113-a149-076b842e643b" />
+
+
+<br>
+<br>
+
+> **Step Seven)** Close and Reopen the Table Manager app on your 4KP!
+
 
 <br>
 <br>

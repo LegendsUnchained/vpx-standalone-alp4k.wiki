@@ -3,7 +3,7 @@
 **Table of Contents** 
 - [Step One: Get your USB](#get-your-usb)
    - [USB FAQs](#usb-faqs)
-- [Step Two: Table Manager Install](#table-manager)
+- [Step Two: Table Manager Install](#table-manager-install)
    - [Install FAQs](#tm-install-faqs)
 - [Step Three: Table Manager Update](#table-manager-update)
    - [Update FAQs](#tm-update-faqs)
@@ -187,7 +187,7 @@ You can find below the official supported list:
 <br>
 
 
-# _Table Manager_
+# _Table Manager Install_
 
 Next we need to install the Table Manager onto your USB drive.
 
@@ -347,17 +347,34 @@ On the website and you can add / update / remove VPX tables, update software, an
 
 <br>
 
-## _Connecting to the Table Manager_ 
+# _Table Manager Update_
 
-First things first, on your 4KP go to Settings > Attract Mode and DISABLE the attract mode in-table option. 
+Last of all, we need to update the Table Manager, and the rest of the required software, before we start adding tables!
 
-Run the `Table Manager` app on your 4KP. After a moment to load, you should see a URL on the screen. An example URL might look something like this: `http://168.1.0.240:9999` 
+Plug your USB into your 4KP. Make sure its the blue port at the back. 
 
-Keep this app running on your 4KP, and navigate to that URL on your PC/mobile.
+Next, navigate to `External Applications` on your 4KP and run the `Table Manager` app.
 
-Once the website loads, you will need to log in. You can find the username and password on Nixs post on #getting-started in the discord.
+You will see a URL on screen, navigate to that URL via your phone or PC.
 
-You should now be in the Table Manager! 
+<br>
+
+Log into the Table Manager (username and password can be found below in the FAQs).
+
+Then go to the `Updates` tab on the left hand side, or click `Update` on the blue popup at the bottom. 
+
+Click `Update` on the `Table Manager`, `Bundle`, and the `Launcher`. 
+
+<br>
+
+After that you are all set up to start installing tables via the Table Manager Wizard! 🎉
+
+<br>
+<br>
+
+> [!NOTE]
+> The `Table Manager` will not register it's been updated until you close and reopen the Table Manager app on your 4KP! <br>
+> Until then it will still say an update is needed. So close and reopen as soon as you get the chance.
 
 
 <br>
@@ -370,6 +387,29 @@ You should now be in the Table Manager!
 
 <img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
 
+<details>
+<summary>ℹ️ Step by step instructions? (w/ images)</summary>
+
+<br>
+
+> ...
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ What is the username/password for TM?</summary>
+
+<br>
+
+> Username: `legends`<br>
+> Password: `unchained`
+
+<br>
+<br>
+
+</details>
 <details>
 <summary>ℹ️ I can't connect to the TM website?</summary>
 

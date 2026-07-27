@@ -345,14 +345,6 @@ You should now be in the Table Manager!
 <br>
 <br>
 <br>
-
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
-
-## _Updating your files using Table Manager_ 
-
-
-
-
 <br>
 <br>
 <br>

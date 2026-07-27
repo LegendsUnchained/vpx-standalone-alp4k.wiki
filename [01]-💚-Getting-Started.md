@@ -275,7 +275,17 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 
 </details>
+<details>
+<summary>ℹ️ Direct install website link?</summary>
 
+<br>
+
+> [https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN](https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN)
+
+<br>
+<br>
+
+</details>
 
 <br>
 <br>

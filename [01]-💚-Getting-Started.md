@@ -147,7 +147,7 @@ You can find below the official supported list:
 </picture>
 </p>
 
-
+<!-- STEP TWO) TM -->
 <p align="center">
 <picture>
   <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/37eb1e41-96e3-4395-9211-0326b1c61d63">
@@ -286,60 +286,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 </picture>
 </p>
 
-
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
-
-## _How do I add the Table Manager to my USB?_ 
-
-**Step 1)** Plug your USB into your PC
-
-<br>
-
-**Step 2)** Go to the Table Manager installation website here: 
-
-<br>
-
-**Step 3)** Follow the instructions on screen to install the Table Manager:
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**a)** Click `Install to USB Drive` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**b)** Nativate to your USB drive folder and click `select folder` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<small>(you will get a warning if you select a PC drive)</small><br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c)** 
-
-
-<br>
-
-**Step 3)** Unplug your USB from your PC and now plug it into the 4KP, once mounted, you should see an `external applications` tab, with a `Table Manager` app within! 
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-
-![bg](https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848)
-
-
 <img width="1327" height="299" alt="step-three" src="https://github.com/user-attachments/assets/37edf009-2e88-4d1b-8009-c34daf1dda39" />
-
-
-
-# _Installing Table Manager_
 
 
 ## _Connecting to the Table Manager_ 

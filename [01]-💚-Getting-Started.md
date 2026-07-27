@@ -148,7 +148,13 @@ You can find below the official supported list:
 </p>
 
 
-<img width="1260" height="280" alt="step-two-tm" src="https://github.com/user-attachments/assets/1afc8eed-0f72-42d6-af4b-c44138d7a57c" />
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/37eb1e41-96e3-4395-9211-0326b1c61d63">
+  <img src="https://github.com/user-attachments/assets/1afc8eed-0f72-42d6-af4b-c44138d7a57c" alt="steps">
+</picture>
+</p>
+
 
 
 

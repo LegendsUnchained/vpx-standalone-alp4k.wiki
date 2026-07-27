@@ -12,7 +12,13 @@
 
 <br>
 
-![bg](https://github.com/user-attachments/assets/edad943a-5a85-4eaa-b369-0a1b275322f3)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 
 ## _What is VPX Standalone for 4KP?_
@@ -31,7 +37,14 @@ The main goals of the project:
 <br>
 <br>
 
-![bg](https://github.com/user-attachments/assets/edad943a-5a85-4eaa-b369-0a1b275322f3)
+
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 
 ## _Do you support the HDP?_
@@ -44,7 +57,14 @@ We are hoping to get HDP support soon enough though, keep an eye on this space!
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 
 ## _How does it work?_
@@ -67,7 +87,13 @@ Leveraging the 4KP's general loader functionality, and VPX Standalone's ability 
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 ## _Why isn't this public yet?_
 
@@ -85,7 +111,13 @@ Keep an eye on this space! 👀
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 ## _Can this replace my OTG PC / Buying Native 4KP Tables?_
 
@@ -107,7 +139,13 @@ This is the 'everyman' solution to VPX gameplay on the 4KP.
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 
 ## _So what exactly are we building here?_
@@ -148,7 +186,13 @@ Any useful fixes or changes we make are then passed back into the main VPXS buil
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 ## _What security is in place to protect the VPX community?_
 
@@ -166,7 +210,13 @@ Below are just a few of the ways we are taking security into consideration:
 <br>
 <br>
 
-![bg2](https://github.com/user-attachments/assets/b8ccd057-27b0-48be-9f23-073cce1df9e6)
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
 
 ## _Do I have to pay?_
 

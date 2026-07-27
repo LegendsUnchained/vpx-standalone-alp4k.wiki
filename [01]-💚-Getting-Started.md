@@ -1,6 +1,8 @@
 **Table of Contents** 
 - [Step One: Get your USB](#get-your-usb)
    - [USB FAQs](#usb-faqs)
+- [Step Two: Installing Table Manager](#table-manager)
+   - [Install FAQs](#tm-install-faqs)
 
 <br>
 <br>

@@ -162,20 +162,99 @@ You can find below the official supported list:
 
 Step two is installing the Table Manager (TM for short) onto your USB drive!
 
-The Table Manager is an application you run directly on your 4KP, which loads a website. <br>
-You then connect to the website on your phone or PC, and from there you can add/remove/update your VPX tables, update your VPXS software, and many other things!
-
-<br>
-
 All you need to do is plug your USB drive into your PC, visit the installation website below, and follow the steps to install the TM!
 
-[website link](https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN)
+<br>
 
+> [!NOTE]
+> The Table Manager is an app you run directly on your 4KP, which loads a website. <br>
+Visit the website on your mobile or PC, and you can add / update / remove VPX tables, update software, and much more!
+
+<br>
+
+<a href="https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN" > 
+<img width="855" height="279" alt="https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN" src="https://github.com/user-attachments/assets/05efad59-8205-4b8b-bc7b-6c3174e5ffe2" />
+</a>
 
 
 <br>
 <br>
 <br>
+<br>
+
+
+<a id="tm-install-faqs"></a>
+
+<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
+
+<details>
+<summary>ℹ️ Is </summary>
+
+<br>
+
+<img alt="1" src="https://github.com/user-attachments/assets/83b6fb85-8cc4-4651-bf8b-accc5b83c665" />
+
+> No, it does not **have** to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ What are the minimum specs of the USB?</summary>
+
+<br>
+
+> The USB needs to be at least:
+> - USB 3.1
+> - 400 MB/s Read Speed
+> - 110 MB/s Write Speed
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ What format does the USB need to be?</summary>
+
+<br>
+
+> It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br><br>
+> If you need to reformat your drive there are plenty of guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ Can I still put my BOYG / Attract Videos etc on the USB?</summary>
+
+<br>
+
+> Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! <br><br> 
+> In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
+
+<br>
+<br>
+
+</details>
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<!-- LARGE GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
+  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
+</picture>
+</p>
+
 
 ![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
 

@@ -203,7 +203,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<img alt="1" src="https://github.com/user-attachments/assets/83b6fb85-8cc4-4651-bf8b-accc5b83c665" />
+<img alt="step 1" src="https://github.com/user-attachments/assets/83b6fb85-8cc4-4651-bf8b-accc5b83c665" />
 
 <br>
 <br>
@@ -213,7 +213,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<img width="708" height="490" alt="2" src="https://github.com/user-attachments/assets/0c740b15-a356-4634-a990-96fd4d7f5065" />
+<img alt="step 2" src="https://github.com/user-attachments/assets/0c740b15-a356-4634-a990-96fd4d7f5065" />
 
 
 <br>
@@ -224,7 +224,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<img width="455" height="156" alt="3" src="https://github.com/user-attachments/assets/0f6b3185-8846-4267-8d41-ab75ad236632" />
+<img alt="step 3" src="https://github.com/user-attachments/assets/0f6b3185-8846-4267-8d41-ab75ad236632" />
 
 <br>
 <br>
@@ -234,7 +234,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<img width="676" height="839" alt="4" src="https://github.com/user-attachments/assets/0e86f33d-e800-45ed-9384-5190c035063e" />
+<img alt="step 4" src="https://github.com/user-attachments/assets/0e86f33d-e800-45ed-9384-5190c035063e" />
 
 <br>
 <br>
@@ -244,7 +244,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<img width="604" height="821" alt="5" src="https://github.com/user-attachments/assets/0726616c-ba35-41c6-9eab-4c1d32d0db0b" />
+<img alt="step 5" src="https://github.com/user-attachments/assets/0726616c-ba35-41c6-9eab-4c1d32d0db0b" />
 
 <br>
 <br>
@@ -255,12 +255,12 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<img width="620" height="698" alt="6" src="https://github.com/user-attachments/assets/e41f71ed-8be9-4c1c-afb0-aadafdd88456" />
+<img alt="step 6" src="https://github.com/user-attachments/assets/e41f71ed-8be9-4c1c-afb0-aadafdd88456" />
 
 <br>
 <br>
 
-<img width="289" height="159" alt="7" src="https://github.com/user-attachments/assets/e55020f2-47f3-4180-8607-1f8a229eff6d" />
+<img alt="step 7" src="https://github.com/user-attachments/assets/e55020f2-47f3-4180-8607-1f8a229eff6d" />
 
 <br>
 <br>

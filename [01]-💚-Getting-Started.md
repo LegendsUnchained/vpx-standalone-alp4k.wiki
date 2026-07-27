@@ -172,7 +172,7 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 
 <br>
 
-<a href="https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN" > 
+<a href="https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN" target="_blank" > 
 <img width="855" height="279" alt="https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN" src="https://github.com/user-attachments/assets/05efad59-8205-4b8b-bc7b-6c3174e5ffe2" />
 </a>
 

@@ -158,16 +158,19 @@ You can find below the official supported list:
 
 
 
-# _Installing Table Manager_
+# _Table Manager_
+
+Step two is installing the Table Manager (TM for short) onto your USB drive!
+
+The Table Manager is an application you run directly on your 4KP, which loads a website. <br>
+You then connect to the website on your phone or PC, and from there you can add/remove/update your VPX tables, update your VPXS software, and many other things!
 
 <br>
 
-![bg2](https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63)
+All you need to do is plug your USB drive into your PC, visit the installation website below, and follow the steps to install the TM!
 
-## _What is the Table Manager?_
+[website link](https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN)
 
-The Table Manager is an application that you run on your 4KP, which produces a URL for you to navigate to on your PC/mobile. 
-Once on the website, you will have all the functions you need to add/manage/remove/repair VPXS tables on your USB!
 
 
 <br>

@@ -20,6 +20,7 @@ _**Reboot:** <br>A great take on the classic game that most know from Win95! Ama
 
 <br>
 <br>
+<br>
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
@@ -29,6 +30,7 @@ _**pointdablame:** <br>A great theme to begin with, and the breadth of goals and
 
 _**Onegoodball:** <br>Very funny if you don't mind the language. Playfield is so sharp, and bright. Easy to follow along to the call outs._
 
+<br>
 <br>
 <br>
 
@@ -42,6 +44,7 @@ _**shaver:** <br>Real showcase on the 4KP, proving you can have PuP-Pack video o
 
 <br>
 <br>
+<br>
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
@@ -51,6 +54,7 @@ _**pointdablame:** <br>A true classic that isn't just nostalgia. Fire it up to t
 
 _**Anonymous:** <br>Nostalgia is a hell of a drug. And I hate Rudy so much. On the VPX everything is just so easy to see even thought the  resolution is turned down. It plays so nice. Its fair the gap isnt too big. It doesnt kill you for attempting a shot and failing. - QUIT PLAYING WITH THE CLOCK!!_
 
+<br>
 <br>
 <br>
 
@@ -65,6 +69,7 @@ _**Ominous Osie 🌸:** <br>This table is absolutely incredible, it is the perfe
 
 <br>
 <br>
+<br>
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
@@ -72,6 +77,7 @@ _**[Baywatch (Sega 1995)](https://github.com/LegendsUnchained/vpx-standalone-alp
 
 _**Ominous Osie 🌸:** <br>Probably the single best table Sega produced! Fantastic theme integration, music, and layout, one of the best tables out there for a casual fun time! Contains the 'Shark Flipper', from which Stern's Jaws took major inspiration!_
 
+<br>
 <br>
 <br>
 
@@ -83,6 +89,7 @@ _**AtlasBearsAll:** <br>A spot-on recreation of one of the perennial favorites f
 
 <br>
 <br>
+<br>
 
 ![bg-top](https://github.com/user-attachments/assets/38ac4862-c36a-4225-b423-f999f6130b5e)
 
@@ -90,6 +97,7 @@ _**[JP's Ghostbusters Slimer (Original 2023)](https://github.com/LegendsUnchaine
 
 _**AtlasBearsAll:** <br>Considered to be one of the more difficult real world pins, this virtual version, built on the real table’s code, holds true to its predecessor’s reputation.  Large flipper gaps, unrelenting shots, and the Scoleri Brothers pop-up targets all contribute to the difficulty of this table.  Don’t let that scare you off though, this table has great movie assets with hilarious call outs, beautiful artwork, and exceptionally fun, if not challenging, modes. “We came. We saw. We kicked its ass.”_
 
+<br>
 <br>
 <br>
 

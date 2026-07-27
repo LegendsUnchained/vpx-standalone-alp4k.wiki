@@ -173,11 +173,11 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 <br>
 
 <a href="https://youtu.be/eBGIQ7ZuuiU?si=N5Ez3e3mOnznytBN" target="_blank" > 
-
 <picture>
   <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/ded7bcf9-088f-4069-8f93-4aaa686716a5">
   <img src="https://github.com/user-attachments/assets/05efad59-8205-4b8b-bc7b-6c3174e5ffe2" alt="steps">
 </picture>
+</a>
 
 <br>
 <br>

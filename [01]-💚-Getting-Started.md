@@ -68,6 +68,16 @@
 </p>
 
 
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+<br>
+
 # Get Your USB
 
 Step one is very simple, buy a USB stick! 
@@ -165,6 +175,15 @@ You can find below the official supported list:
 </p>
 
 
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+<br>
 
 
 # _Table Manager_
@@ -308,6 +327,15 @@ On the website and you can add / update / remove VPX tables, update software, an
 
 <img width="1327" height="299" alt="step-three" src="https://github.com/user-attachments/assets/37edf009-2e88-4d1b-8009-c34daf1dda39" />
 
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+<br>
 
 ## _Connecting to the Table Manager_ 
 

@@ -317,11 +317,29 @@ Once the website loads, you will need to log in. You can find the username and p
 
 You should now be in the Table Manager! 
 
-Troubleshooting:
-- Verify you have completely disabled In-table Attract Mode on your 4KP
-- Make sure the app is still running on your 4KP while you are trying to access the website
-- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL. 
-- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network.
+
+<br>
+<br>
+<br>
+<br>
+
+
+<a id="tm-update-faqs"></a>
+
+<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
+
+<details>
+<summary>ℹ️ I can't connect to the TM website?</summary>
+
+<br>
+
+> Troubleshooting: <br>
+> - Make sure the app is still running on your 4KP while you are trying to access the website. <br>
+> - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br>
+> - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br>
+> - Verify you have completely disabled In-table Attract Mode on your 4KP. <br>
+
+</details>
 
 
 <br>

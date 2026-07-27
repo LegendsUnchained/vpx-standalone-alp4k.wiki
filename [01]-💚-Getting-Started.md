@@ -1,8 +1,12 @@
+<a id="top"></a>
+
 **Table of Contents** 
 - [Step One: Get your USB](#get-your-usb)
    - [USB FAQs](#usb-faqs)
 - [Step Two: Table Manager Install](#table-manager)
    - [Install FAQs](#tm-install-faqs)
+
+[Jump to the bottom](#bottom)
 
 <br>
 <br>
@@ -326,7 +330,9 @@ Troubleshooting:
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

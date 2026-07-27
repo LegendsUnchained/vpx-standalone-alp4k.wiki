@@ -54,10 +54,7 @@
 </picture>
 </p>
 
-
 <br>
-<br>
-
 
 <!-- STEP ONE USB -->
 <p align="center">
@@ -67,6 +64,7 @@
 </picture>
 </p>
 
+<br>
 
 <!-- THIN GAP -->
 <p align="center">
@@ -166,6 +164,8 @@ You can find below the official supported list:
 </picture>
 </p>
 
+<br>
+
 <!-- STEP TWO) TM -->
 <p align="center">
 <picture>
@@ -174,6 +174,7 @@ You can find below the official supported list:
 </picture>
 </p>
 
+<br>
 
 <!-- THIN GAP -->
 <p align="center">
@@ -325,7 +326,16 @@ On the website and you can add / update / remove VPX tables, update software, an
 </picture>
 </p>
 
-<img width="1327" height="299" alt="step-three" src="https://github.com/user-attachments/assets/37edf009-2e88-4d1b-8009-c34daf1dda39" />
+<br>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/9cf61a4d-1d3b-4436-ba00-9b1a9bc8014e">
+  <img src="https://github.com/user-attachments/assets/37edf009-2e88-4d1b-8009-c34daf1dda39" alt="steps">
+</picture>
+</p>
+
+<br>
 
 <!-- THIN GAP -->
 <p align="center">

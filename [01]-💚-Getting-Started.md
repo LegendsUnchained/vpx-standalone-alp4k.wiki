@@ -337,7 +337,7 @@ You should now be in the Table Manager!
 > - Make sure the app is still running on your 4KP while you are trying to access the website. <br>
 > - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br>
 > - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br>
-> - Verify you have completely disabled In-table Attract Mode on your 4KP. <br>
+> - Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br>
 
 </details>
 

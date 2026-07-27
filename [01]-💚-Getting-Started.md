@@ -190,14 +190,81 @@ Visit the website on your mobile or PC, and you can add / update / remove VPX ta
 <img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
 
 <details>
-<summary>ℹ️ Is </summary>
+<summary>ℹ️ Step by step instructions? (w/ images)</summary>
+
+<br>
+
+
+> **Step One)** Plug your USB into your PC, and visit the website above
+
+<br>
+
+> **Step Two)** Click `Install to USB Drive`
 
 <br>
 
 <img alt="1" src="https://github.com/user-attachments/assets/83b6fb85-8cc4-4651-bf8b-accc5b83c665" />
 
-> No, it does not **have** to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+<br>
+<br>
+<br>
 
+> **Step Three)** Navigate to your USB drive, and click `Select Folder`
+
+<br>
+
+<img width="708" height="490" alt="2" src="https://github.com/user-attachments/assets/0c740b15-a356-4634-a990-96fd4d7f5065" />
+
+
+<br>
+<br>
+<br>
+
+> **Step Four)** Allow the Browser write permissions if it asks
+
+<br>
+
+<img width="455" height="156" alt="3" src="https://github.com/user-attachments/assets/0f6b3185-8846-4267-8d41-ab75ad236632" />
+
+<br>
+<br>
+<br>
+
+> **Step Five)** We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here`
+
+<br>
+
+<img width="676" height="839" alt="4" src="https://github.com/user-attachments/assets/0e86f33d-e800-45ed-9384-5190c035063e" />
+
+<br>
+<br>
+<br>
+
+> **Step Six)** Wait for the installer to do it's magic!
+
+<br>
+
+<img width="604" height="821" alt="5" src="https://github.com/user-attachments/assets/0726616c-ba35-41c6-9eab-4c1d32d0db0b" />
+
+<br>
+<br>
+<br>
+
+> **Step Seven)** Once it's done, you are good to go! <br>
+> Don't forget to safely remove your USB!
+
+<br>
+
+<img width="620" height="698" alt="6" src="https://github.com/user-attachments/assets/e41f71ed-8be9-4c1c-afb0-aadafdd88456" />
+
+<br>
+<br>
+
+<img width="289" height="159" alt="7" src="https://github.com/user-attachments/assets/e55020f2-47f3-4180-8607-1f8a229eff6d" />
+
+<br>
+<br>
+<br>
 <br>
 <br>
 

@@ -315,6 +315,8 @@ You can return back to this page later if needed so don't worry too much.
 
 <br>
 <br>
+<br>
+<br>
 
 > **Step Two)** After logging in, click `Download`. You can see here the version matches the one from the Wizard page.
 
@@ -322,12 +324,15 @@ You can return back to this page later if needed so don't worry too much.
 
 <br>
 <br>
+<br>
+<br>
 
 > **Step Three)** Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `DirectB2S` row
 
 <img  alt="dmd" src="https://github.com/user-attachments/assets/c2a357f5-d374-4db2-b339-43d68e749c12" />
 
-
+<br>
+<br>
 <br>
 <br>
 
@@ -340,11 +345,15 @@ You can return back to this page later if needed so don't worry too much.
 
 <br>
 <br>
+<br>
+<br>
 
 > **Step Five)** Back on the Table Manager Wizard page, click the `🌍︎ VPForum` button on the `ROM` row
 
 <img alt="rom" src="https://github.com/user-attachments/assets/99551507-ee5b-47fa-b771-26634922dc8f" />
 
+<br>
+<br>
 <br>
 <br>
 
@@ -359,7 +368,8 @@ You can return back to this page later if needed so don't worry too much.
 
 <img alt="pin2" src="https://github.com/user-attachments/assets/fcd03624-525d-42b9-815f-fd6e73fe4797" />
 
-
+<br>
+<br>
 <br>
 <br>
 
@@ -370,6 +380,8 @@ You can return back to this page later if needed so don't worry too much.
 <img alt="pin2-1" src="https://github.com/user-attachments/assets/1b39c2fb-9fb6-4dfe-bdf4-363eb564e844" />
 <img alt="pin2-2" src="https://github.com/user-attachments/assets/276aa00e-f3bc-44e4-9b29-3710a183c7ea" />
 
+<br>
+<br>
 <br>
 <br>
 

@@ -18,6 +18,25 @@
 </p>
 
 
+
+<!-- STEP ONE -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/79f47159-f8c3-4054-87f5-f43f910124c1">
+  <img src="https://github.com/user-attachments/assets/7d5ae4f1-0e65-42f7-b7e8-fa0f37a8a60f" alt="step one">
+</picture>
+</p>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
 Launch the Table Manager
 
 Click 'Add Table' 

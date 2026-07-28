@@ -6,7 +6,7 @@
    - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
    - [[AAFactor] - Performance](#AAFactor---Performance)
    - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing) <br><br>
-- [Update Ball Image](#update-ball-image) <br><br>
+- [Update Ball Image](#update-ball-image) 
 - [Resume Countdown Timer](#resume-countdown-timer) <br><br>
 - [POV](#pov)
    - [How to Edit the POV](#how-to-edit-the-pov)

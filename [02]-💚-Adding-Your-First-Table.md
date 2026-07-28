@@ -36,8 +36,15 @@
 </picture>
 </p>
 
+<br>
+<br>
 
-Launch the Table Manager
+> [!TIP]
+> Tables are added via the Table Manager. <br> [Click here if you are unsure how to launch the app and connect!](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Getting-Started#table-manager-update)
+
+<br>
+<br>
+
 
 Click 'Add Table' 
 

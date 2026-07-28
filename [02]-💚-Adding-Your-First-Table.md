@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 **Table of Contents** 
-- [Step one: Select a Table](#choose-your-table)
+- [Step One: Select a Table](#choose-your-table)
    - [FAQs](#select-faqs)
 
 [Jump to the bottom](#bottom)

@@ -18,6 +18,12 @@
 </p>
 
 
+Launch the Table Manager
+
+Click 'Add Table' 
+
+
+Select a [legendary table you couldn't live without](https://pinside.com/pinball/machine/godzilla/ratings)
 
 
 

@@ -23,7 +23,7 @@ Launch the Table Manager
 Click 'Add Table' 
 
 
-Select a [legendary table you couldn't live without](https://pinside.com/pinball/machine/godzilla/ratings)
+Select Pinsides #1 rated table of all time [Godzilla](https://pinside.com/pinball/machine/godzilla/ratings)
 
 
 

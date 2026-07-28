@@ -280,6 +280,10 @@ You can return back to this page later if needed so don't worry too much.
 
 <br>
 
+Once done, click `Next` at the bottom right of the screen!
+
+<br>
+
 > [!TIP]
 > Most websites will require you to be **logged in** to download the files. <br> 
 > If this is your first time on one of the sites, create an account!

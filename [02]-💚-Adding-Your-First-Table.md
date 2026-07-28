@@ -18,6 +18,28 @@
 </p>
 
 
+<!-- First Table -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/717edeac-f285-400d-90d8-18a0178892f3">
+  <img src="https://github.com/user-attachments/assets/15ddf9b1-a517-478c-9ed3-deb48852cee5" alt="first table">
+</picture>
+</p>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
 
 <!-- STEP ONE -->
 <p align="center">

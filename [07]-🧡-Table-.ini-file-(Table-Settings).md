@@ -115,6 +115,22 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
+# _Update Ball Image_
+
+```
+[Player]
+OverwriteBallImage = 1
+BallImage = png_magic_ball.png
+```
+
+<br>
+<br>
+<br>
+<br>
+
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
+
 # _Resume Countdown Timer_
 
 Pause menu now has a countdown timer when you un-pause. 

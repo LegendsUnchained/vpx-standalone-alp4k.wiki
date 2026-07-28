@@ -30,7 +30,6 @@
 <br>
 <br>
 <br>
-<br>
 
 <!-- THIN GAP -->
 <p align="center">

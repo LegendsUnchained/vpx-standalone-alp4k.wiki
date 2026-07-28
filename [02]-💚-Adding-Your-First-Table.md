@@ -263,6 +263,127 @@ Then click `Continue`
 </picture>
 </p>
 
+<br>
+
+# Download the Files
+
+
+On the second page of the Wizard, you will be given download links to the various files needed for the install. 
+
+Each download links comes with a description / version text to help you find the exact file you need. 
+
+<br>
+
+If you still aren't sure what specific files to download, then download them all on the link. 
+
+You can return back to this page later if needed so don't worry too much.
+
+<br>
+
+> [!TIP]
+> Most websites will require you to be **logged in** to download the files. <br> 
+> If this is your first time on one of the sites, create an account!
+
+<br>
+
+<img alt="5" src="https://github.com/user-attachments/assets/239f6a56-f134-4973-acda-58394ccba2ac" />
+
+
+<br>
+<br>
+<br>
+<br>
+
+<br>
+<br>
+<br>
+<br>
+
+
+<a id="download-faqs"></a>
+
+<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
+
+<details>
+<summary>ℹ️ Step by step instructions? (w/ images)</summary>
+
+<br>
+
+> **Step One)** Click the `🌍︎ VPForum` button on the `VPX` row
+
+<img alt="1" src="https://github.com/user-attachments/assets/ef05733c-9578-46e7-946f-478791ab9851" />
+
+<br>
+<br>
+
+> **Step Two)** After logging in, click `Download`. You can see here the version matches the one from the Wizard page.
+
+<img alt="2" src="https://github.com/user-attachments/assets/baf1de31-40b8-4736-a535-799e31837d53" />
+
+<br>
+<br>
+
+> **Step Three)** Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `DirectB2S` row
+
+<img  alt="dmd" src="https://github.com/user-attachments/assets/c2a357f5-d374-4db2-b339-43d68e749c12" />
+
+
+<br>
+<br>
+
+> **Step Four)** After logging in, click the main `Download` button and then the `Download` button for our specific file. <br>
+> You can see here the version matches the one from the Wizard page.
+
+<img alt="dmd-2" src="https://github.com/user-attachments/assets/13e64014-c258-42b9-927d-2bca343f8647" />
+
+<img alt="dmd-3" src="https://github.com/user-attachments/assets/5643486b-3c9c-4ed3-a77a-ae910c8f9cab" />
+
+<br>
+<br>
+
+> **Step Five)** Back on the Table Manager Wizard page, click the `🌍︎ VPForum` button on the `ROM` row
+
+<img alt="rom" src="https://github.com/user-attachments/assets/99551507-ee5b-47fa-b771-26634922dc8f" />
+
+<br>
+<br>
+
+> **Step Six)** Click `Download`. You can see here the version matches the one from the Wizard page.
+
+<img alt="rom-1" src="https://github.com/user-attachments/assets/dbf85bb9-a40c-4832-b9b1-e8aed328b106" />
+
+<br>
+<br>
+
+> **Step Seven)** Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `Pin2DMD` row
+
+<img alt="pin2" src="https://github.com/user-attachments/assets/fcd03624-525d-42b9-815f-fd6e73fe4797" />
+
+
+<br>
+<br>
+
+> **Step Eight)** Click the main `Download` button and then the `Download` button for our specific files. <br>
+> You can see here the version matches the one from the Wizard page. <br><br>
+> For Pin2DMD you need **both** the `.pal` and the `.vni` files
+
+<img alt="pin2-1" src="https://github.com/user-attachments/assets/1b39c2fb-9fb6-4dfe-bdf4-363eb564e844" />
+<img alt="pin2-2" src="https://github.com/user-attachments/assets/276aa00e-f3bc-44e4-9b29-3710a183c7ea" />
+
+<br>
+<br>
+
+> **Step Nine)** Back on the Table Manager Wizard page, click `Next`
+
+<img alt="6" src="https://github.com/user-attachments/assets/b1f1c59c-bc2c-45f4-90d9-6689e759f3e7" />
+
+<br>
+<br>
+<br>
+<br>
+
+
+</details>
 
 
 <br>

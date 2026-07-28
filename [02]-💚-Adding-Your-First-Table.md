@@ -37,19 +37,53 @@
 </p>
 
 <br>
-<br>
 
 > [!TIP]
 > Tables are added via the Table Manager. <br> [Click here if you are unsure how to launch the app and connect!](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Getting-Started#table-manager-update)
 
 <br>
+
+# Choose your Table
+
+
+Click `Add Table` to enter the **Table Manager Wizard**. 
+
+This is a form that helps you install VPX tables easily!
+
+<br> 
+
+In the centre of the page, you will see a drop-down box. Here you can scroll through the available table list, or type to search.
+
+<br> 
+
+Choose a table to install. 
+
+For this demo I've selected Pinsides [#1 rated table](https://pinside.com/pinball/top-100) of all time... [Godzilla !!](https://pinside.com/pinball/machine/godzilla/ratings) <br> 
+
+
+<br> 
+
+Then click `Continue`
+
+<br> 
+
+<img alt="select table" src="https://github.com/user-attachments/assets/e0aadbf5-a1a6-4db1-a5bc-b911f69cf1f2" />
+
+<br>
+<br>
+<br>
 <br>
 
 
-Click 'Add Table' 
+
+<br>
+<br>
 
 
-Select Pinsides #1 rated table of all time [Godzilla](https://pinside.com/pinball/machine/godzilla/ratings)
+<br>
+<br>
+
+
 
 
 

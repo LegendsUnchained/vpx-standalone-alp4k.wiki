@@ -199,12 +199,35 @@ Then click `Continue`
 
 <br>
 <br>
-
-
 <br>
 <br>
 
 
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
+<!-- STEP TWO-->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/20699686-09b4-444f-b43a-b66017fc5c4e">
+  <img src="https://github.com/user-attachments/assets/d98ef614-0681-4bb0-a1c5-39554a544fcb" alt="step two">
+</picture>
+</p>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
 
 
 

@@ -26,10 +26,20 @@
 </picture>
 </p>
 
+<!-- Steps -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/2b9d3082-a516-40c1-b527-246f040486f8">
+  <img src="https://github.com/user-attachments/assets/791b8378-4fee-405c-97a1-44690264fe2e" alt="first table">
+</picture>
+</p>
+
+
 <br>
 <br>
 <br>
 <br>
+
 
 <!-- THIN GAP -->
 <p align="center">

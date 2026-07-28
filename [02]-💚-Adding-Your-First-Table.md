@@ -104,7 +104,6 @@ Then click `Continue`
 <br>
 <br>
 <br>
-
 <br>
 <br>
 <br>
@@ -297,12 +296,10 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 <br>
-
 <br>
 <br>
 <br>
 <br>
-
 
 <a id="download-faqs"></a>
 

@@ -26,14 +26,14 @@
 </picture>
 </p>
 
+
 <!-- Steps -->
 <p align="center">
 <picture>
-  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/2b9d3082-a516-40c1-b527-246f040486f8">
-  <img src="https://github.com/user-attachments/assets/791b8378-4fee-405c-97a1-44690264fe2e" alt="first table">
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/4170dccc-b9ac-44b4-8630-0c1757780cda">
+  <img src="https://github.com/user-attachments/assets/9eb65780-f166-4462-a3fe-f25a0646f958" alt="steps">
 </picture>
 </p>
-
 
 <br>
 <br>

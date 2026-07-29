@@ -498,6 +498,17 @@ Once done, click `Next` at the bottom right of the screen!
 
 This is the page where you upload those downloaded files.
 
+Click each input, and select the file you downloaded. 
+
+If at any point you get confused, you can use the `Previous` button at the bottom left to go back to the downloads page and re-read the descriptions.
+
+If you select the wrong file, you will get a red warning. Give it a few goes before giving up, it's easy to make a simple mistake here!
+
+<br>
+
+Once done, click `Next` at the bottom right of the screen!
+
+<br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/7d8d3a3f-d343-441a-9f74-0b04c43818d4" />
 

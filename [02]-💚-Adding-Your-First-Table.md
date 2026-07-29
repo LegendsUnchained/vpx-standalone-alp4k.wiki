@@ -3,6 +3,10 @@
 **Table of Contents** 
 - [Step One: Select a Table](#choose-your-table)
    - [FAQs](#select-faqs)
+- [Step Two: Download Files](#download-the-files)
+   - [FAQs](#download-faqs)
+- [Step Three: Upload Files](#upload-the-files)
+   - [FAQs](#upload-faqs)
 
 [Jump to the bottom](#bottom)
 
@@ -523,7 +527,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-<a id="download-faqs"></a>
+<a id="upload-faqs"></a>
 
 <img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
 

@@ -21,8 +21,9 @@
 
 
 > [!WARNING]
-> This project moves fast, and so some of the screenshots / info may not match what you see. <br>
-> For the most part though the information is still applicable.
+> **This project moves fast!** <br>
+> Some of the screenshots / info may not match exactly what you see. <br>
+> Don't be put off however, for the most part the info is still applicable.
 
 <br>
 <br>

@@ -660,6 +660,15 @@ Once done, click `Next` at the bottom right of the screen!
 
 </details>
 
+<details>
+<summary>ℹ️ I downloaded 'Pin2DMD' but it's asking for 'PAL'/'VNI'?</summary>
+
+<br>
+
+> Pin2DMD uses the `.pal` and `.vni` files to colour the DMD. <br>
+> Those 2 files are the ones you need to download and upload.
+
+</details>
 
 
 <br>

@@ -586,8 +586,55 @@ Once done, click `Next` at the bottom right of the screen!
 
 <img alt="image" src="https://github.com/user-attachments/assets/ad91fc2e-cf8b-4332-bb2e-7931118831ec" />
 
+<br>
+<br>
+
+> **Step Eight)** Click the `📄 Select PAL or archive` input under the `PAL File: *` title.
+
+<img alt="7" src="https://github.com/user-attachments/assets/3ca0d1f9-c0bf-455b-95f7-463beb07f19e" />
 
 <br>
+<br>
+
+> **Step Nine)** Select the `.pal` file `Godzilla.pal` and hit `Open`.<br>
+
+<img alt="image" src="https://github.com/user-attachments/assets/8df9ca0a-f39a-4a1a-adcd-57e416bd7ee6" />
+
+<img width="1406" height="908" alt="image" src="https://github.com/user-attachments/assets/7a445a76-d20a-436e-9c17-720603d13c6e" />
+
+
+<br>
+<br>
+
+> **Step Ten)** Click the `📄 Select VNI or archive` input under the `VNI File: *` title.
+
+<img  alt="9" src="https://github.com/user-attachments/assets/f8a7fe14-56e6-42ab-bdb3-56342146e2ad" />
+
+
+<br>
+<br>
+
+> **Step Eleven)** Select the `.vni` file `Godzilla.vni` and hit `Open`.<br>
+
+<img alt="image" src="https://github.com/user-attachments/assets/50840c68-3f3b-40bb-b5b5-034323d1f342" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/c416a331-5728-46c1-b0ad-e90bbf74c668" />
+
+
+<br>
+<br>
+
+> **Step Twelve)** Click `Install`!
+
+<img  alt="11" src="https://github.com/user-attachments/assets/5c491cbb-f1e8-49a1-b520-d21c44f6c66d" />
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
 </details>
 
 <br>

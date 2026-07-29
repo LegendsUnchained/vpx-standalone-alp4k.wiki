@@ -520,6 +520,82 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 <br>
+<br>
+<br>
+
+<a id="download-faqs"></a>
+
+<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
+
+<details>
+<summary>ℹ️ Step by step instructions? (w/ images)</summary>
+
+<br>
+
+> **Step One)** Click the `📄 Select .vpx or archive` input under the `VPX File: *` title.
+
+<img  alt="1" src="https://github.com/user-attachments/assets/f32bf93e-9764-4f38-a7d6-6e49d9e2f181" />
+
+<br>
+<br>
+
+> **Step Two)** Select the zip file containing the `.vpx` file `Godzilla (Sega 1998)3.1.vpx.zip` and hit `Open`.<br>
+> If you get a red error, try extracting the zip file and selecting the specific `.vpx` file within.
+
+<img alt="2" src="https://github.com/user-attachments/assets/047bd9e8-6065-4bd5-bbdc-0b8512608f92" />
+
+
+<br>
+<br>
+
+> **Step Three)** If you selected the right file, you will see the file name in green on the screen. 
+
+<img alt="2-b" src="https://github.com/user-attachments/assets/86c11888-133c-45ce-b76f-bd3f8b6a9be6" />
+
+<br>
+<br>
+
+> **Step Four)** Click the `📄 Select DirectB2S or archive` input under the `DirectB2S File: *` title.
+
+<img alt="3" src="https://github.com/user-attachments/assets/a4be28fe-e204-4539-aad8-1a92d18bd86e" />
+
+<br>
+<br>
+
+> **Step Five)** Select the zip file containing the `.DirectB2S` file `Godzilla (Sega 1998) full dmd.zip` and hit `Open`.<br>
+> If you get a red error, try extracting the zip file and selecting the specific `.DirectB2S` file within.
+
+<img  alt="image" src="https://github.com/user-attachments/assets/d9f3cccd-c727-48ec-b8c1-e066be21e4da" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/0451a043-5787-4093-be10-b078164c27ee" />
+
+
+<br>
+<br>
+
+> **Step Six)** Click the `📄 Select ROM` input under the `ROM File: *` title.
+
+<img alt="5" src="https://github.com/user-attachments/assets/16404817-14da-42a8-88a6-2ead7689f924" />
+
+<br>
+<br>
+
+> **Step Seven)** Select the ROM zip file `godzilla.zip` and hit `Open`.<br>
+
+<img  alt="image" src="https://github.com/user-attachments/assets/649d726d-dfde-45e6-ae44-ce2979575b07" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/ad91fc2e-cf8b-4332-bb2e-7931118831ec" />
+
+
+<br>
+</details>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <hr>
 
 [Back to the top](#top)

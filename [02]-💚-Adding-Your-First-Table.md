@@ -450,14 +450,58 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 <br>
-
-
-
-
 <br>
 <br>
 
 </details>
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
+<!-- STEP THREE-->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/096c1a9f-de87-4574-95ab-adf4b6c87b98">
+  <img src="https://github.com/user-attachments/assets/f2071480-1da4-47df-9116-2d4c94d8a344" alt="step three">
+</picture>
+</p>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+<br>
+
+# Upload the Files
+
+
+This is the page where you upload those downloaded files.
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/7d8d3a3f-d343-441a-9f74-0b04c43818d4" />
+
+
 
 <br>
 <br>

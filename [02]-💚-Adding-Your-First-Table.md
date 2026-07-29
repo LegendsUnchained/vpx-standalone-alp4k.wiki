@@ -398,6 +398,22 @@ Once done, click `Next` at the bottom right of the screen!
 
 </details>
 <details>
+<summary>ℹ️ There is no link button on this row?</summary>
+
+<br>
+
+> Occasionally multiple components are found on a single download link. <br>
+> If this is the case, there won't be a download link, and instead it will tell you in the description where to find the file. <br><br>
+> In the below example, the `ROM` description says you can find the file within the `VPX` download link.
+
+<img alt="image" src="https://github.com/user-attachments/assets/919a0094-d83e-40ee-b2b7-9427f31671a5" />
+
+
+<br>
+<br>
+
+</details>
+<details>
 <summary>ℹ️ What do I do if a link is broken?</summary>
 
 <br>

@@ -23,7 +23,7 @@
 > [!WARNING]
 > **This project moves fast!** <br>
 > Some of the screenshots / info may not match exactly what you see. <br>
-> Don't be put off however, for the most part the info is still applicable.
+> Don't be put off, for the most part the info is still applicable.
 
 <br>
 <br>

@@ -397,7 +397,51 @@ Once done, click `Next` at the bottom right of the screen!
 
 
 </details>
+<details>
+<summary>ℹ️ What do I do if a link is broken?</summary>
 
+<br>
+
+> Click the `🔗 Report broken link` buttons next to the link button
+
+<img alt="image" src="https://github.com/user-attachments/assets/4f85c502-519d-45cc-92c9-841742504608" />
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ What do you do if the version is different on the link?</summary>
+
+<br>
+
+> Sometimes tables / backglasses / colour dmds get updated, and the version we want is not the version on the website. <br><br>
+> On VPForum there is a 'Previous versions' section at the bottom right.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f83341ea-2750-4d3f-857a-5768f89b5c92" />
+
+
+<br>
+<br>
+<br>
+
+> ON VPUniverse there is a 'View Changelog' button, that lets you see the previous versions. On each version will be a download link
+
+<img alt="image" src="https://github.com/user-attachments/assets/8e415eaf-2f5b-43b8-ab6e-a23b2d2094bd" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/11c48be9-e105-4c77-93cd-f1f8e300691e" />
+
+
+<br>
+<br>
+
+
+
+
+<br>
+<br>
+
+</details>
 
 <br>
 <br>

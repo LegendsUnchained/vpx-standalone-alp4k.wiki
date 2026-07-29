@@ -7,6 +7,8 @@
    - [FAQs](#download-faqs)
 - [Step Three: Upload Files](#upload-the-files)
    - [FAQs](#upload-faqs)
+- [Step Four: Install](#install)
+- [Step Five: Play!](#play)
 
 [Jump to the bottom](#bottom)
 
@@ -720,6 +722,59 @@ You've done the hard work! Now just sit back and let us handle the rest!
 
 
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
+<!-- STEP Five -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/2ffabe4e-a36e-43a3-a601-5c4542d92968">
+  <img src="https://github.com/user-attachments/assets/c24b4112-a506-4efc-90d5-04949d93e054" alt="step five">
+</picture>
+</p>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+<br>
+
+# Play!
+
+That's it! You should now have your very first VPX table on your 4KP! 
+
+Go back to your machine, and hit the `<<` button to exit out of the Table Manager
+
+<br>
+
+You should then see your table within the `External Applications` tab, next to the Table Manager!
+
+
+<img alt="drm_0_191-2026-07-29T13-44-47" src="https://github.com/user-attachments/assets/7174572d-e8ad-4092-88b8-9003ee0012f4" />
+
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>

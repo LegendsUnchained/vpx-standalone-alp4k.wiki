@@ -636,6 +636,31 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 
 </details>
+<details>
+<summary>ℹ️ [No matching file was found inside the archive] error?</summary>
+
+<br>
+
+> This means that the website couldn't file the file within the archive. <nr>
+> This may be because there are multiple of the same file type within the archive (multiple `.vpx` files for example) <br>
+> Or you selected the wrong zip file altogether. <br><br>
+> Double check you are selecting the right archive folder, and when in doubt unzip and select the specific file
+
+</details>
+<details>
+<summary>ℹ️ [File version mismatch] error?</summary>
+
+<br>
+
+> We check every file matches what we would expect. <br>
+> This error means you've selected a file we were not expecting. <br><br>
+> This could be for 2 reasons: <br>
+> 1: You selected the wrong file altogether. ie one for a different table<br>
+> 2: The file was updated by the author, in which case you need to get a previous version from the download page.
+
+</details>
+
+
 
 <br>
 <br>

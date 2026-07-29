@@ -17,6 +17,16 @@
    - [Serum File](#10---serum-file)
    - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
 
+
+<br>
+<br>
+
+
+> [!WARNING]
+> **This project moves fast!** <br>
+> Some of the screenshots / info may not match exactly what you see. <br>
+> Don't be put off, for the most part the info is still applicable.
+
 <br>
 <br>
 

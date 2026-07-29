@@ -681,6 +681,51 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 <br>
+
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
+<!-- STEP FOUR -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/aa097dfb-b132-4ef4-8ee5-a43d68806739">
+  <img src="https://github.com/user-attachments/assets/58a39668-2b6f-4128-8f7e-8ac824811d31" alt="step four">
+</picture>
+</p>
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+<br>
+
+# Install
+
+
+You've done the hard work! Now just sit back and let us handle the rest!
+
+<img alt="image" src="https://github.com/user-attachments/assets/acc06b6c-4267-400e-b249-955b2fddd4d6" />
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <hr>
 
 [Back to the top](#top)

@@ -600,7 +600,7 @@ Once done, click `Next` at the bottom right of the screen!
 
 <img alt="image" src="https://github.com/user-attachments/assets/8df9ca0a-f39a-4a1a-adcd-57e416bd7ee6" />
 
-<img width="1406" height="908" alt="image" src="https://github.com/user-attachments/assets/7a445a76-d20a-436e-9c17-720603d13c6e" />
+<img alt="image" src="https://github.com/user-attachments/assets/7a445a76-d20a-436e-9c17-720603d13c6e" />
 
 
 <br>

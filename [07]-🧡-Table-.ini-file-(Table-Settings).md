@@ -345,6 +345,10 @@ The below is an example of all (or most) available fields in a tables .ini file.
 
 This might not be 100% accurate as changes are being made constantly, but it will contain most fields you'd want to edit.
 
+> [!WARNING]
+> Do NOT copy/paste this whole ini anywhere! <br>
+> Doing so will break any future updates.
+
 
 ```
 ; #######################################################

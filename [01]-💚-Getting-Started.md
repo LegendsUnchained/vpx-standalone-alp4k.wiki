@@ -13,6 +13,15 @@
 <br>
 <br>
 
+> [!WARNING]
+> **VPXS IS STILL IN BETA!** <br>
+> If you are seeing this warning, that means we have not released this publicly yet! <br>
+> A public release is imminent, but in the mean time you must still join the beta to install. <br>
+> Information on joining the beta can be found [here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5Bxx%5D-%F0%9F%92%9A-Joining-the-Beta)
+
+<br>
+<br>
+
 <!-- LARGE GAP -->
 <p align="center">
 <picture>

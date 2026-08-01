@@ -91,10 +91,13 @@ Step one is very simple, buy a USB stick!
 
 You can find below the official supported list: 
 
-- Kingston DataTraveler Max 256GB [Amazon US](https://amzn.to/42Ygu1k) | [Amazon UK](https://www.amazon.co.uk/Kingston-DataTraveler-Type-Flash-256GB/dp/B0B57T5G5L/ref=sr_1_4?crid=315CRMHOUO8CK&dib=eyJ2IjoiMSJ9.nYs6eArqp1rbUN8HVL0fsZ4kolmlWN0y4wxwPyShbfMFaMKUw-Ut6_S3xVTQj_uWsPJty-dpt_AqZBCploj1yKOhnEop_bhRtlDZqVPeVsN7ufr-dtCfuAIxSwepI83b2gh3kE-6faAqczA5jnctcV7pAVDA223BFw2xwLiNyA1cd3-H-TxtXgEEGqPrwCUZmHcp7tj9M4W7MH7L9w-UCmsRfKOkz9xn_9jp4uO_l94.KBdZLVfqvPpdn8UVwR3cntzEvzUKmrR0tspXU3h2lGs&dib_tag=se&keywords=Kingston%2BDataTraveler%2BMax%2B256GB&qid=1746177043&sprefix=kingston%2Bdatatraveler%2Bmax%2B256gb%2Caps%2C93&sr=8-4&th=1) | [Amazon CA](https://amzn.to/4ePtk9o)
-- Kingston DataTraveler Max 512GB [Amazon US](https://amzn.to/3ECtzFi) | [Amazon UK](https://www.amazon.co.uk/Kingston-DataTraveler-Type-Flash-256GB/dp/B0B57TXS4J/ref=sr_1_4?crid=315CRMHOUO8CK&dib=eyJ2IjoiMSJ9.nYs6eArqp1rbUN8HVL0fsZ4kolmlWN0y4wxwPyShbfMFaMKUw-Ut6_S3xVTQj_uWsPJty-dpt_AqZBCploj1yKOhnEop_bhRtlDZqVPeVsN7ufr-dtCfuAIxSwepI83b2gh3kE-6faAqczA5jnctcV7pAVDA223BFw2xwLiNyA1cd3-H-TxtXgEEGqPrwCUZmHcp7tj9M4W7MH7L9w-UCmsRfKOkz9xn_9jp4uO_l94.KBdZLVfqvPpdn8UVwR3cntzEvzUKmrR0tspXU3h2lGs&dib_tag=se&keywords=Kingston%2BDataTraveler%2BMax%2B256GB&qid=1746177043&sprefix=kingston%2Bdatatraveler%2Bmax%2B256gb%2Caps%2C93&sr=8-4&th=1) | [Amazon CA](https://amzn.to/3OBXgeK)
-- Samsung FIT 256GB Flash Drive [Amazon US](https://amzn.to/3ymA382) | [Amazon UK](https://www.amazon.co.uk/dp/B07HPX38XC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://amzn.to/3PbBBtZ)
-- Samsung FIT 512GB Flash Drive [Amazon US](https://amzn.to/46uLC9M) | [Amazon UK](https://www.amazon.co.uk/dp/B0CY5GCGY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | [Amazon CA](https://amzn.to/3QEc1hD)
+- [Kingston DataTraveler Max 256GB](https://amzn.to/42Ygu1k)
+- [Kingston DataTraveler Max 512GB](https://amzn.to/3ECtzFi)
+- [Samsung FIT 256GB Flash Drive](https://amzn.to/3ymA382)
+- [Samsung FIT 512GB Flash Drive](https://amzn.to/46uLC9M)
+- [Amazon Basics 128GB USB Flash Drive](https://amzn.to/4w0KmX0)
+- [Amazon Basics 256GB USB Flash Drive](https://amzn.to/4pPivYq)
+- [Amazon Basics 512GB USB Flash Drive](https://amzn.to/4bqSrgn)
 
 <br>
 <br>

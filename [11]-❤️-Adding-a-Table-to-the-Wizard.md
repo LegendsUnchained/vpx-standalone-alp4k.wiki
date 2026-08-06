@@ -1259,7 +1259,8 @@ And ensure that both `Actions permissions` and `Workflow permissions` are set to
 <br>
 <br>
 
-Once that is sorted, you can go back to your yml files and commit them. Its best to commit these under `main`.
+Once that is sorted, you can go back to your yml files and commit them. <br>
+You can commit them onto a branch, but just remember if you have multiple branches with new ymls, you won't see every new table in a single release unless all the yml commits are merged onto one branch. 
 
 <br>
 

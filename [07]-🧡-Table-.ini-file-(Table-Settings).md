@@ -126,10 +126,13 @@ Once you have a ball image you want uploaded to the folder, use the following .i
 ```
 [Player]
 OverwriteBallImage = 1
-BallImage = ball.png
+BallImage = hd_pinball_v1.3.png
 ```
 
-To extract a ball image from another table:
+You can download a ball image from VPUniverse or VPForums, like here: 
+[HD ball graphic v1.3 by [baloo42](https://www.vpforums.org/index.php?showuser=97017)](https://www.vpforums.org/index.php?app=downloads&showfile=10883)
+
+Or, to extract a ball image from another table:
 1) Open Visual Pinball on your PC 
 2) Open table (vpx file) that has the ball image you want
 3) Go into 'Image Manager'

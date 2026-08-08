@@ -130,7 +130,7 @@ BallImage = hd_pinball_v1.3.png
 ```
 
 You can download a ball image from VPUniverse or VPForums, like here: 
-[HD ball graphic v1.3 by [baloo42](https://www.vpforums.org/index.php?showuser=97017)](https://www.vpforums.org/index.php?app=downloads&showfile=10883)
+[HD ball graphic v1.3 by baloo42](https://www.vpforums.org/index.php?showuser=97017)](https://www.vpforums.org/index.php?app=downloads&showfile=10883)
 
 Or, to extract a ball image from another table:
 1) Open Visual Pinball on your PC 

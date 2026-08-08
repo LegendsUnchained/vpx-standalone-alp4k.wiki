@@ -120,7 +120,7 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 The ball image a table uses can be updated to your preference by including the specific ball image in the root folder of a table.  
 
-Once you have a ball image you want uploaded to the folder, use the following .ini tweaks to enable it (this example uses `ball.png` for reference).
+Once you have a ball image you want uploaded to the folder, use the following .ini tweaks to enable it (this example uses `hd_pinball_v1.3.png` for reference).
 
 
 ```

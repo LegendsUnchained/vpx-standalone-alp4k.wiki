@@ -118,11 +118,25 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 # _Update Ball Image_
 
+The ball image a table uses can be updated to your preference by including the specific ball image in the root folder of a table.  
+
+Once you have a ball image you want uploaded to the folder, use the following .ini tweaks to enable it (this example uses `ball.png` for reference).
+
+
 ```
 [Player]
 OverwriteBallImage = 1
-BallImage = png_magic_ball.png
+BallImage = ball.png
 ```
+
+To extract a ball image from another table:
+1) Open Visual Pinball on your PC 
+2) Open table (vpx file) that has the ball image you want
+3) Go into 'Image Manager'
+4) Find the ball image 
+5) Extract
+
+
 
 <br>
 <br>

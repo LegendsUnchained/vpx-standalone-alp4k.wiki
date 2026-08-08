@@ -226,7 +226,7 @@ VPX Standalone and the Legends Unchained Launcher are free!
 
 If you like what we're doing, consider making a donation to one of the below charaties chosen by the team:
 
-- Nixs charity of choice is [St Jude's](https://www.stjude.org/)
+- n-i-x and cth77's charity of choice is [St Jude's](https://www.stjude.org/)
 - Wraiths is [Child's Play](https://www.childsplaycharity.org/) and [MSF/Doctors Without Borders](https://msf.org.uk/)
 - and Osies is [Trans Actual](https://transactual.org.uk/) and [Mermaids](https://mermaidsuk.org.uk/)
 

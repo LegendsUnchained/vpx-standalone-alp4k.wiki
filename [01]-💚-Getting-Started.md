@@ -159,6 +159,48 @@ You can find below the official supported list:
 
 </details>
 
+<details>
+<summary>ℹ️ Can I also have Flash Drive X (FDX) / AtGames tables stored on the USB?</summary>
+
+<br>
+
+> Yes! If you would like FDX storage on the drive you will just need to dual partition your drive. <br><br>
+
+> ⚠️ **WARNING: Be very careful! If you format the wrong drive, you can lose everything on your PC!** ⚠️ <br><br>
+
+> Step 1) Insert your USB stick / flash drive into your PC. <br><br>
+
+> Step 2) Open your Disk Management software <br><br>
+
+
+> Step 3) Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
+
+> Step 4) Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
+
+> Step 5) Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
+
+> Step 6) Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
+
+> Step 7) For the Simple volume size in MB, enter one of the below: 
+> - 16384 (to create a 16GB partition)
+> - 32768 (to create a 32GB partition) 
+> - 65536 (to created a 64GB partition). 
+
+> I created a 32GB partition for use with a 256GB USB stick (65536). However, if you're using a 64GB/128GB USB stick, to go with 16GB (16384). <br>
+
+> This partition will be re-formatted when we run Flash Drive X and used for running applications. <br><br> 
+
+
+> Step 8) Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
+
+> Step 9) Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
+
+> Step 10) Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
+
+<br>
+<br>
+
+</details>
 
 <br>
 <br>

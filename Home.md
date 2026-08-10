@@ -89,7 +89,7 @@ Our wiki has multiple pages. You can navigate through the pages using the nav ba
 
 - ➡️ On desktop, the nav bar is on the right hand side of the page. 
 
-- ⬇️ On mobile, it is at the bottom of the page (take advantage of the 'jump to bottom' buttons on each page!) 
+- ⬇️ On mobile, it is at the bottom of the page (take advantage of the 'jump to the bottom' links on each page!) 
 
 <br> 
 <br>

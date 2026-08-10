@@ -1,4 +1,4 @@
-
+<a id="top"></a>
 **Table of Contents**
 - [What is the table .ini file?](#what-is-the-table-ini-file) <br><br>
 - [Resolution settings](#resolution-settings)
@@ -16,6 +16,8 @@
 - [Button mapping settings](#button-mapping-settings)
 - [Make Table DMD Fullscreen](#make-table-dmd-fullscreen)
 - [Example full table .ini](#example-full-table-ini)
+
+[Jump to the bottom](#bottom)
 
 <br>
 
@@ -1478,7 +1480,10 @@ VPinball =
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

@@ -16,7 +16,7 @@
 > [!CAUTION]
 > ⚠️ **VPXS IS STILL IN BETA** ⚠️ <br>
 > If you are seeing this warning, that means we have not released this publicly yet! <br>
-> A public release is imminent, but in the meantime you will **NOT** be able to follow this guide!!! <br>
+> You will **NOT** be able to follow this guide less you are a beta tester!!! <br>
 
 <br>
 <br>

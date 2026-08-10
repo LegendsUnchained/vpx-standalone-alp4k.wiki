@@ -1,3 +1,4 @@
+<a id="top"></a>
 **Table of Contents**
 - [DMD Customisation](#dmd-customisation)  
    - [Colour DMD](#colour-dmd)  
@@ -6,6 +7,8 @@
    - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)   <br><br>
 - [Loading Screen](#loading-screen)  
    - [Button Labels](#button-labels)  
+
+[Jump to the bottom](#bottom)
 
 <br>
 
@@ -131,7 +134,9 @@ So for deadpool, we added a `launcher.cfg` file to `external/vpx-deadpool`, and 
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

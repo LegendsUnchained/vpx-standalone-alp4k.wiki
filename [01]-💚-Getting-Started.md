@@ -166,7 +166,9 @@ You can find below the official supported list:
 
 > Yes! If you would like FDX storage on the drive you will just need to dual partition your drive. <br><br>
 
-> ⚠️ **WARNING: Be very careful! If you format the wrong drive, you can lose everything on your PC!** ⚠️ <br><br>
+> ⚠️ **WARNING!!!**  <br>
+> ⚠️ **Be very careful! If you format the wrong drive, you can lose everything on your PC!**  <br>
+> ⚠️ **THE BELOW IS A SIMPLE GUIDE! CONTINUE AT YOUR OWN RISK!**  <br><br>
 
 > Step 1) Insert your USB stick / flash drive into your PC. <br><br>
 

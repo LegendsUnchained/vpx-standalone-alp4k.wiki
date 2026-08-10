@@ -11,7 +11,7 @@
 <br>
 
 > [!IMPORTANT]
-> **Public release coming soon!!** <br>
+> **Public Release Coming Soon!!** <br>
 > However, the software is still in beta. <br>
 > If you would like access now, then continue reading.
 

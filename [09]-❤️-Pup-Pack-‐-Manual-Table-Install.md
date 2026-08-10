@@ -1,3 +1,6 @@
+<a id="top"></a>
+
+[Jump to the bottom](#bottom)
 
 <br>
 
@@ -411,7 +414,9 @@ You may need to fix both issues before the flickering stops.
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

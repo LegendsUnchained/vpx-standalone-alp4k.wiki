@@ -168,7 +168,6 @@ This is the 'secret sauce' to making VPXS so easy to use on the 4KP. No more dif
 The launcher is the General Loader application Nix built that runs the VPXS bundle. <br>
 There is one launcher for every VPXS table you have installed on your machine. <br>
 Launchers have built in DRM and security features to protect the VPX community. <br>
-You can find more information on how to build your own General Loader app here: [Wagner Tutorial](https://wagnerstechtalk.com/algl/)
 
 <br>
 

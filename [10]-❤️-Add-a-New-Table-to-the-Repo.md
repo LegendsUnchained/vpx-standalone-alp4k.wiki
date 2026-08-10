@@ -190,6 +190,9 @@ Same as Siderails. The option to turn this off is usually embedded with the Side
 
 Normally saved in the nvram file with the table, should be set either in the in-game rom menu(use 7 or 0 on a keyboard, 9 for coin door), in F6 menu on a PC, or sometimes in the table VBS.
 
+<br>
+<br>
+
 ## Optional
 
 **VBS improvements**

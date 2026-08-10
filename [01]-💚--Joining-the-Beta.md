@@ -1,3 +1,4 @@
+<a id="top"></a>
 **Table of Contents**
 - [The Rules](#the-rules)  <br><br>
 - [How do I join the beta?](#how-do-i-join-the-beta)  
@@ -6,6 +7,8 @@
 - [Finding your 4KP UUID](#finding-your-4kp-uuid)  
    - [Via ArcadeNet](#via-arcadenet)  
    - [Via your 4KP Settings](#via-your-4kp-settings)  <br><br>
+
+[Jump to the bottom](#bottom)
 
 <br>
 <br>
@@ -168,7 +171,9 @@ There are 2 ways to get your UUID:
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

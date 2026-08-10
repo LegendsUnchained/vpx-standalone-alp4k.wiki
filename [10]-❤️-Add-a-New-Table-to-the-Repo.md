@@ -41,6 +41,13 @@ Spreadsheet:
 <br>
 <br>
 
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
 
 ## How to Branch - Make Multiple PRs At Once
 
@@ -68,6 +75,15 @@ There is a massive list of pre-made VPX table wheel images that can be found her
 <br>
 <br>
 
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
 ## How to add a table preview to your readme
 
 To add the image, first go to the VPX table download page, and download the preview image from there.
@@ -80,6 +96,15 @@ Lastly, go into the README.md file in the vpx-table folder for this table and up
 
 <br>
 <br>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
 
 ## File naming for the repo
 
@@ -166,6 +191,15 @@ If you make changes to a VBS file, add comments on where you made the changes. A
 <br>
 <br>
 
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
 ## Preferred
 
 **Installable through the wizard**
@@ -192,6 +226,14 @@ Normally saved in the nvram file with the table, should be set either in the in-
 
 <br>
 <br>
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
 
 ## Optional
 

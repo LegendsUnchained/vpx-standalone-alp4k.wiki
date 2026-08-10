@@ -16,7 +16,15 @@
 
 <br>
 <br>
-<br>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
 
 ## _The Rules!_  
 
@@ -55,6 +63,61 @@
 
 > ***⚠️ Being banned from the Mox Discord Server may also result in a ban from the Table Manager / VPXS software*** <br>
 > Do not break any of Discords T&C's. Follow the Mox Discord server rules found in the `🪧 Server Guide`  
+
+<br>
+<br>
+
+
+<!-- THIN GAP -->
+<p align="center">
+<picture>
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/70b754a7-b970-4894-88ae-3fa77f748ee8">
+  <img src="https://github.com/user-attachments/assets/3f8807f4-8edc-4de7-b857-5de3e8786a63" alt="steps">
+</picture>
+</p>
+
+
+## _How To Use the Wiki_  
+
+<br> 
+
+**_Multiple pages:_**
+
+Our wiki has multiple pages. You can navigate through the pages using the nav bar. 
+
+- ➡️ On desktop, the nav bar is on the right hand side of the page. 
+
+- ⬇️ On mobile, it is at the bottom of the page (take advantage of the 'jump to bottom' buttons on each page!) 
+
+<br> 
+<br>
+<br> 
+
+**_Difficulty Scale:_**
+
+Each page has a difficulty scale, to help you understand what you should read when:
+
+- 💚 EASY - Start on these pages!
+
+- 🧡 INTERMEDIATE - Have a look after you're familiar with the basics.
+
+- ❤️ ADVANCED - When you're ready for a harder challenge, and want to contribute to the project!
+
+
+<br> 
+<br>
+<br> 
+
+**_Numbered Order:_**
+
+Each page also has a number order:
+
+- 0️⃣ Start at `[00]`
+
+- 1️⃣ Go to `[01]`
+
+- 2️⃣ Work your way up! `[02]`, then `[03]` etc etc!
+
 
 <br>
 <br>

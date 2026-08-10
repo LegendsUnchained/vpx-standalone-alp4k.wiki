@@ -1,10 +1,14 @@
+<a id="top"></a>
 **Table of Contents**
 - [General Loader v2.0](#general-loader-v20)  
    - [What is General Loader v2.0?](#what-is-general-loader-v20)
-   - [How to join the GL v2.0 beta](#how-to-join-the-gl-v20-beta)
+   - [How to join the GL v2.0 beta](#how-to-join-the-gl-v20-beta)<br><br>
 - [Table Manager Update](#table-manager-update)  
    - [Update Information and Warnings](#update-information-and-warnings)
    - [How to install the latest Table Manager](#how-to-install-the-latest-table-manager)
+
+[Jump to the bottom](#bottom)
+
 <br>
 <br>
 <br>
@@ -144,7 +148,9 @@ And feel free to thank the team on Discord if you enjoy the release!
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

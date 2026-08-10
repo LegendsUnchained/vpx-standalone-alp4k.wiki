@@ -1,4 +1,4 @@
-
+<a id="top"></a>
 **Table of Contents**
 - [TM - Updates](#tm---updates)
 - [BASS Fix Table](#bass-fix-table)
@@ -17,6 +17,7 @@
    - [Serum File](#10---serum-file)
    - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
 
+[Jump to the bottom](#bottom)
 
 <br>
 <br>
@@ -330,7 +331,10 @@ From there, you can add the files/folders you need!
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

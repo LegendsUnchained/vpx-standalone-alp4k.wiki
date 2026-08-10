@@ -1,4 +1,4 @@
-
+<a id="top"></a>
 **Table of Contents**
 - [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
 - [Do you support the HDP?](#do-you-support-the-hdp)  
@@ -9,6 +9,7 @@
 - [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  
 - [Do I have to pay?](#do-i-have-to-pay)  
 
+[Jump to the bottom](#bottom)
 
 <br>
 
@@ -243,7 +244,9 @@ If you like what we're doing, consider making a donation to one of the below cha
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

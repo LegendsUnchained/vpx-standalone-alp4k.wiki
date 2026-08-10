@@ -10,6 +10,13 @@
 <br>
 <br>
 
+> [!IMPORTANT]
+> **Public release coming soon!!** <br>
+> However, the software is still in beta. <br>
+> If you would like access now, then continue reading.
+
+<br><br>
+
 ![bg](https://github.com/user-attachments/assets/19ab98c5-e27e-487c-a82c-a0f109af794f)
 
 ## _The Rules!_  

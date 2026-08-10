@@ -1,11 +1,15 @@
+<a id="top"></a>
 **Table of Contents**
 - [Video Guides](#Video-Guides)
    - [Adding a table to the repository - Start to Finish](#adding-a-table-to-the-repository---start-to-finish) 
-   - [How to Branch - Make Multiple PRs At Once](#how-to-branch---make-multiple-prs-at-once) 
+   - [How to Branch - Make Multiple PRs At Once](#how-to-branch---make-multiple-prs-at-once)  <br><br>
 - [Text Guides](#Text-Guides)
    - [Finding a table image wheel](#finding-a-table-image-wheel) 
    - [How to add a table preview to your readme](#how-to-add-a-table-preview-to-your-readme)
-   - [File naming for the repo](#file-naming-for-the-repo)
+   - [File naming for the repo](#file-naming-for-the-repo) <br><br>
+- [Table Submission Guidelines](#table-submission-guidelines)
+
+[Jump to the bottom](#bottom)
 
 <br>
 
@@ -254,7 +258,9 @@ This is a bit tricky because it skirts the line between tweaking the table and o
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

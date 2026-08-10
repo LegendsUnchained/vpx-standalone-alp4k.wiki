@@ -1,3 +1,4 @@
+<a id="top"></a>
 **Table of Contents**
 - [Table FAQs:](#table-faqs)  
    - [Table has Missing Sounds / BASS Errors in vpinball.log](#table-has-missing-sounds--bass-errors-in-vpinballlog)
@@ -14,6 +15,8 @@
    - [I want to hide the DMD as it is duplicated on the backglass](#i-want-to-hide-the-dmd-as-it-is-duplicated-on-the-backglass)
    - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)
    - [My DMD is cut off on the left side](#my-dmd-is-cut-off-on-the-left-side)
+
+[Jump to the bottom](#bottom)
 
 <br>
 
@@ -411,7 +414,9 @@ Edit this value until you are happy on your machine!
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

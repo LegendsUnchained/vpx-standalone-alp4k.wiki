@@ -1,3 +1,5 @@
+<a id="top"></a>
+[Jump to the bottom](#bottom)
 
 # Welcome to the VPXS 4KP Project Wiki! 📖
 
@@ -130,7 +132,9 @@ Each page also has a number order:
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

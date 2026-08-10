@@ -294,6 +294,7 @@ PUPCapture = 1
 PUPPlugin = 1
 ```
 
+<br><br>
 
 If the pup still does not initialize after these steps, or show up the way you want. **Consult the troubleshooting steps below.**
 

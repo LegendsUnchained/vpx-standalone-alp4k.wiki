@@ -1,3 +1,4 @@
+<a id="top"></a>
 **Table of Contents**
 - [Wizard Files (.yml)](#wizard-files-yml)  
    - [All YML Fields - In Detail](#all-yml-fields---in-detail)
@@ -7,6 +8,8 @@
    - [QuickHash (Checksums / Hash / MD5)](#quickhash-checksums--hash--md5)
    - [Visual Pinball Spreadsheet (VPS)](#visual-pinball-spreadsheet-vps)
    - [GitHub Releases](#github-releases)
+
+[Jump to the bottom](#bottom)
 
 <br>
 <br>
@@ -1336,7 +1339,9 @@ You can see that name in `Your Profile`, its the same name you sent to the Legen
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

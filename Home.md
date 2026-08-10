@@ -93,7 +93,6 @@ Our wiki has multiple pages. You can navigate through the pages using the nav ba
 
 <br> 
 <br>
-<br> 
 
 **_Difficulty Scale:_**
 
@@ -108,7 +107,6 @@ Each page has a difficulty scale, to help you understand what you should read wh
 
 <br> 
 <br>
-<br> 
 
 **_Numbered Order:_**
 

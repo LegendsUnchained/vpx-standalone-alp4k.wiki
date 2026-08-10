@@ -1,3 +1,4 @@
+<a id="top"></a>
 **Table of Contents**
 - [VB Script Developer Guide](#vb-script-developer-guide)  
    - [Has someone already fixed this?](#has-someone-already-fixed-this)
@@ -20,6 +21,8 @@
       - [Label font scaled wrong](#Label-font-scaled-wrong)  
       - [Label animations](#label-animations)  
       - [Screen z-order](#screen-z-order)  
+
+[Jump to the bottom](#bottom)
 
 <br>
 <br>
@@ -428,7 +431,9 @@ This is important for the order in which the screens lay on top of each other. T
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
 
 <br>
 <br>

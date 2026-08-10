@@ -1,3 +1,4 @@
+<a id="top"></a>
 **Table of Contents**
 - [What is the TM (Table Manager) Wizard?](#what-is-the-tm-table-manager-wizard)
 - [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)
@@ -15,6 +16,9 @@
    - [I already manually installed a table... can I just update it through the Wizard?](#i-already-manually-installed-a-table-can-i-just-update-it-through-the-wizard)
    - [I installed a table through the Wizard but it doesn't work / crashes?](#i-installed-a-table-through-the-wizard-but-it-doesnt-work--crashes)
    - [I updated the Table Manager... but do not see the new Wizard features?](#i-updated-the-table-manager-but-do-not-see-the-new-wizard-features)
+
+
+[Jump to the bottom](#bottom)
 
 <br>
 <br>
@@ -442,7 +446,10 @@ If you need further help:
 <br>
 <hr>
 
-[Back to the top](#repo-content-pjax-container)
+[Back to the top](#top)
+
+<a id="bottom"></a>
+
 
 <br>
 <br>

@@ -1,3 +1,6 @@
+<a id="top"></a>
+
+[Jump to the bottom](#bottom)
 
 ![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
 
@@ -179,3 +182,21 @@ Voted by the community members at the end of tournaments, or in rating surveys.
 | [El Dorado City of Gold (Gottlieb 1984)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-eldorado84) | 4 | 5 votes
 | [John Carpenter's Christine (Original 2019)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-christine) | 4 | 7 votes
 | [Aaron Spelling (Data East 1992)](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-aaronspelling) | 3 | 1 vote
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<hr>
+
+[Back to the top](#top)
+
+<a id="bottom"></a>
+
+<br>
+<br>

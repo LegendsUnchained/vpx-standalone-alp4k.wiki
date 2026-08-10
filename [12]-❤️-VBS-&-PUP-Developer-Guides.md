@@ -8,6 +8,7 @@
       - [Variables declared after usage](#variables-declared-after-usage) 
       - [WScript related errors](#wscript-related-errors)<br><br>
 - [Pup Pack Developer Guide](#pup-pack-developer-guide)
+   - [Overview](#overview)
    - [Missing features and bugs](#missing-features-and-bugs)  
       - [General](#general)  
       - [Missing functions](#missing-functions)  
@@ -262,6 +263,46 @@ End Sub
 ![bg](https://github.com/user-attachments/assets/71f7e49a-005e-45c5-bdc4-eba90e0f0857)
 
 # _Pup Pack Developer Guide_
+
+![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
+
+## _Overview_
+
+> Below current as of: 10/08/26
+
+Pup packs currently run much better then they historically have done in this project thanks to Wraiths bundle work. <br>
+Many Pups run that couldn't before. 
+
+But each pup is still trial and error to get right.  Often times the screens, triggers, sounds, etc. are off or need tweaked.   
+
+--- 
+
+The basic steps are:
+
+- Download the puppack to your PC
+
+- If the pup pack has a present Pup Pack Options folder, pick the option you want. (For ex: 2 or3 screens, PUP on BG, or DMD).  Drag the screens.pup, triggers.pup, and playlists.pup files from the Pup Pack Options folder into the table's pup pack folder root.   OR you can run the preconfigured .bat file for your option on your PC,  if one is available.  The .bat files will copy the .pup files over for you
+
+- In Table manager, add a `pupvideos` folder to table root
+Paste the table's pup pack folder into the `pupvideos` folder.  The table's puppack folder name is usually the rom or table name, and it typically downloads with the proper name.  If not, consult the `.vbs` and look for `cPuPPack =` to see the puppack name
+
+- If the pup does not initialize at first launch.  Try adding these settings to the `{vpx-table}.ini`:
+```
+[Standalone]
+B2SPlugins = 1
+PUPCapture = 1
+PUPPlugin = 1
+```
+
+
+If the pup still does not initialize after these steps, or show up the way you want. **Consult the troubleshooting steps below.**
+
+Some pups rely upon `.vbs` switches, or `.directb2s` interdependencies.  You will need to examine the `vpinball.log`, `.vbs` and other configs to troubleshoot.
+
+
+<br>
+<br>
+<br>
 
 ![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
 

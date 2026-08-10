@@ -113,8 +113,6 @@ Currently, the only only way to gain access to the beta is through server partic
 
 - The amount of XP gained is determined by a bot called Lurkr. <br> We do not have detailed information regarding the exact amount of messages you will need. It is purposefully obtuse so that it cannot be gamed. Please just follow the process and don't try to calculate or game it.
 
-- There are inactivity timers in the beta. <br> Do not enter your 4KP UUID unless you have your USB and are ready to continue setup or you may be kicked for inactivity. <br> Once you enter your 4KP UUID you have 10 days to play your first VPXS pinball game.
-
 
 
 <!-- 2) #### Event / One-Off Code Drops

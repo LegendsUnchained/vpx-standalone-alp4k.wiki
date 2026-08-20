@@ -1,6 +1,7 @@
 <a id="top"></a>
 **Table of Contents**
 - [Wizard Files (.yml)](#wizard-files-yml)  
+   - [YML Builder Website](#yml-builder-website)
    - [All YML Fields - In Detail](#all-yml-fields---in-detail)
    - [YML PR Issues](#yml-pr-issues) 
       - [Line Length Issue](#line-length-issue)<br><br>
@@ -31,6 +32,13 @@ This is where we use VPS and our repo info to fill out a set of fields, that the
 In the `vpx-table` folder on your local repo cloned files, add a `table.yml` file.
 
 <img width="350" alt="Screenshot 2025-03-19 142804" src="https://github.com/user-attachments/assets/e026f106-df52-4692-a911-b4249599b592" />
+
+<br>
+<br>
+
+### YML Builder Website
+
+[https://wizardyml.legendsunchained.com/](https://wizardyml.legendsunchained.com/)
 
 <br>
 <br>

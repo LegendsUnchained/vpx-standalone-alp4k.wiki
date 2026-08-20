@@ -27,6 +27,82 @@
 
 <br>
 
+## Table is REALLY dark
+
+<br>
+
+**Day / Night | Emission Scale settings:**
+
+First thing to check is the Day/Night brightness, this can be changed via the `.ini` file:
+
+```
+[Player]
+OverrideTableEmissionScale = 1
+EmissionScale = 0.5
+```
+(First is the flag that says to override the brightness, the second is the brightness 0 to 1)
+
+or via the table itself. Start the table, click return `<<` button. Go down to `Table Options` > `Day / Night` and use the flippers to edit.
+
+<br>
+
+**LUTs**
+
+LUTs are a feature on some tables that change the light profiles.
+
+For the most part, if a table has LUTs options you can toggle them using the MagnaSave buttons. 
+
+First, check the VBS to see if they support LUTs. Search for the term `LUT` and see if there are any results. 
+
+While you are there, also check how the LUTs are changed. It's usually either left or right MagnaSave, or hold left MagnaSave and press right MagnaSave to toggle.
+
+<br>
+
+> [!TIP]
+> If you dont see a .vbs file, extract it in the TM. [wiki guide here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B05%5D-%F0%9F%A7%A1-TM-%E2%80%90-Other-Features)
+
+> [!TIP]
+> To change the nudge buttons to MagnaSave, change them via the .ini file. [wiki guide here](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B06%5D-%F0%9F%A7%A1-Table-.ini-file-(Table-Settings)#button-mapping-settings)
+
+<br>
+<br>
+
+Once you find one you like, you want to save it. 
+
+Typically, it will either be saved in the `.ini` file, or in the `.vbs` file as a default value. 
+
+<br>
+<br>
+
+**VBS example (Hook):**
+```
+119 | Dim LUTset, DisableLUTSelector, LutToggleSound
+120 | LUTset = 4
+121 | DisableLUTSelector = 0  ' Disables the ability to change LUT option with magna saves in game when set to 1
+122 | Table1.ColorGradeImage = "LUT" & LUTset & "_" & 8 - 1
+```
+Update `LUTset = 4` to change the default. 
+
+<br>
+<br>
+
+**INI example (GOT):**
+```
+39 | [TableOption]
+   | ...
+45 | LUT = 4.000000
+```
+Update `LUT = 4.000000` to change the default. 
+
+
+<br>
+<br>
+<br>
+<br>
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
+
+
 ## Table has Missing Sounds / BASS Errors in vpinball.log
 
 This is caused by stereo sounds that we need to re-encode to mono, and you are likely to encounter this on most tables. A series of scripts can be used to address and resolve this.

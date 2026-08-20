@@ -52,6 +52,11 @@ In the `vpx-table` folder on your local repo cloned files, add a `table.yml` fil
 Here is an example of every field possible: <br>
 <sub>(as of 27 May 2025)</sub><br><br>
 
+> [!WARNING]
+> Osie: All the below information is still right, but there are a lot of new fields. I'll work on getting this updated but just ask in the wizard discord channel if you need something missing ie PUPs / FlexDMD etc
+
+<br>
+
 ```
 ---
 applyFixes:                  | [Array]

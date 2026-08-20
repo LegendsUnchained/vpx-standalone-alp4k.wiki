@@ -45,6 +45,8 @@ EmissionScale = 0.5
 or via the table itself. Start the table, click return `<<` button. Go down to `Table Options` > `Day / Night` and use the flippers to edit.
 
 <br>
+<br>
+<br>
 
 **LUTs**
 

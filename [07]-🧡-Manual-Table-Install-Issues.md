@@ -1,6 +1,7 @@
 <a id="top"></a>
 **Table of Contents**
 - [Table FAQs:](#table-faqs)  
+   - [Table is REALLY dark](#table-is-really-dark)
    - [Table has Missing Sounds / BASS Errors in vpinball.log](#table-has-missing-sounds--bass-errors-in-vpinballlog)
    - [Table Won't Start - I Can Add Coins But No Lights](#table-wont-start---i-can-add-coins-but-no-lights)
    - [Increase / Lower Volume](#increase--lower-volume)
@@ -91,7 +92,7 @@ Update `LUTset = 4` to change the default.
 **INI example (GOT):**
 ```
 39 | [TableOption]
-   | ...
+.. | ...
 45 | LUT = 4.000000
 ```
 Update `LUT = 4.000000` to change the default. 

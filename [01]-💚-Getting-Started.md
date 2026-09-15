@@ -148,7 +148,10 @@ The USB needs to be at least: <br>
 <br>
 
 It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br><br>
-If you need to reformat your drive there are plenty of guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
+
+If you need to reformat your drive there are plenty of guides online. 
+
+Here are a couple: <a href="https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows">[Sandisk]</a> | <a href="https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive">[WagnersTechTalk]</a>
 
 <br>
 <br>

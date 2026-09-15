@@ -88,13 +88,20 @@ Step one is very simple, buy a USB stick!
 
 You can find below the official supported list: 
 
-> Note: Links to these products on Amazon are through affiliate links.
+> Note: Links to these products on Amazon are through affiliate links. 
+
 - [Kingston DataTraveler Max 256GB](https://amzn.to/42Ygu1k)
+
 - [Kingston DataTraveler Max 512GB](https://amzn.to/3ECtzFi)
+
 - [Samsung FIT 256GB Flash Drive](https://amzn.to/3ymA382)
+
 - [Samsung FIT 512GB Flash Drive](https://amzn.to/46uLC9M)
+
 - [Amazon Basics 128GB USB Flash Drive](https://amzn.to/4w0KmX0)
+
 - [Amazon Basics 256GB USB Flash Drive](https://amzn.to/4pPivYq)
+
 - [Amazon Basics 512GB USB Flash Drive](https://amzn.to/4bqSrgn)
 
 <br>

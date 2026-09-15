@@ -1,6 +1,7 @@
 <a id="top"></a>
 
 **Table of Contents** 
+
 - [Step One: Select a Table](#choose-your-table) <br>
 
 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#select-faqs) <br>
@@ -132,9 +133,10 @@ Then click `Continue`
 
 <br>
 
-> **Step One)** Plug your USB into your 4KP. Make sure it's the blue USB port. 
+<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your 4KP. Make sure it's the blue USB port. <br> <br>
 
-> **Step Two)** Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch`
+
+<b style="color: var(--tm-accent);">Step Two)</b> Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch` <br>
 
 <br>
 
@@ -155,7 +157,7 @@ Then click `Continue`
 <br>
 <br>
 
-> **Step Three)** Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser
+<b style="color: var(--tm-accent);">Step Three)</br> Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser <br>
 
 <br>
 
@@ -165,17 +167,17 @@ Then click `Continue`
 <br>
 <br>
 
-> **Step Four)** Log into the TM using the below details: 
+<b style="color: var(--tm-accent);">Step Four)</b> Log into the TM using the below details: <br>
 
 <br>
 
-> Username: `legends`<br>
-> Password: `unchained`
+> Username: <b style="color: var(--tm-accent);">legends</b><br>
+> Password: <b style="color: var(--tm-accent);">unchained`</b><br>
 
 <br>
 
 
-> **Step Five)** Click on `Add Table`, either on the left hand side nav, or the dashboard
+<b style="color: var(--tm-accent);">Step Five)</b> Click on `Add Table`, either on the left hand side nav, or the dashboard <br>
 
  
 <img alt="2" src="https://github.com/user-attachments/assets/8f2ea5be-e7d9-49f5-aac4-63c76936d2a1" />
@@ -185,7 +187,7 @@ Then click `Continue`
 <br>
 
 
-> **Step Six)** Click on the drop-down box in the centre of the screen 
+<b style="color: var(--tm-accent);">Step Six)</b> Click on the drop-down box in the center of the screen <br>
 
 <img alt="3" src="https://github.com/user-attachments/assets/426139e0-45bb-476a-a667-65a59987e3d3" />
 
@@ -193,7 +195,7 @@ Then click `Continue`
 <br>
 <br>
 
-> **Step Seven)** Select a table, and click `Continue`
+<b style="color: var(--tm-accent);">Step Seven)</b> Select a table, and click `Continue` <br>
 
 <img alt="4" src="https://github.com/user-attachments/assets/b2a49c9f-833b-477f-b70e-377cd0857e6e" />
 
@@ -206,7 +208,7 @@ Then click `Continue`
 
 <br>
 
-> Yes you can! Simply click the drop-down box, and start typing
+<b style="color: var(--tm-accent);">Yes you can!</b> Simply click the drop-down box, and start typing
 
 <img alt="image" src="https://github.com/user-attachments/assets/b21a4d20-b4d2-4346-82f9-4e42014cd3b8" />
 
@@ -219,8 +221,8 @@ Then click `Continue`
 
 <br>
 
-> The list of tables are those added by us into the Wizard. <br>
-> You can request tables in the Discord, but there is no guarantee it will be added. <br>
+The list of tables are those added by us into the Wizard. <br><br>
+You can request tables in the Discord, but there is no guarantee it will be added. <br>
 
 <br>
 <br>
@@ -231,8 +233,8 @@ Then click `Continue`
 
 <br>
 
-> If you can't see a table, then check in the `Manage Tables` tab menu, or `USB Root` > `External` folders. <br>
-> If you already have a table / folder with the same name (ie `Godzilla` / `vpx-godzilla` for Godzilla) then it will hide the option from the list as the Wizard assumes you already have it installed
+If you can't see a table, then check in the `Manage Tables` tab menu, or `USB Root` > `External` folders. <br><br>
+If you already have a table / folder with the same name (ie `Godzilla` / `vpx-godzilla` for Godzilla) then it will hide the option from the list as the Wizard assumes you already have it installed
 
 <br>
 <br>

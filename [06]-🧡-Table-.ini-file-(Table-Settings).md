@@ -120,16 +120,20 @@ Note: Some tables actually run _better_ with FXAA set to 1 rather then 0! So mak
 
 # _Update Ball Image_
 
-The ball image a table uses can be updated to your preference by including the specific ball image in the root folder of a table.  
+The ball image a table uses can be updated to your preference by including the specific ball image in /external/balls.
 
-Once you have a ball image you want uploaded to the folder, use the following .ini tweaks to enable it (this example uses `hd_pinball_v1.3.png` for reference).
+Once you have a ball image you want uploaded to the folder, you can choose the ball you want in the Graphics menu in the InGameUI. 
 
+<img width="507" height="152" alt="image" src="https://github.com/user-attachments/assets/f6a2c4b0-ec13-49af-9a97-a67c0b442170" />
 
+Once you save, the ini entry in the table folder will look like the following (this example uses `hd_pinball_v1.3.png` for reference):
 ```
 [Player]
 OverwriteBallImage = 1
-BallImage = hd_pinball_v1.3.png
+BallImage = /media/usb0/external/balls/hd_pinball_v1.3.png
 ```
+If you want to use the same ball universally, copy the entry from the table specific ini to Default_VPinballX.ini in the root of the USB drive.
+
 
 You can download a ball image from VPUniverse or VPForums, like here: 
 [HD ball graphic v1.3 by baloo42](https://www.vpforums.org/index.php?app=downloads&showfile=10883)

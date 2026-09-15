@@ -1,11 +1,17 @@
 <a id="top"></a>
 
 **Table of Contents**  <br>
+
 - [Step One: Get your USB](#get-your-usb) <br>
+
    - [FAQs](#usb-faqs) <br>
+
 - [Step Two: Table Manager Install](#table-manager-install) <br>
+
    - [FAQs](#tm-install-faqs) <br>
+
 - [Step Three: Table Manager Update](#table-manager-update) <br>
+
    - [FAQs](#tm-update-faqs) <br>
 
 [Jump to the bottom](#bottom)

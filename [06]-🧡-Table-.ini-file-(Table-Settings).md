@@ -126,11 +126,11 @@ Once you have a ball image you want uploaded to the folder, you can choose the b
 
 <img width="507" height="152" alt="image" src="https://github.com/user-attachments/assets/f6a2c4b0-ec13-49af-9a97-a67c0b442170" />
 
-Once you save, the ini entry in the table folder will look like the following (this example uses `hd_pinball_v1.3.png` for reference):
+Once you save, the ini entry in the table folder will look like the following (this example uses `ball_HDR.png` for reference):
 ```
 [Player]
 OverwriteBallImage = 1
-BallImage = /media/usb0/external/balls/hd_pinball_v1.3.png
+BallImage = /media/usb0/external/balls/ball_HDR.png
 ```
 If you want to use the same ball universally, copy the entry from the table specific ini to Default_VPinballX.ini in the root of the USB drive.
 

@@ -119,7 +119,7 @@ You can find below the official supported list:
 
 <br>
 
-No, it does not **have** to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+No, it does not <b>have</b> to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
 
 <br>
 <br>

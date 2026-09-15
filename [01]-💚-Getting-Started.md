@@ -458,7 +458,7 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your 4KP. Make sure it's the blue USB port. <br>
+<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your 4KP. Make sure it's the blue USB port. <br><br>
 
 <b style="color: var(--tm-accent);">Step Two)</b> Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch` <br>
 
@@ -496,7 +496,7 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 
 Username: <b style="color: var(--tm-accent);">legends</b> <br>
-Password: <b style="color: var(--tm-accent);">unchained</b>
+Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 
 <br>
@@ -521,7 +521,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b>
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Seven)** Close and Reopen the Table Manager app on your 4KP!<br>
+<b style="color: var(--tm-accent);">Step Seven)</b> Close and Reopen the Table Manager app on your 4KP/HDP!<br>
 
 
 <br>
@@ -545,7 +545,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b>
 
 <br>
 
-Troubleshooting: <br>
+<b style="color: var(--tm-accent);">Troubleshooting:</b> <br> <br>
 
 - Make sure the app is still running on your 4KP while you are trying to access the website. <br><br>
 

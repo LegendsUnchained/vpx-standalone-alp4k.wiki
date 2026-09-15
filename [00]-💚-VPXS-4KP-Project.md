@@ -1,13 +1,12 @@
 <a id="top"></a>
-**Table of Contents**
-- [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)  
-- [Do you support the HDP?](#do-you-support-the-hdp)  
-- [How does it work?](#how-does-it-work)  
-- [Why isn't this public yet?](#why-isnt-this-public-yet)
-- [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)  
-- [So what exactly are we building here?](#so-what-exactly-are-we-building-here)  
-- [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)  
-- [Do I have to pay?](#do-i-have-to-pay)  
+**Table of Contents** <br>
+- [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)   <br>
+- [Do you support the HDP?](#do-you-support-the-hdp)   <br>
+- [How does it work?](#how-does-it-work)   <br>
+- [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)   <br>
+- [So what exactly are we building here?](#so-what-exactly-are-we-building-here)   <br>
+- [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)   <br>
+- [Do I have to pay?](#do-i-have-to-pay)   <br>
 
 [Jump to the bottom](#bottom)
 
@@ -81,9 +80,9 @@ Once its loaded you will see a website URL. Navigate to that website on your PC 
 
 <br>
 
-> AtGames Legends 4KP has the ability to run 'General Loader' apps. These programs can technically be anything, and allow developers to build custom apps that can be ran directly on the 4KP. <br><br>
+AtGames Legends 4KP has the ability to run 'General Loader' apps. These programs can technically be anything, and allow developers to build custom apps that can be ran directly on the 4KP. <br><br>
 
-> Alongside that, the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. ([Link to VPXS project](https://github.com/vpinball/vpinball/tree/master/standalone)) <br><br>
+Alongside that, the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. ([Link to VPXS project](https://github.com/vpinball/vpinball/tree/master/standalone)) <br><br>
 Leveraging the 4KP's general loader functionality, and VPX Standalone's ability to run on any device, Nix found a way to get a VPX Standalone build running via a USB drive!
 
 <br>
@@ -91,30 +90,6 @@ Leveraging the 4KP's general loader functionality, and VPX Standalone's ability 
 
 </details>
 
-
-<br>
-<br>
-<br>
-
-<!-- LARGE GAP -->
-<p align="center">
-<picture>
-  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/896cc8a1-cca4-4d50-8838-ee1854aaee98">
-  <img src="https://github.com/user-attachments/assets/6cfe524a-0724-49b4-ac52-3a97a8dcf848" alt="steps">
-</picture>
-</p>
-
-## _Why isn't this public yet?_
-
-We are in final preparations / testing for the Release version!
-
-Keep an eye on this space! 👀
-
-<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/ff76a66b-a413-44b6-8e69-260306ec2366" />
-
-
-<br>
-<br>
 
 <br>
 <br>
@@ -232,7 +207,7 @@ _<ins>**Do not pay for this software!**</ins>_
 
 VPX Standalone and the Legends Unchained Launcher are free!
 
-If you like what we're doing, consider making a donation to one of the below charaties chosen by the team:
+If you like what we're doing, consider making a donation to one of the below charities chosen by the team:
 
 - n-i-x and cth77's charity of choice is [St Jude's](https://www.stjude.org/)
 - Wraiths is [Child's Play](https://www.childsplaycharity.org/) and [MSF/Doctors Without Borders](https://msf.org.uk/)

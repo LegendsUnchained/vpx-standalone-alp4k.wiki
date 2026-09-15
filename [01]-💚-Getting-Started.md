@@ -296,11 +296,11 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 
 
-<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your PC, and visit the website above
+<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your PC, and visit the website above <br>
 
 <br>
 
-<b style="color: var(--tm-accent);">Step Two)</b> Click `Install to USB Drive`
+<b style="color: var(--tm-accent);">Step Two)</b> Click `Install to USB Drive` <br>
 
 <br>
 
@@ -310,7 +310,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Three)</b> Navigate to your USB drive, and click `Select Folder`
+<b style="color: var(--tm-accent);">Step Three)</b> Navigate to your USB drive, and click `Select Folder` <br>
 
 <br>
 
@@ -321,7 +321,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Four)</b> Allow the Browser write permissions if it asks
+<b style="color: var(--tm-accent);">Step Four)</b> Allow the Browser write permissions if it asks <br>
 
 <br>
 
@@ -331,7 +331,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Five)</b> We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here`
+<b style="color: var(--tm-accent);">Step Five)</b> We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here` <br>
 
 <br>
 
@@ -341,7 +341,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Six)</b> Wait for the installer to do it's magic!
+<b style="color: var(--tm-accent);">Step Six)</b> Wait for the installer to do it's magic! <br>
 
 <br>
 
@@ -352,7 +352,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 
 <b style="color: var(--tm-accent);">Step Seven)</b> Once it's done, you are good to go! <br>
-Don't forget to safely remove your USB!
+Don't forget to safely remove your USB! <br>
 
 <br>
 
@@ -375,7 +375,7 @@ Don't forget to safely remove your USB!
 
 <br>
 
-[https://vpxtablemanager.com/](https://vpxtablemanager.com/)
+<a href="https://vpxtablemanager.com/">https://vpxtablemanager.com/</a>
 
 <br>
 <br>

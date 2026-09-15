@@ -222,9 +222,9 @@ VPX Standalone and the Legends Unchained Launcher are free!
 
 If you like what we're doing, consider making a donation to one of the below charities chosen by the team:
 
-CHECK OUT OUR TILTIFY FUNDRAISER!! 🩷🔥
+CHECK OUT OUR TILTIFY FUNDRAISER!! 🩷🔥 <br>
 
-https://tiltify.com/@n-i-x/legends-unchained-charity-drive-for-st-jude-childrens-research-hospital
+[St Jude's Fundraiser!](https://tilt.fyi/IA4CYXE3nM)
 
 - **n-i-x** and **cth77's** charity of choice is [St Jude's](https://tilt.fyi/IA4CYXE3nM)
 - **Wraiths** is [Child's Play](https://www.childsplaycharity.org/) and [MSF/Doctors Without Borders](https://msf.org.uk/)

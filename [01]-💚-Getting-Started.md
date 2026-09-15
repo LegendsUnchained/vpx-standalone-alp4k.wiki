@@ -131,8 +131,11 @@ No, it does not **have** to be. <br><br> But we recommend sticking to the compat
 <br>
 
 The USB needs to be at least:
+
 - USB 3.1
+
 - 400 MB/s Read Speed
+
 - 110 MB/s Write Speed
 
 <br>
@@ -189,8 +192,11 @@ Step 5) Next, we'll create two separate partitions on this drive. The first will
 Step 6) Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
 
 Step 7) For the Simple volume size in MB, enter one of the below: 
+
 - 16384 (to create a 16GB partition)
+
 - 32768 (to create a 32GB partition) 
+
 - 65536 (to created a 64GB partition). 
 
 I created a 32GB partition for use with a 256GB USB stick (65536). However, if you're using a 64GB/128GB USB stick, to go with 16GB (16384). <br>
@@ -535,9 +541,13 @@ Password: `unchained`
 <br>
 
 Troubleshooting: <br>
+
 - Make sure the app is still running on your 4KP while you are trying to access the website. <br>
+
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br>
+
 - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br>
+
 - Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br>
 
 </details>

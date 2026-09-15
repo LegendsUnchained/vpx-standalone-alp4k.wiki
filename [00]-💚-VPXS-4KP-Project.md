@@ -24,10 +24,10 @@
 ## _What is VPX Standalone for 4KP?_
 VPX Standalone for 4KP (VPXS or VPXS 4KP for short) is a community driven project to get VPX tables running directly on the AtGames Legends 4KP pinball machine, using only a USB drive!
 
-The main goals of the project: 
-- _Get VPXS tables running, and optimised, for the 4KP!_
-- _Build supporting tools that make it as easy as possible for the average person to install VPX tables!_
-- _Build a lovely supporting community alongside the project!_
+The main goals of the project:  <br>
+- _Get VPXS tables running, and optimised, for the 4KP!_ <br>
+- _Build supporting tools that make it as easy as possible for the average person to install VPX tables!_ <br>
+- _Build a lovely supporting community alongside the project!_ <br>
 
 <br>
 
@@ -48,10 +48,7 @@ The main goals of the project:
 
 
 ## _Do you support the HDP?_
-I'm sorry, but currently we only support the 4KP. 
-This project was already in it's second year when the HDP came out, so we would rather focus on finishing the project then increase the scope.
-
-We are hoping to get HDP support soon enough though, keep an eye on this space!
+Yes we do!
 
 <br>
 <br>
@@ -134,10 +131,10 @@ This is the 'everyman' solution to VPX gameplay on the 4KP.
 
 ## _So what exactly are we building here?_
 
-There are 3 components to VPXs on the 4KP:
-- Table Manager
-- Launcher
-- Bundle
+There are 3 components to VPXs on the 4KP: <br>
+- Table Manager <br>
+- Launcher <br>
+- Bundle <br>
 
 <br>
 
@@ -180,14 +177,14 @@ Any useful fixes or changes we make are then passed back into the main VPXS buil
 ## _What security is in place to protect the VPX community?_
 
 The safety of the VPX community is taken extremely seriously within this project.
-Below are just a few of the ways we are taking security into consideration:
-- Your 4KPs UUID numbers are recorded, and this gives us the ability to block unauthorised machines.
-- The launcher contain further DRM measures to further prevent reselling of USB drives.
-- Tables can only be added via the Table Manager. This means you cannot add tables directly via plugging the USB into a computer, further preventing USB stick sellers.
-- Direct links, to safe trusted websites, are used for all table file download links. MD5 Hash's are commonly provided for Rom files so that those a little more technically minded can confirm you have the correct file.
+Below are just a few of the ways we are taking security into consideration: <br>
+- Your 4KPs UUID numbers are recorded, and this gives us the ability to block unauthorised machines. <br>
+- The launcher contain further DRM measures to further prevent reselling of USB drives. <br>
+- Tables can only be added via the Table Manager. This means you cannot add tables directly via plugging the USB into a computer, further preventing USB stick sellers. <br>
+- Direct links, to safe trusted websites, are used for all table file download links. MD5 Hash's are commonly provided for Rom files so that those a little more technically minded can confirm you have the correct file. <br>
 - The Table Manager Wizard uses the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) to get even safer direct links
-- Table authors are given credit on every table added to the repository.
-- The Table Manager Wizard download links have cool-down timers to make it difficult to bulk load tables (aka given a folder of files to upload via Table Manager)
+- Table authors are given credit on every table added to the repository. <br>
+- The Table Manager Wizard download links have cool-down timers to make it difficult to bulk load tables (aka given a folder of files to upload via Table Manager) <br>
 
 <br>
 <br>
@@ -209,9 +206,9 @@ VPX Standalone and the Legends Unchained Launcher are free!
 
 If you like what we're doing, consider making a donation to one of the below charities chosen by the team:
 
-- n-i-x and cth77's charity of choice is [St Jude's](https://www.stjude.org/)
-- Wraiths is [Child's Play](https://www.childsplaycharity.org/) and [MSF/Doctors Without Borders](https://msf.org.uk/)
-- and Osies is [Trans Actual](https://transactual.org.uk/) and [Mermaids](https://mermaidsuk.org.uk/)
+- **n-i-x** and **cth77's** charity of choice is [St Jude's](https://www.stjude.org/)
+- **Wraiths** is [Child's Play](https://www.childsplaycharity.org/) and [MSF/Doctors Without Borders](https://msf.org.uk/)
+- and **Osies** is [Trans Actual](https://transactual.org.uk/) and [Mermaids](https://mermaidsuk.org.uk/)
 
 
 <br>

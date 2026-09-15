@@ -182,7 +182,7 @@ Below are just a few of the ways we are taking security into consideration: <br>
 - The launcher contain further DRM measures to further prevent reselling of USB drives. <br>
 - Tables can only be added via the Table Manager. This means you cannot add tables directly via plugging the USB into a computer, further preventing USB stick sellers. <br>
 - Direct links, to safe trusted websites, are used for all table file download links. MD5 Hash's are commonly provided for Rom files so that those a little more technically minded can confirm you have the correct file. <br>
-- The Table Manager Wizard uses the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) to get even safer direct links
+- The Table Manager Wizard uses the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) to get even safer direct links  <br>
 - Table authors are given credit on every table added to the repository. <br>
 - The Table Manager Wizard download links have cool-down timers to make it difficult to bulk load tables (aka given a folder of files to upload via Table Manager) <br>
 

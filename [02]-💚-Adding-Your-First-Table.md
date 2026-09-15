@@ -171,8 +171,8 @@ Then click `Continue`
 
 <br>
 
-> Username: <b style="color: var(--tm-accent);">legends</b><br>
-> Password: <b style="color: var(--tm-accent);">unchained`</b><br>
+Username: <b style="color: var(--tm-accent);">legends</b><br>
+Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <br>
 

@@ -458,9 +458,9 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-**Step One)** Plug your USB into your 4KP. Make sure it's the blue USB port. 
+<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your 4KP. Make sure it's the blue USB port. <br>
 
-**Step Two)** Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch`
+<b style="color: var(--tm-accent);">Step Two)</b> Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch` <br>
 
 <br>
 
@@ -481,7 +481,7 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 <br>
 
-**Step Three)** Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser
+<b style="color: var(--tm-accent);">Step Three)</b> Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser <br>
 
 <br>
 
@@ -491,17 +491,17 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 <br>
 
-**Step Four)** Log into the TM using the below details: 
+<b style="color: var(--tm-accent);">Step Four)</b> Log into the TM using the below details:  <br>
 
 <br>
 
-Username: `legends`<br>
-Password: `unchained`
+Username: <b style="color: var(--tm-accent);">legends</b> <br>
+Password: <b style="color: var(--tm-accent);">unchained</b>
 
 
 <br>
 
-**Step Five)** Click on `Updates` (either the popup box or the tab menu on the left hand side)
+<b style="color: var(--tm-accent);">Step Five)</b> Click on `Updates` (either the popup box or the tab menu on the left hand side)<br>
 
 <br>
 
@@ -513,7 +513,7 @@ Password: `unchained`
 <br>
 <br>
 
-**Step Six)** Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`
+<b style="color: var(--tm-accent);">Step Six)</b> Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`<br>
 
 <img alt="updates" src="https://github.com/user-attachments/assets/ea1a801b-de24-4113-a149-076b842e643b" />
 
@@ -521,7 +521,7 @@ Password: `unchained`
 <br>
 <br>
 
-**Step Seven)** Close and Reopen the Table Manager app on your 4KP!
+<b style="color: var(--tm-accent);">Step Seven)** Close and Reopen the Table Manager app on your 4KP!<br>
 
 
 <br>
@@ -533,8 +533,8 @@ Password: `unchained`
 
 <br>
 
-Username: `legends`<br>
-Password: `unchained`
+Username: <b style="color: var(--tm-accent);">legends</b> <br>
+Password: <b style="color: var(--tm-accent);">unchained</b>
 
 <br>
 <br>
@@ -547,13 +547,13 @@ Password: `unchained`
 
 Troubleshooting: <br>
 
-- Make sure the app is still running on your 4KP while you are trying to access the website. <br>
+- Make sure the app is still running on your 4KP while you are trying to access the website. <br><br>
 
-- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br>
+- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br><br>
 
-- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br>
+- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
 
-- Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br>
+- Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br><br>
 
 </details>
 

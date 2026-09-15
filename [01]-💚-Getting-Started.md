@@ -147,7 +147,7 @@ The USB needs to be at least: <br>
 
 <br>
 
-It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br><br>
+It needs to be formatted to either <b style="color: var(--tm-accent);">EXFAT</b> or <b style="color: var(--tm-accent);">FAT32</b>. Most USBs already come in one of these formats. <br><br>
 
 If you need to reformat your drive there are plenty of guides online. 
 
@@ -186,17 +186,17 @@ Yes! If you would like FDX storage on the drive you will just need to dual parti
 
 <b style="color: var(--tm-accent);">Step 1)</b> Insert your USB stick / flash drive into your PC. <br><br>
 
-<b>Step 2)</b> Open your Disk Management software <br><br>
+<b style="color: var(--tm-accent);">Step 2)</b> Open your Disk Management software <br><br>
 
-<b>Step 3)</b> Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
+<b style="color: var(--tm-accent);">Step 3)</b> Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
 
-<b>Step 4)</b> Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
+<b style="color: var(--tm-accent);">Step 4)</b> Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
 
-<b>Step 5)</b> Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
+<b style="color: var(--tm-accent);">Step 5)</b> Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
 
-<b>Step 6)</b> Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
+<b style="color: var(--tm-accent);">Step 6)</b> Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
 
-<b>Step 7)</b> For the Simple volume size in MB, enter one of the below: <br>
+<b style="color: var(--tm-accent);">Step 7)</b> For the Simple volume size in MB, enter one of the below: <br>
 
 - 16384 (to create a 16GB partition) <br>
 
@@ -209,11 +209,11 @@ I created a 32GB partition for use with a 256GB USB stick (65536). However, if y
 This partition will be re-formatted when we run Flash Drive X and used for running applications. <br><br> 
 
 
-<b>Step 8)</b> Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
+<b style="color: var(--tm-accent);">Step 8)</b> Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
 
-<b>Step 9)</b> Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
+<b style="color: var(--tm-accent);">Step 9)</b> Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
 
-<b>Step 10)</b> Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
+<b style="color: var(--tm-accent);">Step 10)</b> Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
 
 <br>
 <br>
@@ -296,11 +296,11 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 
 
-**Step One)** Plug your USB into your PC, and visit the website above
+<b style="color: var(--tm-accent);">Step One)</b> Plug your USB into your PC, and visit the website above
 
 <br>
 
-**Step Two)** Click `Install to USB Drive`
+<b style="color: var(--tm-accent);">Step Two)</b> Click `Install to USB Drive`
 
 <br>
 
@@ -310,7 +310,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-**Step Three)** Navigate to your USB drive, and click `Select Folder`
+<b style="color: var(--tm-accent);">Step Three)</b> Navigate to your USB drive, and click `Select Folder`
 
 <br>
 
@@ -321,7 +321,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-**Step Four)** Allow the Browser write permissions if it asks
+<b style="color: var(--tm-accent);">Step Four)</b> Allow the Browser write permissions if it asks
 
 <br>
 
@@ -331,7 +331,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-**Step Five)** We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here`
+<b style="color: var(--tm-accent);">Step Five)</b> We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here`
 
 <br>
 
@@ -341,7 +341,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-**Step Six)** Wait for the installer to do it's magic!
+<b style="color: var(--tm-accent);">Step Six)</b> Wait for the installer to do it's magic!
 
 <br>
 
@@ -351,7 +351,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-**Step Seven)** Once it's done, you are good to go! <br>
+<b style="color: var(--tm-accent);">Step Seven)</b> Once it's done, you are good to go! <br>
 Don't forget to safely remove your USB!
 
 <br>

@@ -130,13 +130,13 @@ No, it does not **have** to be. <br><br> But we recommend sticking to the compat
 
 <br>
 
-The USB needs to be at least:
+The USB needs to be at least: <br>
 
-- USB 3.1
+- USB 3.1  <br>
 
-- 400 MB/s Read Speed
+- 400 MB/s Read Speed  <br>
 
-- 110 MB/s Write Speed
+- 110 MB/s Write Speed <br>
 
 <br>
 <br>

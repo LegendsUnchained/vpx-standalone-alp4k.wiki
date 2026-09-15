@@ -1,22 +1,14 @@
 <a id="top"></a>
 
-**Table of Contents** 
-- [Step One: Get your USB](#get-your-usb)
-   - [FAQs](#usb-faqs)
-- [Step Two: Table Manager Install](#table-manager-install)
-   - [FAQs](#tm-install-faqs)
-- [Step Three: Table Manager Update](#table-manager-update)
-   - [FAQs](#tm-update-faqs)
+**Table of Contents**  <br>
+- [Step One: Get your USB](#get-your-usb) <br>
+   - [FAQs](#usb-faqs) <br>
+- [Step Two: Table Manager Install](#table-manager-install) <br>
+   - [FAQs](#tm-install-faqs) <br>
+- [Step Three: Table Manager Update](#table-manager-update) <br>
+   - [FAQs](#tm-update-faqs) <br>
 
 [Jump to the bottom](#bottom)
-
-<br>
-<br>
-
-> [!CAUTION]
-> ⚠️ **VPXS IS STILL IN BETA** ⚠️ <br>
-> If you are seeing this warning, that means we have not released this publicly yet! <br>
-> You will **NOT** be able to follow this guide less you are a beta tester!!! <br>
 
 <br>
 <br>

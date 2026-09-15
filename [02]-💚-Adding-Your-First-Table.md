@@ -157,7 +157,7 @@ Then click `Continue`
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Three)</br> Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser <br>
+<b style="color: var(--tm-accent);">Step Three)</b> Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser <br>
 
 <br>
 

@@ -4,15 +4,15 @@
 
 - [Step One: Get your USB](#get-your-usb) <br>
 
-&nbsp;&nbsp;&nbsp;- [FAQs](#usb-faqs) <br>
+- [Step One: Get your USB: FAQs](#usb-faqs) <br>
 
 - [Step Two: Table Manager Install](#table-manager-install) <br>
 
-   - [FAQs](#tm-install-faqs) <br>
+- [Step Two: Table Manager Install: FAQs](#tm-install-faqs) <br>
 
 - [Step Three: Table Manager Update](#table-manager-update) <br>
 
-   - [FAQs](#tm-update-faqs) <br>
+- [Step Three: Table Manager Update: FAQs](#tm-update-faqs) <br>
 
 [Jump to the bottom](#bottom)
 

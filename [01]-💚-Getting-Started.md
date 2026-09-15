@@ -4,7 +4,7 @@
 
 - [Step One: Get your USB](#get-your-usb) <br>
 
-- [Step One: Get your USB: FAQs](#usb-faqs) <br>
+- &nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#usb-faqs) <br>
 
 - [Step Two: Table Manager Install](#table-manager-install) <br>
 

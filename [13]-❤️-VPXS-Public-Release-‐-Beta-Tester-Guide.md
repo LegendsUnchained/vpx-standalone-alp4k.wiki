@@ -80,69 +80,6 @@ You can find a guide to find your UUID [here](https://github.com/LegendsUnchaine
 
 **Step 6)** Restart your 4KP. Once it's back on, you should see a firmware update! Make sure you are logged in and connected to the internet. <br/>
 
-<br/><br/>
-<br/><br/>
-<br/><br/>
-
-![bg](https://github.com/user-attachments/assets/71f7e49a-005e-45c5-bdc4-eba90e0f0857)
-
-# _Table Manager Update_
-
-![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
-
-## _Update Information and Warnings_
-
-It is then finally time to install the latest version of the Table Manager onto your USB drive!
-
-<br/>
-
-Please first review the warnings directly from Nix:
-> GL 2.0 will be the only supported version of VPX Standalone and Table Manager. You will be required to update to the beta firmware to continue beta testing VPX Standalone. <br/><br/>
-If you decide not to install the beta firmware, that's fine. You'll have until July 22nd to continue using the software you currently have. The Wizard will stop working today, but the launcher will continue working until the 22nd. I will not be releasing any further updates or expiration extensions for the current version.<br/><br/>
-You will be required to wipe your drives. Your current tables will not work with the DRM in the GL 2.0 release. All tables need to be reinstalled through Table Manager. Any backups you have will not work and cannot be restored.<br/><br/>
-The only file that can be backed up is the `vpx-sessions.json` in the root of your drive if you want to retain your play history dashboard.<br/><br/>
-While the beta firmware has an annoying "piracy" warning when launching External Applications, it's otherwise working fine for everyone who has tried it.<br/><br/>
-If you choose to continue, first thank you, and second your devices will still need to be online at least once every 2 weeks. This really shouldn't be an issue since Table Manager requires internet to be functional. Your device will be issued a license which expires in 14 days. This license will auto renew for as long as you meet the requirements for the beta so no more "expired launchers".
-
-<br>
-
-> DRM is super strict. All files contain DRM and file integrity is checked everywhere! If you install a file using the Wizard you cannot modify it afterwards. If you plan on modifying tables, you'll need to use the Manual Install instead. DRM violations are detected locally and your device will self-ban using the devices secure storage. <br/><br/> DO NOT: <br/><br/> - Share any files with any other users <br/> - Use a drive on any other cabinets but the one it's registered to <br/> - Modify any of the VPX files on your drive after install <br/>  <br/><br/> There are no second chances with DRM violations (there weren't before either).  <br/><br/>It will be solely my discretion whether or not a violation is a bug or a feature.
-
-<br/><br/>
-
-If you would like to save your `vpx-sessions.json`, open up the TM and download a copy onto your PC. Once you have the new Table Manager version you can paste it back onto the drive.
-
-
-<br>
-<br>
-<br>
-
-![bg2](https://github.com/user-attachments/assets/18d842e9-c47b-404c-b954-9025d732fda6)
-
-
-## _How to install the latest Table Manager_
-
-<br>
-
-Note, while the software is still in beta, you will have to have the `GL Beta` role on your Discord account to gain access. 
-
-Once the software is installed on your USB Drive, you will need to log into your Discord account so that we can verify your drive.
-
-Simply follow the below link, click `Install`, and follow the instructions!
-
-https://vpxtablemanager.com/
-
-If it's not working, make sure you are using Google Chrome or Microsoft Edge. Some Chromium based browsers like Brave won't work and Safari on Mac definitely won't work.
-
-<br>
-<br>
-
-Enjoy!! 🩷 
-
-Let us know via Discord if you find any bugs or issues. 
-
-And feel free to thank the team on Discord if you enjoy the release!
-
 <br>
 <br>
 <br>

@@ -136,7 +136,10 @@ The USB needs to be at least: <br>
 
 - 400 MB/s Read Speed  <br>
 
-- 110 MB/s Write Speed <br>
+- 110 MB/s Write Speed 
+
+<br>
+<br>
 
 </details>
 <details>
@@ -150,6 +153,9 @@ If you need to reformat your drive there are plenty of guides online.
 
 Here are a couple: <a href="https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows">[Sandisk]</a> | <a href="https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive">[WagnersTechTalk]</a>
 
+<br>
+<br>
+
 </details>
 <details>
 <summary>ℹ️ Can I still put my BOYG / Attract Videos etc on the USB?</summary>
@@ -160,6 +166,9 @@ Yes! All those folders can continue to exist on the same partition as the VPXS t
 
 In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
 
+<br>
+<br>
+
 </details>
 
 <details>
@@ -169,25 +178,25 @@ In fact, its easier then ever to add / edit / remove those files as the Table Ma
 
 Yes! If you would like FDX storage on the drive you will just need to dual partition your drive. <br><br>
 
-⚠️ **WARNING!!!**  <br>
+⚠️ <b>WARNING!!!</b>  <br>
 
-⚠️ **Be very careful! If you format the wrong drive, you can lose everything on your PC!**  <br>
+⚠️ <b>Be very careful! If you format the wrong drive, you can lose everything on your PC!</b>  <br>
 
-⚠️ **THE BELOW IS A SIMPLE GUIDE! CONTINUE AT YOUR OWN RISK!**  <br><br>
+⚠️ <b>THE BELOW IS A SIMPLE GUIDE! CONTINUE AT YOUR OWN RISK!</b>  <br><br>
 
-Step 1) Insert your USB stick / flash drive into your PC. <br><br>
+<b style="color: var(--tm-accent);">Step 1)</b> Insert your USB stick / flash drive into your PC. <br><br>
 
-Step 2) Open your Disk Management software <br><br>
+<b>Step 2)</b> Open your Disk Management software <br><br>
 
-Step 3) Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
+<b>Step 3)</b> Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
 
-Step 4) Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
+<b>Step 4)</b> Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
 
-Step 5) Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
+<b>Step 5)</b> Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
 
-Step 6) Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
+<b>Step 6)</b> Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
 
-Step 7) For the Simple volume size in MB, enter one of the below: <br>
+<b>Step 7)</b> For the Simple volume size in MB, enter one of the below: <br>
 
 - 16384 (to create a 16GB partition) <br>
 
@@ -200,11 +209,14 @@ I created a 32GB partition for use with a 256GB USB stick (65536). However, if y
 This partition will be re-formatted when we run Flash Drive X and used for running applications. <br><br> 
 
 
-Step 8) Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
+<b>Step 8)</b> Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
 
-Step 9) Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
+<b>Step 9)</b> Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
 
-Step 10) Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
+<b>Step 10)</b> Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
+
+<br>
+<br>
 
 </details>
 

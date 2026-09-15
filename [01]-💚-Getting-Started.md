@@ -4,15 +4,15 @@
 
 - [Step One: Get your USB](#get-your-usb) <br>
 
-- &nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#usb-faqs) <br>
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#usb-faqs) <br>
 
 - [Step Two: Table Manager Install](#table-manager-install) <br>
 
-- [Step Two: Table Manager Install: FAQs](#tm-install-faqs) <br>
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#tm-install-faqs) <br>
 
 - [Step Three: Table Manager Update](#table-manager-update) <br>
 
-- [Step Three: Table Manager Update: FAQs](#tm-update-faqs) <br>
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#tm-update-faqs) <br>
 
 [Jump to the bottom](#bottom)
 
@@ -119,7 +119,7 @@ You can find below the official supported list:
 
 <br>
 
-> No, it does not **have** to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+No, it does not **have** to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
 
 <br>
 <br>
@@ -130,10 +130,10 @@ You can find below the official supported list:
 
 <br>
 
-> The USB needs to be at least:
-> - USB 3.1
-> - 400 MB/s Read Speed
-> - 110 MB/s Write Speed
+The USB needs to be at least:
+- USB 3.1
+- 400 MB/s Read Speed
+- 110 MB/s Write Speed
 
 <br>
 <br>
@@ -144,8 +144,8 @@ You can find below the official supported list:
 
 <br>
 
-> It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br><br>
-> If you need to reformat your drive there are plenty of guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
+It needs to be formatted to either EXFAT or FAT32. Most USBs already come in one of these formats. <br><br>
+If you need to reformat your drive there are plenty of guides online. Here are a couple: [Sandisk](https://support-en.sandisk.com/app/answers/detailweb/a_id/50277/~/format-usb-flash-and-external-drive-as-exfat-using-windows-for-use-on-windows) | [WagnersTechTalk](https://wagnerstechtalk.com/al-coinopsxv/#Prepare_USB_Drive)
 
 <br>
 <br>
@@ -156,8 +156,8 @@ You can find below the official supported list:
 
 <br>
 
-> Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! <br><br> 
-> In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
+Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! <br><br> 
+In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
 
 <br>
 <br>
@@ -169,40 +169,40 @@ You can find below the official supported list:
 
 <br>
 
-> Yes! If you would like FDX storage on the drive you will just need to dual partition your drive. <br><br>
+Yes! If you would like FDX storage on the drive you will just need to dual partition your drive. <br><br>
 
-> ⚠️ **WARNING!!!**  <br>
-> ⚠️ **Be very careful! If you format the wrong drive, you can lose everything on your PC!**  <br>
-> ⚠️ **THE BELOW IS A SIMPLE GUIDE! CONTINUE AT YOUR OWN RISK!**  <br><br>
+⚠️ **WARNING!!!**  <br>
+⚠️ **Be very careful! If you format the wrong drive, you can lose everything on your PC!**  <br>
+⚠️ **THE BELOW IS A SIMPLE GUIDE! CONTINUE AT YOUR OWN RISK!**  <br><br>
 
-> Step 1) Insert your USB stick / flash drive into your PC. <br><br>
+Step 1) Insert your USB stick / flash drive into your PC. <br><br>
 
-> Step 2) Open your Disk Management software <br><br>
-
-
-> Step 3) Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
-
-> Step 4) Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
-
-> Step 5) Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
-
-> Step 6) Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
-
-> Step 7) For the Simple volume size in MB, enter one of the below: 
-> - 16384 (to create a 16GB partition)
-> - 32768 (to create a 32GB partition) 
-> - 65536 (to created a 64GB partition). 
-
-> I created a 32GB partition for use with a 256GB USB stick (65536). However, if you're using a 64GB/128GB USB stick, to go with 16GB (16384). <br>
-
-> This partition will be re-formatted when we run Flash Drive X and used for running applications. <br><br> 
+Step 2) Open your Disk Management software <br><br>
 
 
-> Step 8) Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
+Step 3) Locate your USB drive (it should state `Removable`) <br>(NOTE: I recommend not having any other USB storage devices connected to your computer during this step to avoid any confusion/mistakes.) <br><br>
 
-> Step 9) Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
+Step 4) Right-click on the drive, and select Delete Volume - and click Yes (again, triple-check it's the correct drive!!) <br><br>
 
-> Step 10) Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
+Step 5) Next, we'll create two separate partitions on this drive. The first will be for Flash Drive X, the other for the your external applications (VPXS / Attract mode videos / BOYG). <br><br> 
+
+Step 6) Right-click in the Unallocated section of the USB drive and select New Simple Volume. <br><br> 
+
+Step 7) For the Simple volume size in MB, enter one of the below: 
+- 16384 (to create a 16GB partition)
+- 32768 (to create a 32GB partition) 
+- 65536 (to created a 64GB partition). 
+
+I created a 32GB partition for use with a 256GB USB stick (65536). However, if you're using a 64GB/128GB USB stick, to go with 16GB (16384). <br>
+
+This partition will be re-formatted when we run Flash Drive X and used for running applications. <br><br> 
+
+
+Step 8) Select FAT32 for the File system type. Continue through and create the partition.<br><br> 
+
+Step 9) Next, on the remaining unallocated space, create another New Simple Volume<br><br> 
+
+Step 10) Use the full remaining space, and choose file system type exFat. Continue through and create the partition.<br><br> 
 
 <br>
 <br>
@@ -285,11 +285,11 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 
 
-> **Step One)** Plug your USB into your PC, and visit the website above
+**Step One)** Plug your USB into your PC, and visit the website above
 
 <br>
 
-> **Step Two)** Click `Install to USB Drive`
+**Step Two)** Click `Install to USB Drive`
 
 <br>
 
@@ -299,7 +299,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-> **Step Three)** Navigate to your USB drive, and click `Select Folder`
+**Step Three)** Navigate to your USB drive, and click `Select Folder`
 
 <br>
 
@@ -310,7 +310,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-> **Step Four)** Allow the Browser write permissions if it asks
+**Step Four)** Allow the Browser write permissions if it asks
 
 <br>
 
@@ -320,7 +320,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-> **Step Five)** We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here`
+**Step Five)** We will check you've selected a valid USB drive. If everything is okay then click `Yes, install here`
 
 <br>
 
@@ -330,7 +330,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-> **Step Six)** Wait for the installer to do it's magic!
+**Step Six)** Wait for the installer to do it's magic!
 
 <br>
 
@@ -340,8 +340,8 @@ On the website and you can add / update / remove VPX tables, update software, an
 <br>
 <br>
 
-> **Step Seven)** Once it's done, you are good to go! <br>
-> Don't forget to safely remove your USB!
+**Step Seven)** Once it's done, you are good to go! <br>
+Don't forget to safely remove your USB!
 
 <br>
 
@@ -364,7 +364,7 @@ On the website and you can add / update / remove VPX tables, update software, an
 
 <br>
 
-> [https://vpxtablemanager.com/](https://vpxtablemanager.com/)
+[https://vpxtablemanager.com/](https://vpxtablemanager.com/)
 
 <br>
 <br>
@@ -447,9 +447,9 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-> **Step One)** Plug your USB into your 4KP. Make sure it's the blue USB port. 
+**Step One)** Plug your USB into your 4KP. Make sure it's the blue USB port. 
 
-> **Step Two)** Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch`
+**Step Two)** Navigate to the `External Applications` tab, and click on `Table Manager` > `Launch`
 
 <br>
 
@@ -470,7 +470,7 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 <br>
 
-> **Step Three)** Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser
+**Step Three)** Jot down / photo the URL on the Table Manager and enter it into your phone / PC browser
 
 <br>
 
@@ -480,17 +480,17 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 <br>
 
-> **Step Four)** Log into the TM using the below details: 
+**Step Four)** Log into the TM using the below details: 
 
 <br>
 
-> Username: `legends`<br>
-> Password: `unchained`
+Username: `legends`<br>
+Password: `unchained`
 
 
 <br>
 
-> **Step Five)** Click on `Updates` (either the popup box or the tab menu on the left hand side)
+**Step Five)** Click on `Updates` (either the popup box or the tab menu on the left hand side)
 
 <br>
 
@@ -502,7 +502,7 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 <br>
 
-> **Step Six)** Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`
+**Step Six)** Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`
 
 <img alt="updates" src="https://github.com/user-attachments/assets/ea1a801b-de24-4113-a149-076b842e643b" />
 
@@ -510,7 +510,7 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 <br>
 
-> **Step Seven)** Close and Reopen the Table Manager app on your 4KP!
+**Step Seven)** Close and Reopen the Table Manager app on your 4KP!
 
 
 <br>
@@ -522,8 +522,8 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-> Username: `legends`<br>
-> Password: `unchained`
+Username: `legends`<br>
+Password: `unchained`
 
 <br>
 <br>
@@ -534,11 +534,11 @@ After that you are all set up to start installing tables via the Table Manager W
 
 <br>
 
-> Troubleshooting: <br>
-> - Make sure the app is still running on your 4KP while you are trying to access the website. <br>
-> - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br>
-> - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br>
-> - Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br>
+Troubleshooting: <br>
+- Make sure the app is still running on your 4KP while you are trying to access the website. <br>
+- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br>
+- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br>
+- Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br>
 
 </details>
 

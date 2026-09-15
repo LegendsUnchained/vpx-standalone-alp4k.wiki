@@ -119,7 +119,7 @@ You can find below the official supported list:
 
 <br>
 
-No, it does not <b>have</b> to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+<b style="color: var(--tm-accent);">No</b>, it does not <b>have</b> to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
 
 <br>
 <br>
@@ -130,13 +130,13 @@ No, it does not <b>have</b> to be. <br><br> But we recommend sticking to the com
 
 <br>
 
-The USB needs to be at least: <br>
+<b style="color: var(--tm-accent);">The USB needs to be at least:</b> <br>
 
 - USB 3.1  <br>
 
-- 400 MB/s Read Speed  <br>
+- 400 MB/s Read Speed <br>
 
-- 110 MB/s Write Speed 
+- 110 MB/s Write Speed
 
 <br>
 <br>
@@ -162,7 +162,7 @@ Here are a couple: <a href="https://support-en.sandisk.com/app/answers/detailweb
 
 <br>
 
-Yes! All those folders can continue to exist on the same partition as the VPXS table files/folders! <br><br> 
+<b style="color: var(--tm-accent);">Yes!</b> All those folders can continue to exist on the same partition as the VPXS table files/folders! <br><br> 
 
 In fact, its easier then ever to add / edit / remove those files as the Table Manager can be used to edit your USB files from your PC without removing the USB!
 

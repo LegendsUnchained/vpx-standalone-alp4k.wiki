@@ -1,14 +1,21 @@
 <a id="top"></a>
 
 **Table of Contents** 
-- [Step One: Select a Table](#choose-your-table)
-   - [FAQs](#select-faqs)
-- [Step Two: Download Files](#download-the-files)
-   - [FAQs](#download-faqs)
-- [Step Three: Upload Files](#upload-the-files)
-   - [FAQs](#upload-faqs)
-- [Step Four: Install](#install)
-- [Step Five: Play!](#play)
+- [Step One: Select a Table](#choose-your-table) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#select-faqs) <br>
+
+- [Step Two: Download Files](#download-the-files) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#download-faqs) <br>
+
+- [Step Three: Upload Files](#upload-the-files) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#upload-faqs) <br>
+
+- [Step Four: Install](#install) <br>
+
+- [Step Five: Play!](#play) <br>
 
 [Jump to the bottom](#bottom)
 

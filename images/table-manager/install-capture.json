@@ -1,0 +1,8 @@
+[
+  {
+    "name": "baywatch-install",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": []
+  }
+]

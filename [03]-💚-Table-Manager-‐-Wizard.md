@@ -79,8 +79,8 @@ The tables added via the wizard will:
 
 <br>
 
-<img width="1500" alt="im1" src="https://github.com/user-attachments/assets/a4c6e7a5-c642-4223-9b71-91c5d664c897" />
-<img width="1500" alt="im2" src="https://github.com/user-attachments/assets/cc2d6112-2e2f-4471-912f-11f2c30fb855" />
+<img alt="baywatch select" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-select.png" />
+<img alt="baywatch download" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-download.png" />
 
 <br>
 <br>
@@ -98,14 +98,14 @@ If you need help getting onto the Table Manager, then review the previous <b sty
 
 Once in the TM, select the `Add Table` button on the left hand side nav bar:
 
-<img width="700" alt="img3" src="https://github.com/user-attachments/assets/2cc16ba7-3767-4f12-bc75-a3ccdbc23965" />
+<img alt="add table navigation" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/add-table-navigation.png" />
 
 <br>
 <br>
 
-The Wizard should then appear. If not, select `Wizard` from the top centre tabs:
+The Wizard opens on the `Select` step. If you are in manual mode, select `Switch to Wizard` at the top right:
 
-<img width="700" alt="img4" src="https://github.com/user-attachments/assets/d398f7db-0e6f-49fe-b66f-94e52e1ee07d" />
+<img alt="baywatch select step" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-select-step.png" />
 
 <br>
 <br>
@@ -118,23 +118,23 @@ The Wizard should then appear. If not, select `Wizard` from the top centre tabs:
 
 There are multiple ways to select a table to install! 
 
-1) Use the left and right arrows to scroll through the list. This is a great way to browse as you get to see all the table images and information!
+1) Browse the table list on the left. Select a table to see its artwork and information on the right.
 
-<img width="700" alt="img5" src="https://github.com/user-attachments/assets/24f5abf5-9783-42d1-a818-b5a0217f2956" />
-
-<br>
-<br>
-
-2) Use the dropdown by clicking on the table name bar, from here you can scroll and select a table!
-
-<img width="700" alt="img6" src="https://github.com/user-attachments/assets/9b1dd4f8-4364-4c70-b25d-1f301cb70957" />
+<img alt="baywatch browse" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-browse.png" />
 
 <br>
 <br>
 
-3) Search by typing! Click on the table name bar and start typing to search the table list
+2) Scroll the list and click a table, or use the up/down arrow keys while the search field is focused.
 
-<img width="700" alt="img7" src="https://github.com/user-attachments/assets/6594cc9d-3ae3-45c4-8fa4-a84e5ad0c585" />
+<img alt="baywatch browse" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-browse.png" />
+
+<br>
+<br>
+
+3) Type in the search field to filter by table title, manufacturer, year or author.
+
+<img alt="baywatch search" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-search.png" />
 
 
 <br>
@@ -148,42 +148,48 @@ There are multiple ways to select a table to install!
 
 Once you've selected a table you'd like to install, click the `Continue` button:
 
-<img width="611" alt="img7" src="https://github.com/user-attachments/assets/2a700b6b-9c5f-4bb8-9a79-0a673d3739d3" />
+<img alt="baywatch continue" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-continue.png" />
 
 <br>
 <br>
 
-That will take you to the main install page:
+That opens the `Download` step:
 
-<img width="1500" alt="img7" src="https://github.com/user-attachments/assets/411351ed-cc9d-4b27-8975-a41c76539d59" />
+<img alt="baywatch download guide" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-download-guide.png" />
+
+The numbered callouts show **1)** table information, folder and FPS, **2)** download links, and **3)** the notes describing the required files and versions.
+
+Select `Next` to open the separate Upload step: **4)** choose your files, then **5)** check the verified and mismatch counts.
+
+<img alt="Baywatch Upload step: file inputs and verification callouts" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-upload-guide.png" />
 
 <br>
 <br>
 
-1) Download each of the files from the Download Links on the right hand side. <br>
-   _**Note: You will not be able to upload any files on the left hand side without having clicked each of these buttons.**_
+1) Open each required download link and download the version listed in the `Notes` column. Then select `Next` to open the `Upload` step. <br>
+   _**Open the download links before choosing the corresponding upload files.**_
 2) Once you have downloaded all the files, unzip the ones that need to be unzipped:
    - `.vpx` file needs to be *not zipped*
    - `.directB2S` file needs to be *not zipped*
    - `ROM FILE` file needs to be ***zipped***
    - `.c7Z` Serum file needs to be *not zipped*
    - `PUP FILE` file needs to be ***zipped*** and uploaded whole as downloaded
-3) Upload each file in the inputs on the left hand side of the page
-4) Double check the 'File Check' tick boxes that you've uploaded the correct files! If not, upload the correct one.
+3) Choose each required file in the `Upload files` panel.
+4) Check the verification summary: all required files should be ready, with no mismatches. If a file does not match, choose the correct version.
 5) If everything was successful then you should see the page like the image below! <br>
-_**If not, re-read the above instructions and any instructions in the `Notes` field on the right hand side of the page**_
-6) Press `Submit` and wait!
+_**If not, return to `Downloads` and re-read the instructions and the `Notes` column.**_
+6) Press `Install` and wait!
 
-<img width="1500" alt="img7" src="https://github.com/user-attachments/assets/47e0914b-6a4e-4078-b73f-1b4de8088987" />
+<img alt="baywatch upload ready" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-upload-ready.png" />
 
 <br>
 <br>
 
-Once you've hit submit, the wizard will install the table - and apply addition fixes, like the BASS fix (if needed) 
+Once you've selected `Install`, the wizard uploads the files and installs the table, applying fixes where needed.
 
 Please be patient!
 
-<img width="500" alt="img7" src="https://github.com/user-attachments/assets/f0984bc0-7fc7-4f9c-afcb-f5833464f77a" />
+<img alt="baywatch install" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/baywatch-install.png" />
 
 <br>
 <br>
@@ -376,7 +382,7 @@ If not, then message us in the `#beta-testers` channel!
 
 ## _Can you still add tables manually?_
 
-Yes! We still have the `Add Table > Manual` tab, and you can freely play any table on the repo via the Manual method!
+Yes! We still have the `Add Table > Switch to Manual` tab, and you can freely play any table on the repo via the Manual method!
 
 We would recommend however to install any tables that are available in the Wizard, through the Wizard and not manually!
 
@@ -399,11 +405,11 @@ Non-Wizard tables will not be blocked in any way.
 
 ## _Why doesn't this table appear in my Wizard Dropdown?_
 
-The wizard checks what tables you already have installed and those do not appear in the dropdown menu. 
+The wizard checks which tables are already installed and excludes them from the selection list.
 
 For example:
 1) I am trying to install `Baywatch`, but it's not in my wizard table selection list...
-2) Likely, I already have a `vpx-baywatch` folder in `USB Root > External`
+2) Likely, I already have a `vpx-baywatch` folder in `File Manager > external`
 3) Delete the `vpx-baywatch` folder
 4) Now the `Baywatch` table is in the wizard!
 
@@ -419,7 +425,7 @@ No, you cannot currently update an existing table using the Wizard
 
 **_That feature is planned, and will eventually exist. Please be patient in the meantime_**
 
-To get all the features / improvements from the wizard, then please delete the existing folder in `USB Root > External` and reinstall using the Wizard!
+To get all the features / improvements from the wizard, then please delete the existing folder in `File Manager > external` and reinstall using the Wizard!
 
 
 <br>
@@ -436,7 +442,7 @@ Sometimes the process goes wrong through things beyond our control, like interne
 
 If your table doesn't work:
 
-_**The first thing to do is delete the folder in `USB Root > External` and reinstall it!**_
+_**The first thing to do is delete the folder in `File Manager > external` and reinstall it!**_
 
 <br>
 

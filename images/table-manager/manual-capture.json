@@ -1,0 +1,92 @@
+[
+  {
+    "name": "manual-install",
+    "route": "/tables/wizard?mode=manual",
+    "track": "stable",
+    "callouts": []
+  },
+  {
+    "name": "manual-identity-guide",
+    "route": "/tables/wizard?mode=manual",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 362.109375,
+        "y": 286.984375,
+        "width": 552.890625,
+        "height": 41,
+        "label": "1 \u00b7 Folder name from repository"
+      },
+      {
+        "x": 933,
+        "y": 286.984375,
+        "width": 606,
+        "height": 41,
+        "label": "2 \u00b7 Title from README"
+      },
+      {
+        "x": 309,
+        "y": 535.96875,
+        "width": 399.328125,
+        "height": 47,
+        "label": "3 \u00b7 launcher.png from repository"
+      }
+    ]
+  },
+  {
+    "name": "manual-files-guide",
+    "route": "/tables/wizard?mode=manual",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 724.328125,
+        "y": 535.96875,
+        "width": 399.328125,
+        "height": 47,
+        "label": "4 \u00b7 VPX: README download"
+      },
+      {
+        "x": 309,
+        "y": 621.765625,
+        "width": 399.328125,
+        "height": 47,
+        "label": "5 \u00b7 table.vbs: repository"
+      },
+      {
+        "x": 724.328125,
+        "y": 621.765625,
+        "width": 399.328125,
+        "height": 47,
+        "label": "6 \u00b7 table.ini: repository"
+      },
+      {
+        "x": 1139.65625,
+        "y": 621.765625,
+        "width": 399.34375,
+        "height": 47,
+        "label": "7 \u00b7 Backglass: README download"
+      },
+      {
+        "x": 309,
+        "y": 707.5625,
+        "width": 399.328125,
+        "height": 47,
+        "label": "8 \u00b7 ROM ZIP: README download"
+      },
+      {
+        "x": 724.328125,
+        "y": 707.5625,
+        "width": 399.328125,
+        "height": 47,
+        "label": "9 \u00b7 nvram.nv: repository"
+      },
+      {
+        "x": 1139.65625,
+        "y": 707.5625,
+        "width": 399.34375,
+        "height": 47,
+        "label": "10 \u00b7 Colored ROM: README download"
+      }
+    ]
+  }
+]

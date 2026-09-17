@@ -45,9 +45,9 @@ The table .ini file is where all the table settings are stored. This includes PO
 
 There are multiple `.ini` files that VPXS use, but only one that we would want to edit. 
 
-The `.ini` file that you want to edit will be called the _same name as your `.vpx` file_, but with the `.ini` extension.
+Open `File Manager > external > vpx-table`. The `.ini` file that you want to edit has the _same name as your `.vpx` file_, but with the `.ini` extension. If a `table.ini` template is also present, do not edit that template.
 
-<img width="1500" alt="Untitled" src="https://github.com/user-attachments/assets/1a1d0c83-216d-4a35-824d-e925702d1966" />
+<img alt="table ini location" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/table-ini-location.png" />
 
 
 <br>

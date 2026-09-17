@@ -1,0 +1,43 @@
+[
+  {
+    "name": "global-ini-location",
+    "route": "/files",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 289,
+        "y": 523,
+        "width": 1270,
+        "height": 46,
+        "label": "Global settings in the USB root"
+      }
+    ]
+  },
+  {
+    "name": "global-ini-editor",
+    "route": "/files/Default_VPinballX.ini",
+    "track": "stable",
+    "callouts": []
+  },
+  {
+    "name": "table-ini-location",
+    "route": "/files/external/vpx-baywatch/",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 289,
+        "y": 571,
+        "width": 1270,
+        "height": 46,
+        "label": "Edit the INI matching the VPX filename"
+      },
+      {
+        "x": 289,
+        "y": 893,
+        "width": 1270,
+        "height": 46,
+        "label": "Do not edit this template"
+      }
+    ]
+  }
+]

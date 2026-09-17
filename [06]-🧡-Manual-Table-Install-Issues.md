@@ -462,9 +462,9 @@ _Examples:_
 
 First of all, you need a `Default_VPinballX.ini` in the root of your USB drive.
 
-In the Table Manager, create a new file called `Default_VPinballX.ini` directly in the root of the drive.
+Open `File Manager` in the sidebar. At the USB root, use `New file` to create `Default_VPinballX.ini` if it does not already exist. Double-click it to open the editor.
 
-<img width="600" alt="Screenshot 2025-03-17 130122" src="https://github.com/user-attachments/assets/bbbb41fb-7ff4-41c4-a79d-c3cfc4ba42a5" />
+<img alt="global ini location" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/global-ini-location.png" />
 
 <br>
 <br>
@@ -477,7 +477,7 @@ DMDLeftOffset = 15
 DMDRightOffset = 0
 ```
 
-<img width="500" alt="Screenshot 2025-03-17 172447" src="https://github.com/user-attachments/assets/97211490-c2eb-4475-89b2-cc95e9019324" />
+<img alt="global ini editor" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/global-ini-editor.png" />
 
 <br>
 <br>

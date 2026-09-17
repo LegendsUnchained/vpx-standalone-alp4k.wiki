@@ -1,0 +1,418 @@
+[
+  {
+    "name": "add-table-navigation",
+    "route": "/dashboard",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 14,
+        "y": 321.25,
+        "width": 209,
+        "height": 44,
+        "label": "Add Table"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-select",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": []
+  },
+  {
+    "name": "baywatch-select-step",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 288,
+        "y": 111.1875,
+        "width": 626,
+        "height": 38,
+        "label": "Select a table"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-browse",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 289,
+        "y": 238.1875,
+        "width": 624,
+        "height": 669.8125,
+        "label": "Browse the table list"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-search",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 303,
+        "y": 186.1875,
+        "width": 596,
+        "height": 38,
+        "label": "Type to search"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-continue",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 957,
+        "y": 895,
+        "width": 580,
+        "height": 42,
+        "label": "Continue to downloads"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-download",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": []
+  },
+  {
+    "name": "baywatch-download-guide",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 289,
+        "y": 465.1875,
+        "width": 1270,
+        "height": 202,
+        "label": "Download the required versions"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-upload-ready",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1249.578125,
+        "y": 463.1875,
+        "width": 289.421875,
+        "height": 26,
+        "label": "Check every file"
+      },
+      {
+        "x": 1449.484375,
+        "y": 817.171875,
+        "width": 110.515625,
+        "height": 40,
+        "label": "Install"
+      }
+    ]
+  },
+  {
+    "name": "baywatch-install",
+    "route": "/tables/wizard?table=vpx-baywatch",
+    "track": "stable",
+    "callouts": []
+  },
+  {
+    "name": "godzilla-browse",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 289,
+        "y": 238.1875,
+        "width": 624,
+        "height": 669.8125,
+        "label": "Browse the table list"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-continue",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 957,
+        "y": 895,
+        "width": 580,
+        "height": 42,
+        "label": "Continue to downloads"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-download-guide",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 289,
+        "y": 465.1875,
+        "width": 1270,
+        "height": 257,
+        "label": "Download the required versions"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-download-vpx",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1392.046875,
+        "y": 514.1875,
+        "width": 148.953125,
+        "height": 30,
+        "label": "Open download page"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-download-backglass",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1377.234375,
+        "y": 569.1875,
+        "width": 163.765625,
+        "height": 30,
+        "label": "Open download page"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-download-rom",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1392.046875,
+        "y": 624.1875,
+        "width": 148.953125,
+        "height": 30,
+        "label": "Open download page"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-download-color",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1377.234375,
+        "y": 679.1875,
+        "width": 163.765625,
+        "height": 30,
+        "label": "Open download page"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-download-next",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1473.859375,
+        "y": 775.1875,
+        "width": 86.140625,
+        "height": 40,
+        "label": "Next: upload files"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-upload-empty",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 288,
+        "y": 446.1875,
+        "width": 1272,
+        "height": 376.1875,
+        "label": "Choose each required file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-choose-vpx",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 309,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Choose VPX file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-uploaded-vpx",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 309,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Selected file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-choose-backglass",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 620.5,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Choose BACKGLASS file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-uploaded-backglass",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 620.5,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Selected file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-choose-rom",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 932,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Choose ROM file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-uploaded-rom",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 932,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Selected file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-choose-pal",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1243.5,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Choose PAL file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-uploaded-pal",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1243.5,
+        "y": 561.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Selected file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-choose-vni",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 309,
+        "y": 671.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Choose VNI file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-uploaded-vni",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 309,
+        "y": 671.1875,
+        "width": 295.5,
+        "height": 48,
+        "label": "Selected file"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-upload-ready",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1250.109375,
+        "y": 463.1875,
+        "width": 288.890625,
+        "height": 26,
+        "label": "Check every file"
+      },
+      {
+        "x": 1449.484375,
+        "y": 874.375,
+        "width": 110.515625,
+        "height": 40,
+        "label": "Install"
+      }
+    ]
+  },
+  {
+    "name": "godzilla-install",
+    "route": "/tables/wizard?table=vpx-godzilla",
+    "track": "stable",
+    "callouts": []
+  }
+]

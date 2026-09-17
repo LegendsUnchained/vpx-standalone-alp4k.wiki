@@ -1,0 +1,51 @@
+[
+  {
+    "name": "updates-navigation",
+    "route": "/files/",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 14,
+        "y": 572.25,
+        "width": 209,
+        "height": 44,
+        "label": "Updates"
+      }
+    ]
+  },
+  {
+    "name": "updates-notification",
+    "route": "/files/",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1426.1875,
+        "y": 922,
+        "width": 110.8125,
+        "height": 32,
+        "label": "Open available updates"
+      }
+    ]
+  },
+  {
+    "name": "system-updates",
+    "route": "/updates",
+    "track": "stable",
+    "callouts": [
+      {
+        "x": 1127,
+        "y": 170.375,
+        "width": 100,
+        "height": 34,
+        "label": "Update available"
+      },
+      {
+        "x": 1127,
+        "y": 305.875,
+        "width": 100,
+        "height": 34,
+        "label": "Update Table Manager first"
+      }
+    ]
+  }
+]

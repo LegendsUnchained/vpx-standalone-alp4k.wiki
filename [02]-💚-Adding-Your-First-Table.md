@@ -97,13 +97,13 @@ This is a form that helps you install VPX tables easily!
 
 <br> 
 
-In the centre of the page, you will see a drop-down box. Here you can scroll through the available table list, or type to search.
+On the left of the Select step, browse the table list or type in the search field. The selected table’s artwork and information appear on the right.
 
 <br> 
 
 Choose a table to install. 
 
-For this demo I've selected Pinsides [#1 rated table](https://pinside.com/pinball/top-100) of all time... [Godzilla !!](https://pinside.com/pinball/machine/godzilla/ratings) <br> 
+For this walkthrough, select **Godzilla (Sega 1998)**. <br>
 
 
 <br> 
@@ -112,7 +112,7 @@ Then click `Continue`
 
 <br> 
 
-<img alt="select table" src="https://github.com/user-attachments/assets/e0aadbf5-a1a6-4db1-a5bc-b911f69cf1f2" />
+<img alt="godzilla continue" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-continue.png" />
 
 <br>
 <br>
@@ -177,19 +177,19 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 <br>
 
 
-<b style="color: var(--tm-accent);">Step Five)</b> Click on `Add Table`, either on the left hand side nav, or the dashboard <br>
+<b style="color: var(--tm-accent);">Step Five)</b> Click `Add Table` in the left sidebar <br>
 
  
-<img alt="2" src="https://github.com/user-attachments/assets/8f2ea5be-e7d9-49f5-aac4-63c76936d2a1" />
+<img alt="add table navigation" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/add-table-navigation.png" />
 
 <br>
 <br>
 <br>
 
 
-<b style="color: var(--tm-accent);">Step Six)</b> Click on the drop-down box in the center of the screen <br>
+<b style="color: var(--tm-accent);">Step Six)</b> Browse the table list on the left of the Select step <br>
 
-<img alt="3" src="https://github.com/user-attachments/assets/426139e0-45bb-476a-a667-65a59987e3d3" />
+<img alt="godzilla browse" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-browse.png" />
 
 <br>
 <br>
@@ -197,7 +197,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <b style="color: var(--tm-accent);">Step Seven)</b> Select a table, and click `Continue` <br>
 
-<img alt="4" src="https://github.com/user-attachments/assets/b2a49c9f-833b-477f-b70e-377cd0857e6e" />
+<img alt="godzilla continue" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-continue.png" />
 
 <br>
 <br>
@@ -208,9 +208,9 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <br>
 
-<b style="color: var(--tm-accent);">Yes you can!</b> Simply click the drop-down box, and start typing <br>
+<b style="color: var(--tm-accent);">Yes you can!</b> Type in the search field; you can also search by manufacturer, year or author <br>
 
-<img alt="image" src="https://github.com/user-attachments/assets/b21a4d20-b4d2-4346-82f9-4e42014cd3b8" />
+<img alt="search by manufacturer" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/search-by-manufacturer.png" />
 
 <br>
 <br>
@@ -281,7 +281,9 @@ If you already have a <b style="color: var(--tm-accent);">table / folder with th
 # Download the Files
 
 
-On the second page of the Wizard, you will be given download links to the various files needed for the install. 
+On the second page of the Wizard, you will be given download links to the various files needed for the install.
+
+Always use the versions listed in your Wizard. The external download-site screenshots below may show an older version; for example, the current Godzilla backglass requirement is 2.5.
 
 Each download links comes with a description / version text to help you find the exact file you need. 
 
@@ -293,7 +295,7 @@ You can return back to this page later if needed so don't worry too much.
 
 <br>
 
-Once done, click `Next` at the bottom right of the screen!
+Once the downloads are complete, click `Next` at the bottom right of the screen!
 
 <br>
 
@@ -303,7 +305,7 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-<img alt="5" src="https://github.com/user-attachments/assets/239f6a56-f134-4973-acda-58394ccba2ac" />
+<img alt="godzilla download guide" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-download-guide.png" />
 
 
 <br>
@@ -326,7 +328,7 @@ Once done, click `Next` at the bottom right of the screen!
 
 <b style="color: var(--tm-accent);">Step One)</b> Click the `🌍︎ VPForum` button on the `VPX` row <br><br>
 
-<img alt="1" src="https://github.com/user-attachments/assets/ef05733c-9578-46e7-946f-478791ab9851" />
+<img alt="godzilla download vpx" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-download-vpx.png" />
 
 <br>
 <br>
@@ -344,7 +346,7 @@ Once done, click `Next` at the bottom right of the screen!
 
 <b style="color: var(--tm-accent);">Step Three)</b> Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `DirectB2S` row <br><br>
 
-<img  alt="dmd" src="https://github.com/user-attachments/assets/c2a357f5-d374-4db2-b339-43d68e749c12" />
+<img alt="godzilla download backglass" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-download-backglass.png" />
 
 <br>
 <br>
@@ -365,7 +367,7 @@ You can see here the version matches the one from the Wizard page. <br><br>
 
 <b style="color: var(--tm-accent);">Step Five)</b> Back on the Table Manager Wizard page, click the `🌍︎ VPForum` button on the `ROM` row <br><br>
 
-<img alt="rom" src="https://github.com/user-attachments/assets/99551507-ee5b-47fa-b771-26634922dc8f" />
+<img alt="godzilla download rom" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-download-rom.png" />
 
 <br>
 <br>
@@ -381,7 +383,7 @@ You can see here the version matches the one from the Wizard page. <br><br>
 
 <b style="color: var(--tm-accent);">Step Seven)</b> Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `Pin2DMD` row <br><br>
 
-<img alt="pin2" src="https://github.com/user-attachments/assets/fcd03624-525d-42b9-815f-fd6e73fe4797" />
+<img alt="godzilla download color" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-download-color.png" />
 
 <br>
 <br>
@@ -402,7 +404,7 @@ For Pin2DMD you need **both** the `.pal` and the `.vni` files <br><br>
 
 <b style="color: var(--tm-accent);">Step Nine)</b> Back on the Table Manager Wizard page, click `Next` <br><br>
 
-<img alt="6" src="https://github.com/user-attachments/assets/b1f1c59c-bc2c-45f4-90d9-6689e759f3e7" />
+<img alt="godzilla download next" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-download-next.png" />
 
 <br>
 <br>
@@ -420,7 +422,7 @@ Occasionally <b style="color: var(--tm-accent);">multiple components are found o
 If this is the case, there won't be a download link, and instead it will tell you in the description where to find the file. <br><br>
 In the below example, the `ROM` description says you can find the file within the `VPX` download link. <br><br>
 
-<img alt="image" src="https://github.com/user-attachments/assets/919a0094-d83e-40ee-b2b7-9427f31671a5" />
+<img alt="bundled rom download" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/bundled-rom-download.png" />
 
 
 <br>
@@ -435,9 +437,9 @@ In the below example, the `ROM` description says you can find the file within th
 
 First, double check the site you are on isn't having issues, especially if it is VPForums. <br>
 
-If you are sure it's not the website, then click the <b style="color: var(--tm-accent);">🔗 Report broken link </b> buttons next to the link button <br><br>
+If link reporting is available on your cabinet, use the <b style="color: var(--tm-accent);">Report broken link</b> button beside the download link. Otherwise, report the table and failed link in the Discord support channel. <br><br>
 
-<img alt="image" src="https://github.com/user-attachments/assets/4f85c502-519d-45cc-92c9-841742504608" />
+<img alt="report broken links" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/report-broken-links.png" />
 
 <br>
 <br>
@@ -523,11 +525,11 @@ If you select the wrong file, you will get a red warning. Give it a few goes bef
 
 <br>
 
-Once done, click `Next` at the bottom right of the screen!
+Once all required files are verified, click `Install` at the bottom right of the screen!
 
 <br>
 
-<img alt="image" src="https://github.com/user-attachments/assets/7d8d3a3f-d343-441a-9f74-0b04c43818d4" />
+<img alt="godzilla upload empty" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-upload-empty.png" />
 
 
 
@@ -551,7 +553,7 @@ Once done, click `Next` at the bottom right of the screen!
 
 <b style="color: var(--tm-accent);">Step One)</b> Click the `📄 Select .vpx or archive` input under the `VPX File: *` title. <br><br>
 
-<img  alt="1" src="https://github.com/user-attachments/assets/f32bf93e-9764-4f38-a7d6-6e49d9e2f181" />
+<img alt="godzilla choose vpx" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-choose-vpx.png" />
 
 <br>
 <br>
@@ -567,14 +569,14 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <b style="color: var(--tm-accent);">Step Three)</b> If you selected the right file, you will see the file name in green on the screen. <br><br>
 
-<img alt="2-b" src="https://github.com/user-attachments/assets/86c11888-133c-45ce-b76f-bd3f8b6a9be6" />
+<img alt="godzilla uploaded vpx" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-uploaded-vpx.png" />
 
 <br>
 <br>
 
 <b style="color: var(--tm-accent);">Step Four)</b> Click the `📄 Select DirectB2S or archive` input under the `DirectB2S File: *` title. <br><br>
 
-<img alt="3" src="https://github.com/user-attachments/assets/a4be28fe-e204-4539-aad8-1a92d18bd86e" />
+<img alt="godzilla choose backglass" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-choose-backglass.png" />
 
 <br>
 <br>
@@ -584,7 +586,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <img  alt="image" src="https://github.com/user-attachments/assets/d9f3cccd-c727-48ec-b8c1-e066be21e4da" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/0451a043-5787-4093-be10-b078164c27ee" />
+<img alt="godzilla uploaded backglass" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-uploaded-backglass.png" />
 
 
 <br>
@@ -592,7 +594,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <b style="color: var(--tm-accent);">Step Six)</b> Click the `📄 Select ROM` input under the `ROM File: *` title. <br><br>
 
-<img alt="5" src="https://github.com/user-attachments/assets/16404817-14da-42a8-88a6-2ead7689f924" />
+<img alt="godzilla choose rom" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-choose-rom.png" />
 
 <br>
 <br>
@@ -601,14 +603,14 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <img  alt="image" src="https://github.com/user-attachments/assets/649d726d-dfde-45e6-ae44-ce2979575b07" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/ad91fc2e-cf8b-4332-bb2e-7931118831ec" />
+<img alt="godzilla uploaded rom" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-uploaded-rom.png" />
 
 <br>
 <br>
 
 <b style="color: var(--tm-accent);">Step Eight)</b> Click the `📄 Select PAL or archive` input under the `PAL File: *` title. <br><br>
 
-<img alt="7" src="https://github.com/user-attachments/assets/3ca0d1f9-c0bf-455b-95f7-463beb07f19e" />
+<img alt="godzilla choose pal" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-choose-pal.png" />
 
 <br>
 <br>
@@ -617,7 +619,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <img alt="image" src="https://github.com/user-attachments/assets/8df9ca0a-f39a-4a1a-adcd-57e416bd7ee6" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/7a445a76-d20a-436e-9c17-720603d13c6e" />
+<img alt="godzilla uploaded pal" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-uploaded-pal.png" />
 
 
 <br>
@@ -625,7 +627,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <b style="color: var(--tm-accent);">Step Ten)</b> Click the `📄 Select VNI or archive` input under the `VNI File: *` title. <br><br>
 
-<img  alt="9" src="https://github.com/user-attachments/assets/f8a7fe14-56e6-42ab-bdb3-56342146e2ad" />
+<img alt="godzilla choose vni" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-choose-vni.png" />
 
 
 <br>
@@ -635,7 +637,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <img alt="image" src="https://github.com/user-attachments/assets/50840c68-3f3b-40bb-b5b5-034323d1f342" />
 
-<img  alt="image" src="https://github.com/user-attachments/assets/c416a331-5728-46c1-b0ad-e90bbf74c668" />
+<img alt="godzilla uploaded vni" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-uploaded-vni.png" />
 
 
 <br>
@@ -643,7 +645,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 
 <b style="color: var(--tm-accent);">Step Twelve)</b> Click `Install`! <br><br>
 
-<img  alt="11" src="https://github.com/user-attachments/assets/5c491cbb-f1e8-49a1-b520-d21c44f6c66d" />
+<img alt="godzilla upload ready" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-upload-ready.png" />
 
 
 <br>
@@ -729,7 +731,7 @@ Those 2 files are the ones you need to download and upload.
 
 You've done the hard work! Now just sit back and let us handle the rest!
 
-<img alt="image" src="https://github.com/user-attachments/assets/acc06b6c-4267-400e-b249-955b2fddd4d6" />
+<img alt="godzilla install" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/godzilla-install.png" />
 
 
 

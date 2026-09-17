@@ -45,7 +45,9 @@
 
 ## _Add Table - Manual_
 
-<img width="1000" alt="Screenshot 2025-03-12 163313" src="https://github.com/user-attachments/assets/1a926e9b-de01-4a63-beee-a55a12152cfd" />
+Select `Add Table` in the sidebar, then `Switch to Manual` at the top right.
+
+<img alt="manual install" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/manual-install.png" />
 
 <br>
 <br>
@@ -55,9 +57,11 @@
 
 ## Page Inputs Guide
 
-<img alt="Untitled1" src="https://github.com/user-attachments/assets/e3159d7b-1cc1-492f-84a2-e5ef39cc4a27" />
+The numbered highlights show where each field’s value or file comes from. They correspond to the reference numbers in the table below.
 
-<img alt="Untitled2" src="https://github.com/user-attachments/assets/eb31beb1-1351-4cad-b189-045b8383111e" />
+<img alt="manual identity guide" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/manual-identity-guide.png" />
+
+<img alt="manual files guide" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/manual-files-guide.png" />
 
 <br>
 <br>

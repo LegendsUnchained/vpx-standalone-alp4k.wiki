@@ -505,9 +505,9 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <br>
 
-<img alt="update tab" src="https://github.com/user-attachments/assets/bdb04df6-3c8b-46c8-a87c-ba676146c222" />
+<img alt="updates navigation" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/updates-navigation.png" />
 
-<img alt="update popup" src="https://github.com/user-attachments/assets/0c8268c1-1738-4531-a959-f2e6523b4e66" />
+<img alt="updates notification" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/updates-notification.png" />
 
 
 <br>
@@ -515,7 +515,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <b style="color: var(--tm-accent);">Step Six)</b> Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`<br>
 
-<img alt="updates" src="https://github.com/user-attachments/assets/ea1a801b-de24-4113-a149-076b842e643b" />
+<img alt="system updates" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/system-updates.png" />
 
 
 <br>

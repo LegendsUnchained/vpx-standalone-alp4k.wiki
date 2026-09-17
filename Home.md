@@ -1,7 +1,7 @@
 <a id="top"></a>
 [Jump to the bottom](#bottom)
 
-# Welcome to the VPXS 4KP Project Wiki! 📖
+# Welcome to the VPXS 4KP/HDP Project Wiki! 📖
 
 <br>
 

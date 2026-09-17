@@ -1,10 +1,6 @@
 <a id="top"></a>
 **Table of Contents**
 
-- [TM - Updates](#tm---updates)
-
-- [Extract VBS File](#extract-vbs-file)<br><br>
-
 - [Add Table - Manual](#add-table---manual)
 
    - [Page Inputs Guide](#page-inputs-guide)
@@ -42,53 +38,6 @@
 > Some of the screenshots / info may not match exactly what you see. <br>
 > Don't be put-off, for the most part the info is still applicable.
 
-<br>
-<br>
-
-![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
-
-## _TM - Updates_
-
-All updates to the launchers, VPXS bundle, and the Table Manager itself, are done through the Table Manager!
-
-First, open the Table Manager on your 4KP and navigate to it on your PC / mobile. 
-
-Then click `Updates` on the left hand side nav bar.
-
-<img width="733" alt="Screenshot 2025-03-13 152641" src="https://github.com/user-attachments/assets/bf24bdd2-f704-4e0f-9d2e-0d2856b331b9" />
-
-<br>
-<br>
-
-Once there, you can select what object you'd like to update using the top nav menu:
-
-<img width="617" alt="Screenshot 2025-03-13 152705" src="https://github.com/user-attachments/assets/bdc39b9a-6155-4aa4-a1f4-6a9b6f29bc2f" />
-
-<br>
-<br>
-
-- [1] Bundle - This is the VPXS Standalone bundle
-- [2] Launcher - These are the individual `.elf` files in each table. Updating these will update each table's launcher to the latest version
-- [3] Table Manager - This is the Table Manager itself. Updating this will give you the latest features developed for the Table Manager
-
-<br>
-
-<b>WARNING: If you have a 'Table Manager' update available. UPDATE THAT FIRST!! <br>
-Then close the table manager, restart your 4KP, load table manager back up, and do the other updates.</b>
-
-<br>
-<br>
-
-
-![bg2](https://github.com/user-attachments/assets/f51328ef-b28b-4f2b-aa6f-61aa216767e0)
-
-## _Extract VBS File_
-
-You can extract the tables VBS file by clicking on the `.vpx` file, and selecting `Extract VBS file` from the `Tools` dropdown at the top right!
-
-<br>
-<br>
-<br>
 <br>
 <br>
 

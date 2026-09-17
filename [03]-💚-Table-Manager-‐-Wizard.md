@@ -53,7 +53,7 @@
 
 ## _What is the TM (Table Manager) Wizard?_
 
-> ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit this article: [[01] 💚 Getting Started](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Getting-Started)
+> ***Note:*** For more information on what the 'Table Manager' is, and how to set it up, visit the <b style="color: var(--tm-accent);">Getting Started</b> wiki page
 
 <br>
 
@@ -64,11 +64,17 @@
 The TM Wizard is a tool that let's you add VPXS tables to your USB in the easiest way possible!
 
 The tables added via the wizard will:
+
 - Require minimal input from you to install. We only need the files we can't host: `.vpx`, `.directB2S`, `rom.zip`, `.c7Z`
+
 - Contain all table bug fixes/updates
+
 - Be fully optimised. No table will be added that does not run well!
+
 - Have full art packages; customer launcher images, custom DMD images etc.
+
 - Have all additional customisation options, like coloured DMDs, serum DMDs, button instructions
+
 - Have the ROM immediately configured with optimal home play settings. Free Play enabled, Extra ball at reply, ROM volume, etc.
 
 <br>
@@ -88,7 +94,7 @@ The tables added via the wizard will:
 
 The Wizard can be found in the Table Manager. 
 
-If you need help getting onto the Table Manager, then review this wiki page: [2 Getting Started - Table Manager](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B02%5D-%F0%9F%92%9A-Getting-Started#table-manager).
+If you need help getting onto the Table Manager, then review the previous <b style="color: var(--tm-accent);">Getting Started</b> wiki page.
 
 Once in the TM, select the `Add Table` button on the left hand side nav bar:
 

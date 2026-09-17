@@ -1,21 +1,37 @@
 <a id="top"></a>
 **Table of Contents**
+
 - [What is the table .ini file?](#what-is-the-table-ini-file) <br><br>
-- [Resolution settings](#resolution-settings)
-   - [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution)
-   - [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution)
-   - [[AAFactor] - Performance](#AAFactor---Performance)
-   - [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing) <br><br>
-- [Update Ball Image](#update-ball-image) 
+
+- [Resolution settings](#resolution-settings) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[BackBufferScale] - How to gain performance or increase resolution](#backbufferscale---how-to-gain-performance-or-increase-resolution) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[MaxTexDimension] - How to set max resolution](#maxtexdimension---how-to-set-max-resolution) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[AAFactor] - Performance](#AAFactor---Performance) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[FXAA] - How to set anti aliasing](#fxaa---how-to-set-anti-aliasing) <br><br>
+
+- [Update Ball Image](#update-ball-image)  <br>
+
 - [Resume Countdown Timer](#resume-countdown-timer) <br><br>
-- [POV](#pov)
-   - [How to Edit the POV](#how-to-edit-the-pov)
-   - [Getting a Good POV](#getting-a-good-pov) <br><br>
-- [Brightness](#Brightness)
-- [Set coin button to multiple coins](#set-coin-button-to-multiple-coins)
-- [Button mapping settings](#button-mapping-settings)
-- [Make Table DMD Fullscreen](#make-table-dmd-fullscreen)
-- [Example full table .ini](#example-full-table-ini)
+
+- [POV](#pov) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [How to Edit the POV](#how-to-edit-the-pov) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Getting a Good POV](#getting-a-good-pov) <br><br>
+
+- [Brightness](#Brightness) <br>
+
+- [Set coin button to multiple coins](#set-coin-button-to-multiple-coins) <br>
+
+- [Button mapping settings](#button-mapping-settings) <br>
+
+- [Make Table DMD Fullscreen](#make-table-dmd-fullscreen) <br>
+
+- [Example full table .ini](#example-full-table-ini) <br>
 
 [Jump to the bottom](#bottom)
 

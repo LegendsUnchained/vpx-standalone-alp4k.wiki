@@ -208,7 +208,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <br>
 
-<b style="color: var(--tm-accent);">Yes you can!</b> Simply click the drop-down box, and start typing
+<b style="color: var(--tm-accent);">Yes you can!</b> Simply click the drop-down box, and start typing <br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/b21a4d20-b4d2-4346-82f9-4e42014cd3b8" />
 
@@ -221,8 +221,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <br>
 
-The list of tables are those added by us into the Wizard. <br><br>
-You can request tables in the Discord, but there is no guarantee it will be added. <br>
+You can request tables in the <b style="color: var(--tm-accent);">Discord</b>, but there is no guarantee it will be added. <br>
 
 <br>
 <br>
@@ -233,8 +232,8 @@ You can request tables in the Discord, but there is no guarantee it will be adde
 
 <br>
 
-If you can't see a table, then check in the `Manage Tables` tab menu, or `USB Root` > `External` folders. <br><br>
-If you already have a table / folder with the same name (ie `Godzilla` / `vpx-godzilla` for Godzilla) then it will hide the option from the list as the Wizard assumes you already have it installed
+If you can't see a table, then check in the `Manage Tables` tab menu, or `File Manager` > `External` folders. <br><br>
+If you already have a <b style="color: var(--tm-accent);">table / folder with the same name</b> (ie `Godzilla` / `vpx-godzilla` for Godzilla) then it will hide the option from the list as the Wizard assumes you already have it installed
 
 <br>
 <br>
@@ -325,7 +324,7 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> **Step One)** Click the `🌍︎ VPForum` button on the `VPX` row
+<b style="color: var(--tm-accent);">Step One)</b> Click the `🌍︎ VPForum` button on the `VPX` row <br><br>
 
 <img alt="1" src="https://github.com/user-attachments/assets/ef05733c-9578-46e7-946f-478791ab9851" />
 
@@ -334,7 +333,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Two)** After logging in, click `Download`. You can see here the version matches the one from the Wizard page.
+<b style="color: var(--tm-accent);">Step Two)</b> After logging in, click `Download`. You can see here the version matches the one from the Wizard page. <br><br>
 
 <img alt="2" src="https://github.com/user-attachments/assets/baf1de31-40b8-4736-a535-799e31837d53" />
 
@@ -343,7 +342,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Three)** Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `DirectB2S` row
+<b style="color: var(--tm-accent);">Step Three)</b> Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `DirectB2S` row <br><br>
 
 <img  alt="dmd" src="https://github.com/user-attachments/assets/c2a357f5-d374-4db2-b339-43d68e749c12" />
 
@@ -352,8 +351,8 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Four)** After logging in, click the main `Download` button and then the `Download` button for our specific file. <br>
-> You can see here the version matches the one from the Wizard page.
+<b style="color: var(--tm-accent);">Step Four)</b> After logging in, click the main `Download` button and then the `Download` button for our specific file. <br>
+You can see here the version matches the one from the Wizard page. <br><br>
 
 <img alt="dmd-2" src="https://github.com/user-attachments/assets/13e64014-c258-42b9-927d-2bca343f8647" />
 
@@ -364,7 +363,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Five)** Back on the Table Manager Wizard page, click the `🌍︎ VPForum` button on the `ROM` row
+<b style="color: var(--tm-accent);">Step Five)</b> Back on the Table Manager Wizard page, click the `🌍︎ VPForum` button on the `ROM` row <br><br>
 
 <img alt="rom" src="https://github.com/user-attachments/assets/99551507-ee5b-47fa-b771-26634922dc8f" />
 
@@ -373,14 +372,14 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Six)** Click `Download`. You can see here the version matches the one from the Wizard page.
+<b style="color: var(--tm-accent);">Step Six)</b> Click `Download`. You can see here the version matches the one from the Wizard page. <br><br>
 
 <img alt="rom-1" src="https://github.com/user-attachments/assets/dbf85bb9-a40c-4832-b9b1-e8aed328b106" />
 
 <br>
 <br>
 
-> **Step Seven)** Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `Pin2DMD` row
+<b style="color: var(--tm-accent);">Step Seven)</b> Back on the Table Manager Wizard page, click the `🌍︎ VPUniverse` button on the `Pin2DMD` row <br><br>
 
 <img alt="pin2" src="https://github.com/user-attachments/assets/fcd03624-525d-42b9-815f-fd6e73fe4797" />
 
@@ -389,9 +388,9 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Eight)** Click the main `Download` button and then the `Download` button for our specific files. <br>
-> You can see here the version matches the one from the Wizard page. <br><br>
-> For Pin2DMD you need **both** the `.pal` and the `.vni` files
+<b style="color: var(--tm-accent);">Step Eight)</b> Click the main `Download` button and then the `Download` button for our specific files. <br>
+You can see here the version matches the one from the Wizard page. <br><br>
+For Pin2DMD you need **both** the `.pal` and the `.vni` files <br><br>
 
 <img alt="pin2-1" src="https://github.com/user-attachments/assets/1b39c2fb-9fb6-4dfe-bdf4-363eb564e844" />
 <img alt="pin2-2" src="https://github.com/user-attachments/assets/276aa00e-f3bc-44e4-9b29-3710a183c7ea" />
@@ -401,7 +400,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Nine)** Back on the Table Manager Wizard page, click `Next`
+<b style="color: var(--tm-accent);">Step Nine)</b> Back on the Table Manager Wizard page, click `Next` <br><br>
 
 <img alt="6" src="https://github.com/user-attachments/assets/b1f1c59c-bc2c-45f4-90d9-6689e759f3e7" />
 
@@ -417,9 +416,9 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> Occasionally multiple components are found on a single download link. <br>
-> If this is the case, there won't be a download link, and instead it will tell you in the description where to find the file. <br><br>
-> In the below example, the `ROM` description says you can find the file within the `VPX` download link.
+Occasionally <b style="color: var(--tm-accent);">multiple components are found on a single download link</b>. <br>
+If this is the case, there won't be a download link, and instead it will tell you in the description where to find the file. <br><br>
+In the below example, the `ROM` description says you can find the file within the `VPX` download link. <br><br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/919a0094-d83e-40ee-b2b7-9427f31671a5" />
 
@@ -433,7 +432,10 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> Click the `🔗 Report broken link` buttons next to the link button
+
+First, double check the site you are on isn't having issues, especially if it is VPForums. <br>
+
+If you are sure it's not the website, then click the <b style="color: var(--tm-accent);">🔗 Report broken link </b> buttons next to the link button <br><br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/4f85c502-519d-45cc-92c9-841742504608" />
 
@@ -446,8 +448,8 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> Sometimes tables / backglasses / colour dmds get updated, and the version we want is not the version on the website. <br><br>
-> On VPForum there is a 'Previous versions' section at the bottom right.
+Sometimes tables / backglasses / colour dmds get updated, and the version we want is not the version on the website. <br><br>
+On VPForum there is a <b style="color: var(--tm-accent);">Previous versions</b> section at the bottom right. <br><br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/f83341ea-2750-4d3f-857a-5768f89b5c92" />
 
@@ -456,7 +458,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> ON VPUniverse there is a 'View Changelog' button, that lets you see the previous versions. On each version will be a download link
+On VPUniverse there is a <b style="color: var(--tm-accent);">View Changelog</b> button, that lets you see the previous versions. On each version will be a download link <br><br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/8e415eaf-2f5b-43b8-ab6e-a23b2d2094bd" />
 
@@ -547,15 +549,15 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> **Step One)** Click the `📄 Select .vpx or archive` input under the `VPX File: *` title.
+<b style="color: var(--tm-accent);">Step One)</b> Click the `📄 Select .vpx or archive` input under the `VPX File: *` title. <br><br>
 
 <img  alt="1" src="https://github.com/user-attachments/assets/f32bf93e-9764-4f38-a7d6-6e49d9e2f181" />
 
 <br>
 <br>
 
-> **Step Two)** Select the zip file containing the `.vpx` file `Godzilla (Sega 1998)3.1.vpx.zip` and hit `Open`.<br>
-> If you get a red error, try extracting the zip file and selecting the specific `.vpx` file within.
+<b style="color: var(--tm-accent);">Step Two)</b> Select the zip file containing the `.vpx` file `Godzilla (Sega 1998)3.1.vpx.zip` and hit `Open`.<br>
+If you get a red error, try extracting the zip file and selecting the specific `.vpx` file within. <br><br>
 
 <img alt="2" src="https://github.com/user-attachments/assets/047bd9e8-6065-4bd5-bbdc-0b8512608f92" />
 
@@ -563,22 +565,22 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Three)** If you selected the right file, you will see the file name in green on the screen. 
+<b style="color: var(--tm-accent);">Step Three)</b> If you selected the right file, you will see the file name in green on the screen. <br><br>
 
 <img alt="2-b" src="https://github.com/user-attachments/assets/86c11888-133c-45ce-b76f-bd3f8b6a9be6" />
 
 <br>
 <br>
 
-> **Step Four)** Click the `📄 Select DirectB2S or archive` input under the `DirectB2S File: *` title.
+<b style="color: var(--tm-accent);">Step Four)</b> Click the `📄 Select DirectB2S or archive` input under the `DirectB2S File: *` title. <br><br>
 
 <img alt="3" src="https://github.com/user-attachments/assets/a4be28fe-e204-4539-aad8-1a92d18bd86e" />
 
 <br>
 <br>
 
-> **Step Five)** Select the zip file containing the `.DirectB2S` file `Godzilla (Sega 1998) full dmd.zip` and hit `Open`.<br>
-> If you get a red error, try extracting the zip file and selecting the specific `.DirectB2S` file within.
+<b style="color: var(--tm-accent);">Step Five)</b> Select the zip file containing the `.DirectB2S` file `Godzilla (Sega 1998) full dmd.zip` and hit `Open`.<br>
+If you get a red error, try extracting the zip file and selecting the specific `.DirectB2S` file within. <br><br>
 
 <img  alt="image" src="https://github.com/user-attachments/assets/d9f3cccd-c727-48ec-b8c1-e066be21e4da" />
 
@@ -588,14 +590,14 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Six)** Click the `📄 Select ROM` input under the `ROM File: *` title.
+<b style="color: var(--tm-accent);">Step Six)<b style="color: var(--tm-accent);"> Click the `📄 Select ROM` input under the `ROM File: *` title. <br><br>
 
 <img alt="5" src="https://github.com/user-attachments/assets/16404817-14da-42a8-88a6-2ead7689f924" />
 
 <br>
 <br>
 
-> **Step Seven)** Select the ROM zip file `godzilla.zip` and hit `Open`.<br>
+<b style="color: var(--tm-accent);">Step Seven)</b> Select the ROM zip file `godzilla.zip` and hit `Open`.<br><br>
 
 <img  alt="image" src="https://github.com/user-attachments/assets/649d726d-dfde-45e6-ae44-ce2979575b07" />
 
@@ -604,14 +606,14 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Eight)** Click the `📄 Select PAL or archive` input under the `PAL File: *` title.
+<b style="color: var(--tm-accent);">Step Eight)</b> Click the `📄 Select PAL or archive` input under the `PAL File: *` title. <br><br>
 
 <img alt="7" src="https://github.com/user-attachments/assets/3ca0d1f9-c0bf-455b-95f7-463beb07f19e" />
 
 <br>
 <br>
 
-> **Step Nine)** Select the `.pal` file `Godzilla.pal` and hit `Open`.<br>
+<b style="color: var(--tm-accent);">Step Nine)</b> Select the `.pal` file `Godzilla.pal` and hit `Open`.<br><br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/8df9ca0a-f39a-4a1a-adcd-57e416bd7ee6" />
 
@@ -621,7 +623,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Ten)** Click the `📄 Select VNI or archive` input under the `VNI File: *` title.
+<b style="color: var(--tm-accent);">Step Ten)</b> Click the `📄 Select VNI or archive` input under the `VNI File: *` title. <br><br>
 
 <img  alt="9" src="https://github.com/user-attachments/assets/f8a7fe14-56e6-42ab-bdb3-56342146e2ad" />
 
@@ -629,7 +631,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Eleven)** Select the `.vni` file `Godzilla.vni` and hit `Open`.<br>
+<b style="color: var(--tm-accent);">Step Eleven)</b> Select the `.vni` file `Godzilla.vni` and hit `Open`. <br><br>
 
 <img alt="image" src="https://github.com/user-attachments/assets/50840c68-3f3b-40bb-b5b5-034323d1f342" />
 
@@ -639,7 +641,7 @@ Once done, click `Next` at the bottom right of the screen!
 <br>
 <br>
 
-> **Step Twelve)** Click `Install`!
+<b style="color: var(--tm-accent);">Step Twelve)</b> Click `Install`! <br><br>
 
 <img  alt="11" src="https://github.com/user-attachments/assets/5c491cbb-f1e8-49a1-b520-d21c44f6c66d" />
 
@@ -656,10 +658,10 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> This means that the website couldn't file the file within the archive. <nr>
-> This may be because there are multiple of the same file type within the archive (multiple `.vpx` files for example) <br>
-> Or you selected the wrong zip file altogether. <br><br>
-> Double check you are selecting the right archive folder, and when in doubt unzip and select the specific file
+This means that the website couldn't file the file within the archive. <nr>
+This may be because there are multiple of the same file type within the archive (multiple `.vpx` files for example) <br>
+Or you selected the wrong zip file altogether. <br><br>
+Double check you are selecting the right archive folder, and when in doubt unzip and select the specific file
 
 </details>
 <details>
@@ -667,11 +669,11 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> We check every file matches what we would expect. <br>
-> This error means you've selected a file we were not expecting. <br><br>
-> This could be for 2 reasons: <br>
-> 1: You selected the wrong file altogether. ie one for a different table<br>
-> 2: The file was updated by the author, in which case you need to get a previous version from the download page.
+We check every file matches what we would expect. <br>
+This error means you've selected a file we were not expecting. <br><br>
+This could be for 2 reasons: <br>
+1: You selected the wrong file altogether. ie one for a different table<br>
+2: The file was updated by the author, in which case you need to get a previous version from the download page.
 
 </details>
 
@@ -680,8 +682,8 @@ Once done, click `Next` at the bottom right of the screen!
 
 <br>
 
-> Pin2DMD uses the `.pal` and `.vni` files to colour the DMD. <br>
-> Those 2 files are the ones you need to download and upload.
+Pin2DMD uses the `.pal` and `.vni` files to colour the DMD. <br>
+Those 2 files are the ones you need to download and upload.
 
 </details>
 

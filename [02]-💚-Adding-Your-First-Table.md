@@ -590,7 +590,7 @@ If you get a red error, try extracting the zip file and selecting the specific `
 <br>
 <br>
 
-<b style="color: var(--tm-accent);">Step Six)<b style="color: var(--tm-accent);"> Click the `📄 Select ROM` input under the `ROM File: *` title. <br><br>
+<b style="color: var(--tm-accent);">Step Six)</b> Click the `📄 Select ROM` input under the `ROM File: *` title. <br><br>
 
 <img alt="5" src="https://github.com/user-attachments/assets/16404817-14da-42a8-88a6-2ead7689f924" />
 

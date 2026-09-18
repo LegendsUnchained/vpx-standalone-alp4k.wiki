@@ -46,7 +46,7 @@
 
 <br>
 
-## Within the table - the pause menu
+## <b style="color: var(--tm-accent);">Within the table - the pause menu</b>
 
 If you press the return button `<<` while you are in a table, a pause menu appears with various tabs to table settings
 
@@ -61,7 +61,7 @@ If you press the return button `<<` while you are in a table, a pause menu appea
 <br>
 <br>
 
-## Within the Table Manager - in the .ini file
+## <b style="color: var(--tm-accent);">Within the Table Manager - in the .ini file</b>
 
 
 The table .ini file is where all the table settings are stored. This includes POV settings, resolution settings, button mapping, dmd settings etc.

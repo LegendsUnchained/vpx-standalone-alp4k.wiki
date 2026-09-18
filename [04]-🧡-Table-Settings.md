@@ -45,7 +45,9 @@ The table .ini file is where all the table settings are stored. This includes PO
 
 There are multiple `.ini` files that VPXS use, but only one that we would want to edit. 
 
-Open `File Manager > external > vpx-table`. The `.ini` file that you want to edit has the _same name as your `.vpx` file_, but with the `.ini` extension. If a `table.ini` template is also present, do not edit that template.
+Open `File Manager > external > vpx-table`. The `.ini` file that you want to edit has the _same name as your `.vpx` file_, but with the `.ini` extension. 
+
+If a `VPinballX.ini` file is also present, do not edit that file!
 
 
 <img alt="Which ini to update" src="https://github.com/user-attachments/assets/27504d62-76f1-453c-bbd5-7c4969c6a9bc" />

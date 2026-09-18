@@ -40,14 +40,6 @@
 <br>
 
 
-> [!WARNING]
-> **This project moves fast!** <br>
-> Some of the screenshots / info may not match exactly what you see. <br>
-> Don't be put-off, for the most part the info is still applicable.
-
-<br>
-<br>
-
 ![bg](https://github.com/user-attachments/assets/ccd82fa1-95d6-4349-9590-21c1954f898b)
 
 

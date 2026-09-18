@@ -76,7 +76,7 @@ Yes, we do!
 
 ## _How does it work?_
 
-Simply copy the 'Table Manager' folder onto your USB, plug it into your 4KP, load the Table Manager app on your 4KP.
+Simply install the `Table Manager` onto your USB, plug it into your 4KP, load the Table Manager app on your 4KP.
 
 Once its loaded you will see a website URL. Navigate to that website on your PC install VPXS tables right onto your machine!
 

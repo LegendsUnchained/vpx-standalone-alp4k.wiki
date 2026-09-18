@@ -58,7 +58,7 @@ The main goals of the project:  <br>
 
 
 ## _Do you support the HDP?_
-Yes we do!
+Yes, we do!
 
 <br>
 <br>

@@ -1,7 +1,11 @@
 <a id="top"></a>
 **Table of Contents**
 
-- [What is the table .ini file?](#what-is-the-table-ini-file) <br><br>
+- [How do you edit the settings on a table?](#how-do-you-edit-the-settings-on-a-table) <br><br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Within the table - the pause menu](#within-the-table---the-pause-menu) <br>
+
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Within the Table Manager - in the .ini file](#within-the-table-manager---in-the-ini-file) <br><br>
 
 - [Resolution settings](#resolution-settings) <br>
 
@@ -38,7 +42,27 @@
 
 ![bg](https://github.com/user-attachments/assets/460cbd52-203a-4416-a2a2-2acee5bad0b0)
 
-# What is the table .ini file?
+# How do you edit the settings on a table?
+
+<br>
+
+## Within the table - the pause menu
+
+If you press the return button `<<` while you are in a table, a pause menu appears with various tabs to table settings
+
+
+<img alt="drm_0_191-2026-09-18T10-37-17" src="https://github.com/user-attachments/assets/9fc82eb5-2789-42b2-9349-9735d732deba" />
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Within the Table Manager - in the .ini file
+
 
 The table .ini file is where all the table settings are stored. This includes POV settings, resolution settings, button mapping, dmd settings etc.
 

@@ -239,7 +239,50 @@ If you already have a <b style="color: var(--tm-accent);">table / folder with th
 <br>
 
 </details>
+<details>
+<summary>ℹ️ When I load a table / during TM install - the program crashes / goes to black?</summary>
 
+<br>
+
+This is likely due to 'Allows Attract Mode in-table or in-game' being enabled on your 'Attract Mode' 4KP/HDP settings. <br>
+Make sure this is disabled. <br>
+
+<img width="723" height="1280" alt="image" src="https://github.com/user-attachments/assets/88cb2b79-fa01-4848-bf2d-bd912e4d5bea" />
+
+<br>
+<br>
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ What is the username/password for TM?</summary>
+
+<br>
+
+Username: <b style="color: var(--tm-accent);">legends</b> <br>
+Password: <b style="color: var(--tm-accent);">unchained</b>
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ I can't connect to the TM website?</summary>
+
+<br>
+
+<b style="color: var(--tm-accent);">Troubleshooting:</b> <br> <br>
+
+- Make sure the app is still running on your 4KP while you are trying to access the website. <br><br>
+
+- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br><br>
+
+- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
+
+- Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br><br>
+
+</details>
 
 <br>
 <br>

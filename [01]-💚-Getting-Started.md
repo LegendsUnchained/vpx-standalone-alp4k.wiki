@@ -529,6 +529,22 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 </details>
 <details>
+<summary>ℹ️ When I load a table / during TM install - the program crashes / goes to black?</summary>
+
+<br>
+
+This is likely due to 'Allows Attract Mode in-table or in-game' being enabled on your 'Attract Mode' 4KP/HDP settings. <br>
+Make sure this is disabled. <br>
+
+<img width="723" height="1280" alt="image" src="https://github.com/user-attachments/assets/88cb2b79-fa01-4848-bf2d-bd912e4d5bea" />
+
+<br>
+<br>
+<br>
+<br>
+
+</details>
+<details>
 <summary>ℹ️ What is the username/password for TM?</summary>
 
 <br>

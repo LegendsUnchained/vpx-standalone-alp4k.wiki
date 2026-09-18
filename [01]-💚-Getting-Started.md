@@ -421,9 +421,13 @@ Don't forget to safely remove your USB! <br>
 
 # _Table Manager Update_
 
+<br>
+
 > [!NOTE]
 > We have added automatic updates to the software so the below may happen automatically on first Table Manager load!
 > If not, continue with the below!
+
+<br>
 
 Last of all, we need to update the Table Manager, and the rest of the required software, before we start adding tables!
 

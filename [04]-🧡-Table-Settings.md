@@ -1,7 +1,7 @@
 <a id="top"></a>
 **Table of Contents**
 
-- [How do you edit the settings on a table?](#how-do-you-edit-the-settings-on-a-table) <br><br>
+- [How do you edit the settings on a table?](#how-do-you-edit-the-settings-on-a-table) <br>
 
 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Within the table - the pause menu](#within-the-table---the-pause-menu) <br>
 

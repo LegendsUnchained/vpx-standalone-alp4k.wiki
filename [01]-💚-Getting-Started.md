@@ -147,7 +147,7 @@ You can find below the official supported list:
 
 <br>
 
-It needs to be formatted to either <b style="color: var(--tm-accent);">EXFAT</b> or <b style="color: var(--tm-accent);">FAT32</b>. Most USBs already come in one of these formats. <br><br>
+It needs to be formatted to either <b style="color: var(--tm-accent);">EXFAT</b>. Most USBs already come in that format. <br><br>
 
 If you need to reformat your drive there are plenty of guides online. 
 

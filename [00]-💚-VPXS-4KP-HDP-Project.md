@@ -90,7 +90,7 @@ Once its loaded you will see a website URL. Navigate to that website on your PC 
 AtGames Legends 4KP has the ability to run 'General Loader' apps. These programs can technically be anything, and allow developers to build custom apps that can be ran directly on the 4KP. <br><br>
 
 Alongside that, the VPX developer community has released 'VPX Standalone', a version of VPX that can be ran on any device. <a href="https://github.com/vpinball/vpinball/tree/master/standalone">[Link to VPXS project]</a> <br><br>
-Leveraging the 4KP's general loader functionality, and VPX Standalone's ability to run on any device, Nix found a way to get a VPX Standalone build running via a USB drive!
+Leveraging the 4KP's general loader functionality, and VPX Standalone's ability to run on any device, Nix and cth77 found a way to get a VPX Standalone build running on general loader via a USB drive!
 
 <br>
 <br>

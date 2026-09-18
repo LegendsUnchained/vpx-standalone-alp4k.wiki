@@ -84,7 +84,7 @@
 <br>
 
 > [!TIP]
-> Tables are added via the Table Manager. <br> [Click here if you are unsure how to launch the app and connect!](https://github.com/LegendsUnchained/vpx-standalone-alp4k/wiki/%5B01%5D-%F0%9F%92%9A-Getting-Started#table-manager-update)
+> Tables are added via the Table Manager. <br> [Click here if you are unsure how to launch the app and connect!](https://wiki.legendsunchained.com/01-getting-started/#table-manager-update)
 
 <br>
 

@@ -33,14 +33,6 @@
 <br>
 
 
-> [!WARNING]
-> **This project moves fast!** <br>
-> Some of the screenshots / info may not match exactly what you see. <br>
-> Don't be put-off, for the most part the info is still applicable.
-
-<br>
-<br>
-
 ![bg](https://github.com/user-attachments/assets/5e9886f9-9ccb-4281-a0b9-3cca352089db)
 
 ## _Add Table - Manual_

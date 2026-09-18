@@ -48,7 +48,15 @@
 
 ## <b style="color: var(--tm-accent);">Within the table - the pause menu</b>
 
-If you press the return button `<<` while you are in a table, a pause menu appears with various tabs to table settings
+If you press the return button <span style="
+    background: red;
+    border-radius: 50px;
+    font-weight: bold;
+    font-family: fantasy;
+    padding: 5.6px;
+    margin-left: 5px;
+    margin-right: 5px;
+">&lt;&lt;</span> while you are in a table, a pause menu appears with various tabs to table settings
 
 
 <img alt="drm_0_191-2026-09-18T10-37-17" src="https://github.com/user-attachments/assets/9fc82eb5-2789-42b2-9349-9735d732deba" />

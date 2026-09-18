@@ -421,6 +421,10 @@ Don't forget to safely remove your USB! <br>
 
 # _Table Manager Update_
 
+> [!NOTE]
+> We have added automatic updates to the software so the below may happen automatically on first Table Manager load!
+> If not, continue with the below!
+
 Last of all, we need to update the Table Manager, and the rest of the required software, before we start adding tables!
 
 1. Plug your USB into the blue usb port on your 4KP
@@ -439,8 +443,8 @@ After that you are all set up to start installing tables via the Table Manager W
 <br>
 
 > [!NOTE]
-> The `Table Manager` will not register it's been updated until you close and reopen the Table Manager app on your 4KP! <br>
-> Until then it will still say an update is needed. So close and reopen as soon as you get the chance.
+> The `Table Manager` will automatically close once it's been updated! <br>
+> Reopen the app on your 4KP/HDP as soon as you get the chance.
 
 
 <br>

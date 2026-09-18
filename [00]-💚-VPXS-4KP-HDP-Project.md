@@ -15,6 +15,8 @@
 
 - [Do I have to pay?](#do-i-have-to-pay)   <br>
 
+- [Donate ❤](#donate-)   <br>
+
 [Jump to the bottom](#bottom)
 
 <br>
@@ -233,7 +235,7 @@ VPX Standalone and the Legends Unchained Launcher are free! <br><br><br><br>
 </picture>
 </p>
 
-## _Donate_
+## _Donate ❤_
 
 If you like what we're doing, consider making a donation to one of the below charities chosen by the team:
 

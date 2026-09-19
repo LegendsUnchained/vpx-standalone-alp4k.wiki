@@ -277,7 +277,7 @@ To do this, first plug your USB drive into your PC. Then visit the installation 
 
 > [!NOTE]
 > The Table Manager is an app you run directly on your 4KP, which loads a website. <br>
-On the website and you can add / update / remove VPX tables, update software, and much more!
+On the website you can add/update/remove VPXS tables, update software, track your stats, rate tables, and much more!
 
 <br>
 

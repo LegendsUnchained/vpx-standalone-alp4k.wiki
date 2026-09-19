@@ -640,13 +640,13 @@ Use a dedicated formatting program to do it, avoid using Windows Quick Format. <
 
 If you 'Checking USB drive' error it can be one of two things: <br><br>
 
-<b style="color: var(--tm-accent);">-</b> USB Drive Speed. <br> &nbsp;&nbsp;&nbsp;This means your drive is reporting slow. The minimum write speeds are 15MB/s. Upgrade your drive using the recommendations at the top of this page. <br><br>
+<b style="color: var(--tm-accent);">-</b> USB Drive Speed. <br> &nbsp;&nbsp;&nbsp;This means your drive is reporting slow. <br> &nbsp;&nbsp;&nbsp;The minimum write speeds are 15MB/s. Upgrade your drive using the recommendations at the top of this page. <br><br>
 
-<b style="color: var(--tm-accent);">-</b> USB Supported. <br> &nbsp;&nbsp;&nbsp;This means your drive is not one from our supported list. Please buy one from the list at the top of this page. <br><br>
+<b style="color: var(--tm-accent);">-</b> USB Supported. <br> &nbsp;&nbsp;&nbsp;This means your drive is not one from our supported list. <br> &nbsp;&nbsp;&nbsp;Please buy one from the list at the top of this page. <br><br>
 
 <br><br>
 
-<b style="color: var(--tm-accent);">This is just a warning, click 'Continue Anyway' to continue.</b> <br><br>
+This is just a warning, click <b style="color: var(--tm-accent);">'Continue Anyway'</b> to continue. <br><br>
 
 <br>
 

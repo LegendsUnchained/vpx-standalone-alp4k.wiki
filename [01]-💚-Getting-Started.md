@@ -625,8 +625,7 @@ Make sure it's formatted as <b style="color: var(--tm-accent);">exFAT</b>. <br><
 Use a dedicated formatting program to do it, avoid using Windows Quick Format. <br><br>
 
 <br>
-
-<br><br>
+<br>
 
 <img width="784" height="603" alt="2" src="https://github.com/user-attachments/assets/973dbdc5-ad37-4a44-bde1-443019ec9f20" />
 

@@ -10,7 +10,7 @@
 
 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#tm-install-faqs) <br>
 
-- [Step Three: Table Manager Update](#table-manager-update) <br>
+- [Step Three: Essential Checks](#essential-checks) <br>
 
 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#tm-update-faqs) <br>
 
@@ -402,8 +402,8 @@ Don't forget to safely remove your USB! <br>
 
 <p align="center">
 <picture>
-  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/9cf61a4d-1d3b-4436-ba00-9b1a9bc8014e">
-  <img src="https://github.com/user-attachments/assets/37edf009-2e88-4d1b-8009-c34daf1dda39" alt="steps">
+  <source media="(max-width: 500px)" srcset="https://github.com/user-attachments/assets/bc4c1374-2b6b-4ec8-858a-c8c691721799">
+  <img src="https://github.com/user-attachments/assets/8c6b563f-8c86-46cd-9d89-b214326081d5" alt="steps">
 </picture>
 </p>
 
@@ -417,9 +417,10 @@ Don't forget to safely remove your USB! <br>
 </picture>
 </p>
 
+
 <br>
 
-# _Table Manager Update_
+# _Essential Checks_
 
 <br>
 

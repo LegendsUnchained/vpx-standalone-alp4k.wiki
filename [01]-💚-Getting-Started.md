@@ -596,23 +596,6 @@ Common issues include:
 
 </details>
 
-
-<br>
-<br>
-<br>
-
-<br>
-<br>
-<br>
-<br>
-
-
-<a id="tm-update-faqs"></a>
-
-<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
-
-
-
 <br>
 <br>
 <br>

@@ -590,7 +590,7 @@ If you get the 'Checking USB link speed' failed error, that means our software o
 
 <b style="color: var(--tm-accent);">-</b> You don't have the USB plugged into the blue port. <br> &nbsp;&nbsp;&nbsp;The blue port supports 3.x but the others don't. <br><br>
 
-<b style="color: var(--tm-accent);">-</b> Avoid using Sandick drives. <br> &nbsp;&nbsp;&nbsp;We get a lot of reports of these having issues. Try another brand. <br><br>
+<b style="color: var(--tm-accent);">-</b> Avoid using Sandisk drives. <br> &nbsp;&nbsp;&nbsp;We get a lot of reports of these having issues. Try another brand. <br><br>
 
 <b style="color: var(--tm-accent);">-</b> You are using an Unpowered USB hub. <br> &nbsp;&nbsp;&nbsp;Make sure it's powered or plug the USB directly into the blue port. <br><br>
 

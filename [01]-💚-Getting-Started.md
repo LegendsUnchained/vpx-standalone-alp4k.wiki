@@ -425,7 +425,7 @@ Don't forget to safely remove your USB! <br>
 <br>
 
 
-## 1) You have to disable 'In-Table or In-Game' Attract Mode
+## <b style="color: var(--tm-accent);">1) You have to disable 'In-Table or In-Game' Attract Mode</b>
 
 In the 4KP/HDP settings, click `Attract Mode` and disable `Allows Attract Mode In-Table or In-Game`
 
@@ -450,7 +450,7 @@ In the 4KP/HDP settings, click `Attract Mode` and disable `Allows Attract Mode I
 <br>
 <br>
 
-## 2) The Table Manager has been updated
+## <b style="color: var(--tm-accent);">2) The Table Manager has been updated</b>
 
 Plug your USB into the blue port on your 4KP and launch the `Table Manager` app in the `External Applications` tab. <br>
 Your Table Manager should automatically update the first time you launch it!
@@ -566,7 +566,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 <br>
 
 
-## 3) Your USB drive passes Drive Checks
+## <b style="color: var(--tm-accent);">3) Your USB drive passes Drive Checks</b>
 
 The first thing the Table Manager will do is double-check your USB drive meets are minimum specs.
 

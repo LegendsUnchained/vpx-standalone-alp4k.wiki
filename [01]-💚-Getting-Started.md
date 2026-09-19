@@ -126,7 +126,8 @@ You can find below the official supported list:
 
 <br>
 
-<b style="color: var(--tm-accent);">No</b>, it does not <b>have</b> to be. <br><br> But we recommend sticking to the compatible list as all the tables will have been tested on those drives.
+<b style="color: var(--tm-accent);">No</b>, it does not <b>have</b> to be. <br><br> However, support from the LU team will be extremely limited. <br><br>
+Why? Simply put, each of the recommended drives listed have been vetted through rigorous testing over the past two years, and are proven to work on 99% of all tables released on the Wizard. 
 
 <br>
 <br>

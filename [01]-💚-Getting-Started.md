@@ -625,9 +625,39 @@ Make sure it's formatted as <b style="color: var(--tm-accent);">exFAT</b>. <br><
 Use a dedicated formatting program to do it, avoid using Windows Quick Format. <br><br>
 
 <br>
-<br>
 
 <img width="784" height="603" alt="2" src="https://github.com/user-attachments/assets/973dbdc5-ad37-4a44-bde1-443019ec9f20" />
+
+<br>
+<br>
+
+</details>
+
+<details>
+<summary>ℹ️ 'Checking USB drive' failed</summary>
+
+<br>
+
+If you 'Checking USB drive' error it can be one of two things: <br><br>
+
+<b style="color: var(--tm-accent);">-</b> USB Drive Speed. <br> &nbsp;&nbsp;&nbsp;This means your drive is reporting slow. The minimum write speeds are 15MB/s. Upgrade your drive using the recommendations at the top of this page. <br><br>
+
+<b style="color: var(--tm-accent);">-</b> USB Supported. <br> &nbsp;&nbsp;&nbsp;This means your drive is not one from our supported list. Please buy one from the list at the top of this page. <br><br>
+
+<br><br>
+
+<b style="color: var(--tm-accent);">This is just a warning, click 'Continue Anyway' to continue.</b> <br><br>
+
+<br>
+
+<img width="782" height="655" alt="3" src="https://github.com/user-attachments/assets/417b11a8-7e34-4000-99ca-001d3eadf0d6" />
+
+<br>
+<br>
+
+<img width="784" height="648" alt="4" src="https://github.com/user-attachments/assets/b2bd8b72-f8cb-43bb-b2c6-a8a24d4c4461" />
+
+
 
 <br>
 <br>

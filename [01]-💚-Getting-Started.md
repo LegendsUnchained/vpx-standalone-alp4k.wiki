@@ -12,6 +12,8 @@
 
 - [Step Three: Essential Checks](#essential-checks) <br>
 
+- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [You are on the latest Firmware](#you-are-on-the-latest-firmware) <br>
+
 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [You have to disable 'In-Table or In-Game' Attract Mode](#you-have-to-disable-in-table-or-in-game-attract-mode) <br>
 
 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [The Table Manager has been updated](#the-table-manager-has-been-updated) <br>
@@ -438,6 +440,15 @@ Don't forget to safely remove your USB! <br>
 
 <br>
 
+## <b style="color: var(--tm-accent);">You are on the latest Firmware</b>
+
+You <b style="color: var(--tm-accent);">MUST</b> be on the latest firmware to run the Table Manager and it's VPXS tables. <br><br>
+General Launcher v2.0 is required for any of this to work, so make sure you've updated to the latest.
+
+
+<br>
+<br>
+<br>
 
 ## <b style="color: var(--tm-accent);">You have to disable 'In-Table or In-Game' Attract Mode</b>
 

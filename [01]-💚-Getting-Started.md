@@ -505,9 +505,13 @@ Password: <b style="color: var(--tm-accent);">unchained</b>
 
 - Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br><br>
 
-- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
+- Make sure to carefully type the URL onto your PC/mobile browser, or use the QR code. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
 
 - If you wifi supports 2 ranges, if you are on 5ghz switch to 2.4 or vice versa. See if the other band works better. Its also worth disabling DFS if you're on the 5ghz band. <br><br>
+
+- If wifi really isn't working, try plugging your 4KP/HDP in using an Ethernet cable.  <br><br>
+
+- Try disabling your browser extensions before going to the URL, or try a different browser. <br><br>
 
 - Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br><br>
 

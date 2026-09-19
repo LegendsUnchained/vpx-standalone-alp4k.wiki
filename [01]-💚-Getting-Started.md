@@ -586,6 +586,8 @@ If you get the 'Checking USB link speed' failed error, that means our software o
 
 - You don't have the USB plugged into the blue port. The blue port supports 3.x but the others don't. <br>
 
+- Restart your 4KP/HDP with the USB plugged in. We have had one report that turning the machine off, waiting 30 seconds, then turning it back on helps. <br>
+
 <br><br>
 
 <img width="779" height="712" alt="1" src="https://github.com/user-attachments/assets/487190bb-9dca-4910-9cd2-71f2554a6fd9" />

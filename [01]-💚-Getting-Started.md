@@ -613,6 +613,27 @@ If you get the 'Checking USB link speed' failed error, that means our software o
 <br>
 
 </details>
+<details>
+<summary>ℹ️ 'Checking exFAT filesystem' failed</summary>
+
+<br>
+
+If you get the 'Checking exFAT filesystem' failed error, that means your USB is not formatted correctly <br><br>
+
+Make sure it's formatted as <b style="color: var(--tm-accent);">exFAT</b>. <br><br>
+
+Use a dedicated formatting program to do it, avoid using Windows Quick Format. <br><br>
+
+<br>
+
+<br><br>
+
+<img width="784" height="603" alt="2" src="https://github.com/user-attachments/assets/973dbdc5-ad37-4a44-bde1-443019ec9f20" />
+
+<br>
+<br>
+
+</details>
 
 <br>
 <br>

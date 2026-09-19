@@ -452,10 +452,10 @@ In the 4KP/HDP settings, click `Attract Mode` and disable `Allows Attract Mode I
 
 ## 2) The Table Manager has been updated
 
-Plug your USB into the blue port on your 4KP and launch the `Table Manager` app in the `External Applications` tab! <br>
+Plug your USB into the blue port on your 4KP and launch the `Table Manager` app in the `External Applications` tab. <br>
 Your Table Manager should automatically update the first time you launch it!
 
-If it doesn't, go to the Table Manager website and update each section! Full instructions below.
+If it doesn't, go to the Table Manager website and update each section. Full instructions below.
 
 <details>
 <summary>ℹ️ What is the username/password for TM?</summary>

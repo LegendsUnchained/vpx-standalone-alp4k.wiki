@@ -580,15 +580,15 @@ If you get the 'Checking USB link speed' failed error, that means our software o
 
 - Your USB isn't 3.x. <br> Use a new drive that is. <br><br>
 
+- You don't have the USB plugged into the blue port. <br> The blue port supports 3.x but the others don't. <br><br>
+
 - You are using an Unpowered USB hub. <br> Make sure it's powered or plug the USB directly into the blue port. <br><br>
 
 - You are using a SSD and the USB cable doesn't support 3.x. <br> Use a new cable that does support 3.x! <br><br>
 
-- You don't have the USB plugged into the blue port. <br> The blue port supports 3.x but the others don't. <br><br>
-
 - Make sure your drive was partitioned using a dedicated tool. <br> Not using windows 'Quick Format' program. <br><br>
 
-- Try having a single partition on your drive, rather then duel partition. <br> AtGames seems to have an issue with GPT partitioned drives. <br><br>
+- Try having a single partition on your drive, rather then dual partition. <br> AtGames seems to have an issue with GPT partitioned drives. <br><br>
 
 - Restart your 4KP/HDP with the USB plugged in. <br> We have had one report that turning the machine off, waiting 30 seconds, then turning it back on helps. 
 

@@ -12,7 +12,6 @@
 
 - [Step Three: Essential Checks](#essential-checks) <br>
 
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#tm-update-faqs) <br>
 
 [Jump to the bottom](#bottom)
 
@@ -575,7 +574,19 @@ The first thing the Table Manager will do is double-check your USB drive meets a
 
 <br>
 
-If you get the 'Checking USB link speed' failed error, that means our software only detects USB 2.x, not the minimum 3.x.
+If you get the 'Checking USB link speed' failed error, that means our software only detects USB 2.x, not the minimum 3.x. <br>
+
+Common issues include:
+
+- Your USB isn't 3.x. Use a new drive that is.
+
+- You are using an Unpowered USB hub. Make sure it's powered or plug the USB directly into the blue port.
+
+- You are using a SSD and the USB cable doesn't support 3.x. Use a new cable that does support 3.x!
+
+- You don't have the USB plugged into the blue port. The blue port supports 3.x but the others don't.
+
+<br><br>
 
 <img width="779" height="712" alt="1" src="https://github.com/user-attachments/assets/487190bb-9dca-4910-9cd2-71f2554a6fd9" />
 

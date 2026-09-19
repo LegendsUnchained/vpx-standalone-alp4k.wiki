@@ -424,46 +424,69 @@ Don't forget to safely remove your USB! <br>
 
 <br>
 
-> [!NOTE]
-> We have added automatic updates to the software so the below may happen automatically on first Table Manager load!
-> If not, continue with the below!
 
-<br>
+## 1) You have to disable 'In-Table or In-Game' Attract Mode
 
-Last of all, we need to update the Table Manager, and the rest of the required software, before we start adding tables!
-
-1. Plug your USB into the blue usb port on your 4KP
-2. Start the Table Manager app on your 4KP (`External Applications` > `Table Manager`)
-3. Open the website on your phone or PC
-4. Log in (details in FAQ)
-5. Go to the `Updates` tab
-6. Update each component 
-7. Close and reopen the Table Manager on your 4KP
-
-<br>
-
-After that you are all set up to start installing tables via the Table Manager Wizard! 🎉
-
-<br>
-<br>
-
-> [!NOTE]
-> The `Table Manager` will automatically close once it's been updated! <br>
-> Reopen the app on your 4KP/HDP as soon as you get the chance.
-
-
-<br>
-<br>
-<br>
-<br>
-
-
-<a id="tm-update-faqs"></a>
-
-<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
+In the 4KP/HDP settings, click `Attract Mode` and disable `Allows Attract Mode In-Table or In-Game`
 
 <details>
-<summary>ℹ️ Step by step instructions? (w/ images)</summary>
+<summary>ℹ️ Step by Step instructions? (w/ images)</summary>
+
+<br>
+
+In the 4KP/HDP settings, click `Attract Mode` and disable `Allows Attract Mode In-Table or In-Game`
+
+<br>
+
+<img width="723" height="1280" alt="image" src="https://github.com/user-attachments/assets/88cb2b79-fa01-4848-bf2d-bd912e4d5bea" />
+
+<br>
+<br>
+
+</details>
+
+
+<br>
+<br>
+<br>
+
+## 2) The Table Manager has been updated
+
+Plug your USB into the blue port on your 4KP and launch the `Table Manager` app in the `External Applications` tab! <br>
+Your Table Manager should automatically update the first time you launch it!
+
+If it doesn't, go to the Table Manager website and update each section! Full instructions below.
+
+<details>
+<summary>ℹ️ What is the username/password for TM?</summary>
+
+<br>
+
+Username: <b style="color: var(--tm-accent);">legends</b> <br>
+Password: <b style="color: var(--tm-accent);">unchained</b>
+
+<br>
+<br>
+
+</details>
+<details>
+<summary>ℹ️ I can't connect to the TM website?</summary>
+
+<br>
+
+<b style="color: var(--tm-accent);">Troubleshooting:</b> <br> <br>
+
+- Make sure the app is still running on your 4KP while you are trying to access the website. <br><br>
+
+- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br><br>
+
+- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
+
+- Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br><br>
+
+</details>
+<details>
+<summary>ℹ️ How to update the Table Manager yourself if it isn't automatic? (w/ images)</summary>
 
 <br>
 
@@ -537,50 +560,46 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 <br>
 
 </details>
+
+<br>
+<br>
+<br>
+
+
+## 3) Your USB drive passes Drive Checks
+
+The first thing the Table Manager will do is double-check your USB drive meets are minimum specs.
+
 <details>
-<summary>ℹ️ When I load a table / during TM install - the program crashes / goes to black?</summary>
+<summary>ℹ️ 'Checking USB link speed' failed</summary>
 
 <br>
 
-This is likely due to 'Allows Attract Mode in-table or in-game' being enabled on your 'Attract Mode' 4KP/HDP settings. <br>
-Make sure this is disabled. <br>
+If you get the 'Checking USB link speed' failed error, that means our software only detects USB 2.x, not the minimum 3.x.
 
-<img width="723" height="1280" alt="image" src="https://github.com/user-attachments/assets/88cb2b79-fa01-4848-bf2d-bd912e4d5bea" />
+<img width="779" height="712" alt="1" src="https://github.com/user-attachments/assets/487190bb-9dca-4910-9cd2-71f2554a6fd9" />
 
-<br>
-<br>
-<br>
-<br>
-
-</details>
-<details>
-<summary>ℹ️ What is the username/password for TM?</summary>
-
-<br>
-
-Username: <b style="color: var(--tm-accent);">legends</b> <br>
-Password: <b style="color: var(--tm-accent);">unchained</b>
 
 <br>
 <br>
 
 </details>
-<details>
-<summary>ℹ️ I can't connect to the TM website?</summary>
+
 
 <br>
+<br>
+<br>
 
-<b style="color: var(--tm-accent);">Troubleshooting:</b> <br> <br>
+<br>
+<br>
+<br>
+<br>
 
-- Make sure the app is still running on your 4KP while you are trying to access the website. <br><br>
 
-- Make sure your 4KP is on the same network as your PC/mobile. The website is being hosted directly on the 4KP so you have to be able to access your 4KP on the network. <br><br>
+<a id="tm-update-faqs"></a>
 
-- Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
+<img width="385" height="149" alt="faq" src="https://github.com/user-attachments/assets/4c70a7e3-7448-4b93-a20b-06ded15fb618" />
 
-- Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br><br>
-
-</details>
 
 
 <br>

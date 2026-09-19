@@ -89,6 +89,11 @@ You can find below the official supported list:
 
 > Note: Links to these products on Amazon are through affiliate links. 
 
+
+> [!WARNING]
+> We have many reports that <b>Sandisk</b> drives are very prone to failing. <br> 
+> Please avoid using one, and try to stick to the below!
+
 - [Kingston DataTraveler Max 256GB](https://amzn.to/42Ygu1k)
 
 - [Kingston DataTraveler Max 512GB](https://amzn.to/3ECtzFi)

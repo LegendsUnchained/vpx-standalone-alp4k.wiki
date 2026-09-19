@@ -92,11 +92,10 @@ Step one is very simple, buy a USB stick!
 > Please avoid using one, and try to stick to the below!
 
 <br>
-<br>
 
 You can find below the official supported list: 
 
-> Note: Links to these products on Amazon are through affiliate links. 
+> Note: These are affiliate links. 
 
 - [Kingston DataTraveler Max 256GB](https://amzn.to/42Ygu1k)
 
@@ -590,6 +589,8 @@ If you get the 'Checking USB link speed' failed error, that means our software o
 <b style="color: var(--tm-accent);">-</b> Your USB isn't 3.x. <br> &nbsp;&nbsp;&nbsp;Use a new drive that is. <br><br>
 
 <b style="color: var(--tm-accent);">-</b> You don't have the USB plugged into the blue port. <br> &nbsp;&nbsp;&nbsp;The blue port supports 3.x but the others don't. <br><br>
+
+<b style="color: var(--tm-accent);">-</b> Avoid using Sandick drives. <br> &nbsp;&nbsp;&nbsp;We get a lot of reports of these having issues. Try another brand. <br><br>
 
 <b style="color: var(--tm-accent);">-</b> You are using an Unpowered USB hub. <br> &nbsp;&nbsp;&nbsp;Make sure it's powered or plug the USB directly into the blue port. <br><br>
 

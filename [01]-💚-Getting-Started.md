@@ -528,7 +528,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b>
 <br>
 <br>
 
-<img alt="Table Manager" src="https://github.com/user-attachments/assets/c442f50c-9ed7-42fc-af16-7a06b0cbd846" />
+<img width="792" height="793" alt="TM" src="https://github.com/user-attachments/assets/753b15b1-34ee-4c87-9833-72f5dff362d5" />
 
 <br>
 <br>

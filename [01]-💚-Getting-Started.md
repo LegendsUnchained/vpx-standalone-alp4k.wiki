@@ -507,6 +507,8 @@ Password: <b style="color: var(--tm-accent);">unchained</b>
 
 - Make sure to carefully type the URL onto your PC/mobile browser. You need everything from `http://` to the `:9999`, you do not need `(WLAN)` in the URL.  <br><br>
 
+- If you wifi supports 2 ranges, if you are on 5ghz switch to 2.4 or vice versa. See if the other band works better. Its also worth disabling DFS if you're on the 5ghz band.
+
 - Verify you have completely disabled In-table Attract Mode on your 4KP. Go to Settings > Attract Mode and DISABLE the attract mode in-table option. <br><br>
 
 </details>

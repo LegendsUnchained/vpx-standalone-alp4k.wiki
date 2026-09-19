@@ -96,8 +96,6 @@ Step one is very simple, buy a USB stick!
 
 You can find below the official supported list: 
 
-<br>
-
 > Note: Links to these products on Amazon are through affiliate links. 
 
 - [Kingston DataTraveler Max 256GB](https://amzn.to/42Ygu1k)

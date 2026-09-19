@@ -442,7 +442,7 @@ Don't forget to safely remove your USB! <br>
 
 ## <b style="color: var(--tm-accent);">You are on the latest Firmware</b>
 
-You <b style="color: var(--tm-accent);">MUST</b> be on the latest firmware to run the Table Manager and it's VPXS tables. <br><br>
+You <b style="color: var(--tm-accent);">MUST</b> be on the latest AtGames firmware to run the Table Manager and it's VPXS tables. <br><br>
 General Launcher v2.0 is required for any of this to work, so make sure you've updated to the latest.
 
 

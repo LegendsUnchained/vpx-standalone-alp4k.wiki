@@ -606,7 +606,7 @@ The first thing the Table Manager will do is double-check your USB drive meets a
 
 <br>
 
-If you get the 'Checking USB link speed' failed error, that means our software only detects USB 2.x, not the minimum 3.x. <br><br>
+If you get the 'Checking USB link speed' failed error, and you see 'Slow USB drive detected' on your machine. <br> That means our software only detects USB 2.x, not the minimum 3.x. <br><br>
 
 <b style="color: var(--tm-accent);">Common issues include:</b> <br>
 

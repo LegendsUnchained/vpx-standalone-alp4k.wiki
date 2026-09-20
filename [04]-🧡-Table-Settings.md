@@ -309,24 +309,43 @@ First is the flag that says to override the brightness, the second is the bright
 The standard buttons used by the 4KP while in a VPXS table can be remapped, by adding the below lines to your tables `.ini` file.
 
 ALP 4KP button id's are as follows:
+
 - Left Flipper: 10
+
 - Left Nudge: 14
+
 - Right Flipper: 11
+
 - Right Nudge: 15
+
 - DPad Up: 6
+
 - DPad Down: 3
+
 - DPad Left: 8
+
 - DPad Right: 9
+
 - Front Nudge: 12
+
 - Start Button: 2
+
 - AtGames Button: 1
+
 - Rewind Button: 13
+
 - A: 
+
 - X: 12
+
 - B: 4
+
 - Y:
+
 - C: 15
+
 - Z: 11
+
 
 To remap an existing button, set the current mapping to 0 then assign the button elsewhere.
 

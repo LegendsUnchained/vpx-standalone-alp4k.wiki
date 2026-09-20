@@ -602,7 +602,7 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 The first thing the Table Manager will do is double-check your USB drive meets are minimum specs.
 
 <details>
-<summary>ℹ️ 'Checking USB link speed' failed</summary>
+<summary>ℹ️ 'Checking USB link speed' failed | Slow USB drive detected</summary>
 
 <br>
 
@@ -631,6 +631,10 @@ If you get the 'Checking USB link speed' failed error, that means our software o
 <br><br>
 
 <img width="779" height="712" alt="1" src="https://github.com/user-attachments/assets/487190bb-9dca-4910-9cd2-71f2554a6fd9" />
+
+<br><br>
+
+<img width="960" height="1280" alt="IMG_4474" src="https://github.com/user-attachments/assets/03beb2fa-57e9-4ba7-bd4c-29d48967878e" />
 
 
 <br>

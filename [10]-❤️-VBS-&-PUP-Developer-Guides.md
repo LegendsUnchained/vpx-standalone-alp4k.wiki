@@ -1,26 +1,4 @@
 <a id="top"></a>
-**Table of Contents**
-- [VB Script Developer Guide](#vb-script-developer-guide)  
-   - [Has someone already fixed this?](#has-someone-already-fixed-this)
-   - [Further Documentation](#further-documentation)
-   - [Basics](#basics)  
-      - [How to find error messages](#how-to-find-error-messages)
-      - [Line 1 Error Message](#line-1-error-message)
-      - [Variables declared after usage](#variables-declared-after-usage) 
-      - [WScript related errors](#wscript-related-errors)<br><br>
-- [Pup Pack Developer Guide](#pup-pack-developer-guide)
-   - [Overview](#overview)
-   - [Missing features and bugs](#missing-features-and-bugs)  
-      - [General](#general)  
-      - [Missing functions](#missing-functions)  
-      - [No transparent background](#no-transparent-background)  
-      - [Multiple sounds playing](#multiple-sounds-playing)  
-      - [Triggers on screens which are off](#triggers-on-screens-which-are-off)  
-      - [Conflict vbscript/screens file](#conflict-vbscript/screens-file)  
-      - [Triggers skip same priority](#triggers-skip-same-priority)  
-      - [Label font scaled wrong](#Label-font-scaled-wrong)  
-      - [Label animations](#label-animations)  
-      - [Screen z-order](#screen-z-order)  
 
 [Jump to the bottom](#bottom)
 

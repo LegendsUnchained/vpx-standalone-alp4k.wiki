@@ -1,14 +1,4 @@
 <a id="top"></a>
-**Table of Contents**
-- [Wizard Files (.yml)](#wizard-files-yml)  
-   - [YML Builder Website](#yml-builder-website)
-   - [All YML Fields - In Detail](#all-yml-fields---in-detail)
-   - [YML PR Issues](#yml-pr-issues) 
-      - [Line Length Issue](#line-length-issue)<br><br>
-- [Related Information](#related-information)
-   - [QuickHash (Checksums / Hash / MD5)](#quickhash-checksums--hash--md5)
-   - [Visual Pinball Spreadsheet (VPS)](#visual-pinball-spreadsheet-vps)
-   - [GitHub Releases](#github-releases)
 
 [Jump to the bottom](#bottom)
 

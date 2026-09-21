@@ -1,31 +1,4 @@
 <a id="top"></a>
-**Table of Contents**
-
-- [Add Table - Manual](#add-table---manual)
-
-   - [Page Inputs Guide](#page-inputs-guide)
-
-   - [General Loader Name](#1---general-loader-name) 
-
-   - [General Loader Table Name](#2---general-loader-table-name) 
-
-   - [General Loader Image](#3---general-loader-image) 
-
-   - [VPX File](#4---vpx-file) 
-
-   - [VBS File](#5---vbs-file)
-
-   - [Ini File](#6---ini-file)
-
-   - [DirectB2S File](#7---directb2s-file) 
-
-   - [ROM File](#8---rom-file) 
-
-   - [NVRAM File](#9---nvram-file)
-
-   - [Serum File](#10---serum-file)
-
-   - [Additional Files (Music / UltraDMD etc)](#additional-files-music--ultradmd-etc)
 
 [Jump to the bottom](#bottom)
 

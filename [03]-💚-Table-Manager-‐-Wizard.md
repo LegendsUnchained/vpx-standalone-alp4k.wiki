@@ -1,38 +1,4 @@
 <a id="top"></a>
-**Table of Contents**
-
-- [What is the TM (Table Manager) Wizard?](#what-is-the-tm-table-manager-wizard)<br>
-
-- [How do I get to the Wizard?](#how-do-i-get-to-the-wizard)<br>
-
-- [How do I select a table to install?](#how-do-i-select-a-table-to-install)<br>
-
-- [How do I install the table?](#how-do-i-install-the-table) <br>
-
-- [What tables should I install first?](#what-tables-should-i-install-first) <br><br>
-
-- [Common Questions:](#common-questions)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [What tables are in the Wizard?](#what-tables-are-in-the-wizard)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [What were the recently added / updated tables?](#what-were-the-recently-added--updated-tables)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Why aren't all the tables available in the Wizard?](#why-arent-all-the-tables-available-in-the-wizard)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [I have a suggestion / feature request for the Wizard](#i-have-a-suggestion--feature-request-for-the-wizard)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Can you still add tables manually?](#can-you-still-add-tables-manually)<br><br>
-
-- [Common Issues:](#common-issues)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Why doesn't this table appear in my Wizard Dropdown?](#why-doesnt-this-table-appear-in-my-wizard-dropdown)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [I already manually installed a table... can I just update it through the Wizard?](#i-already-manually-installed-a-table-can-i-just-update-it-through-the-wizard)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [I installed a table through the Wizard but it doesn't work / crashes?](#i-installed-a-table-through-the-wizard-but-it-doesnt-work--crashes)<br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [I updated the Table Manager... but do not see the new Wizard features?](#i-updated-the-table-manager-but-do-not-see-the-new-wizard-features)<br>
-
 
 [Jump to the bottom](#bottom)
 

@@ -1,21 +1,4 @@
 <a id="top"></a>
-**Table of Contents**
-- [Table FAQs:](#table-faqs)  
-   - [Table is REALLY dark](#table-is-really-dark)
-   - [Table has Missing Sounds / BASS Errors in vpinball.log](#table-has-missing-sounds--bass-errors-in-vpinballlog)
-   - [Table Won't Start - I Can Add Coins But No Lights](#table-wont-start---i-can-add-coins-but-no-lights)
-   - [Increase / Lower Volume](#increase--lower-volume)
-   - [Configure nudge buttons as magnasave](#configure-nudge-buttons-as-magnasave)  
-   - [Plunger is weak](#plunger-is-weak)  
-   - [How do I add altsound / altcolor?](#how-do-i-add-altsound--altcolor)  <br><br>
-- [Backglass FAQs:](#backglass-faqs)  
-   - [I want to display the backglass at the appropriate aspect ratio](#i-want-to-display-the-backglass-at-the-appropriate-aspect-ratio)  
-   - [Part of my backglass is missing](#part-of-my-backglass-is-missing)  <br><br>
-- [DMD FAQs:](#dmd-faqs)
-   - [The DMD lags or doesn't update sometimes or if the table has a PuP-Pack](#the-dmd-lags-or-doesnt-update-sometimes-or-if-the-table-has-a-pup-pack)
-   - [I want to hide the DMD as it is duplicated on the backglass](#i-want-to-hide-the-dmd-as-it-is-duplicated-on-the-backglass)
-   - [How to add a custom DMD image to an empty DMD](#how-to-add-a-custom-dmd-image-to-an-empty-dmd)
-   - [My DMD is cut off on the left side](#my-dmd-is-cut-off-on-the-left-side)
 
 [Jump to the bottom](#bottom)
 

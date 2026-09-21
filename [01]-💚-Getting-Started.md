@@ -1,26 +1,5 @@
 <a id="top"></a>
 
-**Table of Contents**  <br>
-
-- [Step One: Get your USB](#get-your-usb) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#usb-faqs) <br>
-
-- [Step Two: Table Manager Install](#table-manager-install) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#tm-install-faqs) <br>
-
-- [Step Three: Essential Checks](#essential-checks) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [You are on the latest Firmware](#you-are-on-the-latest-firmware) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [You have to disable 'In-Table or In-Game' Attract Mode](#you-have-to-disable-in-table-or-in-game-attract-mode) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [The Table Manager has been updated](#the-table-manager-has-been-updated) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Your USB drive passes Drive Checks](#your-usb-drive-passes-drive-checks) <br>
-
-
 [Jump to the bottom](#bottom)
 
 <br>

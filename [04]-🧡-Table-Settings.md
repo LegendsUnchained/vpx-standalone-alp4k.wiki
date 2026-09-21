@@ -56,7 +56,7 @@ If you press the return button <span style="
     padding: 5.6px;
     margin-left: 5px;
     margin-right: 5px;
-">&lt;&lt;</span> while you are in a table, a pause menu appears with various tabs to table settings
+">&lt;&lt;</span> while you are in a table, a pause menu appears with various tabs to table settings. Once you've edited a setting, scroll up to the save icon and press it to save.
 
 
 <img alt="drm_0_191-2026-09-18T10-37-17" src="https://github.com/user-attachments/assets/9fc82eb5-2789-42b2-9349-9735d732deba" />

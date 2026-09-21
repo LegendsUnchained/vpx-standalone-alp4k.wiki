@@ -91,6 +91,40 @@ If a `VPinballX.ini` file is also present, do not edit that file!
 <br>
 <br>
 
+
+![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
+
+# Set Global Settings? 
+
+You can set global settings via a `Default_VPinballX.ini` file in the root of your drive (`File Manager` home screen). <br> 
+
+In your `File Manager`, create new file and name it exactly `Default_VPinballX.ini`. <br>
+
+In there, you can add any settings you want to apply to all tables. 
+
+<br>
+
+> [!WARNING]  
+> Please keep this file as empty as possible. <br>
+> Only settings you genuinely need global (i.e. button mappings for broken buttons etc) <br>
+> Having too many items in here can break future VPXS bundle updates.
+
+<br><br>
+
+<img width="1760" height="1029" alt="Untitled" src="https://github.com/user-attachments/assets/29da4b3e-f1ea-4af4-b7b3-60a83a02c4eb" />
+
+<br><br>
+
+<img width="1760" height="1032" alt="Untitled2" src="https://github.com/user-attachments/assets/a51d92c5-0091-4a62-a0a0-6a818805cce4" />
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
 # Resolution settings

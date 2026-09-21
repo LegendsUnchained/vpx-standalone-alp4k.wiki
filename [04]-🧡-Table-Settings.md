@@ -94,7 +94,7 @@ If a `VPinballX.ini` file is also present, do not edit that file!
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/879cfd93-3517-490e-93e8-866a88404a13)
 
-# Set Global Settings? 
+# Set Global Settings
 
 You can set global settings via a `Default_VPinballX.ini` file in the root of your drive (`File Manager` home screen). <br> 
 

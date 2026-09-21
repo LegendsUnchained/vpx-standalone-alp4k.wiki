@@ -1,21 +1,4 @@
 <a id="top"></a>
-**Table of Contents** <br>
-
-- [What is VPX Standalone for 4KP?](#what-is-vpx-standalone-for-4kp)   <br>
-
-- [Do you support the HDP?](#do-you-support-the-hdp)   <br>
-
-- [How does it work?](#how-does-it-work)   <br>
-
-- [Can this replace my OTG PC / Buying Native 4KP Tables?](#can-this-replace-my-otg-pc--buying-native-4kp-tables)   <br>
-
-- [So what exactly are we building here?](#so-what-exactly-are-we-building-here)   <br>
-
-- [What security is in place to protect the VPX community?](#what-security-is-in-place-to-protect-the-vpx-community)   <br>
-
-- [Do I have to pay?](#do-i-have-to-pay)   <br>
-
-- [❤ Donate](#-donate)   <br>
 
 [Jump to the bottom](#bottom)
 

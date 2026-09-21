@@ -1,23 +1,5 @@
 <a id="top"></a>
 
-**Table of Contents** 
-
-- [Step One: Select a Table](#choose-your-table) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#select-faqs) <br>
-
-- [Step Two: Download Files](#download-the-files) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#download-faqs) <br>
-
-- [Step Three: Upload Files](#upload-the-files) <br>
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FAQs](#upload-faqs) <br>
-
-- [Step Four: Install](#install) <br>
-
-- [Step Five: Play!](#play) <br>
-
 [Jump to the bottom](#bottom)
 
 <br>

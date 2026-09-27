@@ -557,7 +557,8 @@ Password: <b style="color: var(--tm-accent);">unchained</b><br>
 
 <b style="color: var(--tm-accent);">Step Six)</b> Update each component. The `Table Manager`, the `Bundle`, and the `Launcher`<br>
 
-<img alt="system updates" src="https://raw.githubusercontent.com/wiki/LegendsUnchained/vpx-standalone-alp4k/images/table-manager/system-updates.png" />
+
+<img alt="system-updates" src="https://github.com/user-attachments/assets/41d85413-f94b-45ac-a9d1-6da5ae3fe44f" />
 
 
 <br>

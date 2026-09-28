@@ -97,6 +97,9 @@ Anything that the table needs goes in its `File Manager/external/vpx-{table}/` f
 
 So if a table asks for a `Music/{folder name}/` folder then you put it in the `vpx-{table}` folder like `/external/vpx-{table}/Music/{folder name}/`
 
+<br>
+<br>
+
 As an example, Blood Machines says the below in it's description:
 
 ```
@@ -128,6 +131,8 @@ Click on the `.vpx` file, and at the top right hit `VPX Tools` > `Extract VBS`. 
 
 Once the file has been extracted, you can open it and search for the section you want. 
 
+<br>
+<br>
 
 <b style="color: var(--tm-accent);">Example request from Total Nuclear Annihilation:</b>
 

@@ -1270,43 +1270,11 @@ You can commit them onto a branch, but just remember if you have multiple branch
 
 <br>
 
-Once committed, go back to your repo fork and on the right hand side click `Create a new Release` (or `+ (x) Releases` if you've previously made a release)
+Once committed, go back to your repo fork and start a release. 
 
-<img width="1058" alt="Screenshot 2025-03-19 175613" src="https://github.com/user-attachments/assets/01c31742-fa4f-4863-8b1e-6837143cfdb1" />
+To do so click `Actions` > `Create Fork Release` > `Run Workflow` > select your branch, and choose a release number if you want > `Run Workflow`
 
-<br>
-
-<img width="1056" alt="Screenshot 2025-03-19 175749" src="https://github.com/user-attachments/assets/f14bf165-5fc4-42a2-9220-12d5d5626a84" />
-
-<br>
-<br>
-
-Then click `Draft a new release`
-
-<img width="1060" alt="Screenshot 2025-03-19 175843" src="https://github.com/user-attachments/assets/31b3e5ee-2bcb-47b9-8d17-7067a3da5640" />
-
-<br>
-<br>
-
-On this page, we need to give the release a name. Click the `create tag` button, and in the text box enter a name. Something like `something-n`, so that you can increment the number each release. I called mine `wizard-testing-n`. 
-
-You can also select your branch here in the drop down beside the tag (in this example I use main).
-
-<img width="620" alt="Screenshot 2025-03-19 175902" src="https://github.com/user-attachments/assets/faaa96c0-a3e3-41f9-bff4-f4b8fee85f45" />
-
-<br>
-
-When ready, click the button underneath the text box.
-
-<img width="358" alt="Screenshot 2025-03-19 175920" src="https://github.com/user-attachments/assets/1eac6418-89c2-43b4-aeab-30389f1d6105" />
-
-
-<br>
-<br>
-
-Then hit the `Publish release` button to submit it!
-
-<img width="806" alt="Screenshot 2025-03-19 180914" src="https://github.com/user-attachments/assets/8af41fc2-f066-4ab4-8388-84b561baf1a5" />
+<img  alt="Untitled" src="https://github.com/user-attachments/assets/0935da0f-8ed0-4a8e-b153-b3068ebb9cf4" />
 
 
 <br>
@@ -1317,23 +1285,13 @@ Thats it!
 
 it will take a minute to build all the files it needs. You can see the progress in the `Actions` tab.
 
-To use the release, open the Table Manager, and the `external/lu-tablemanager/` folder, add a new file called `settings.json` and enter your repo info:
+To use the release, open the Table Manager > Settings > Accounts and link your GitHub. 
 
-```
-{
-  "configrepo": "n-i-x/vpx-standalone-alp4k"
-}
-```
+It will know you have a fork and let you choose your own repo from the dropdown list
 
-so for the cool kids, its:
 
-```
-{
-  "configrepo": "TheOminousOsie/vpx-standalone-alp4k"
-}
-```
+<img alt="Screenshot 2026-09-28 214222" src="https://github.com/user-attachments/assets/84deccb8-b131-45ac-bbab-6ab764347caa" />
 
-You can see that name in `Your Profile`, its the same name you sent to the Legends Unchained bot, and its the name in the repo fork url!
 
 <br>
 

@@ -85,6 +85,8 @@ Update `LUT = 4.000000` to change the default.
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
@@ -105,6 +107,8 @@ C:\Visual Pinball\Music\BLOOD MACHINES OST
 So for us, you'd put the MP3 files in: `File Manager/external/vpx-bloodmachines/Music/BLOOD MACHINES OST`
 
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -143,6 +147,8 @@ Then search for `Const bMusicOn = ` and change the value from `False` to `True`
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
@@ -174,6 +180,8 @@ Run through the below troubleshooting steps:
    Some tables NEED a `.nvram` file, and on first launch it creates one <br>
    Try booting the machine a second time now that the ROM has created the `.nvram` file.
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -260,6 +268,8 @@ As well as the below guides, there is also a list of guides on altering the volu
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
@@ -275,6 +285,8 @@ JoyRMagnaSave                   = 15
 ```
 [Example](https://github.com/LegendsUnchained/vpx-standalone-alp4k/blob/main/external/vpx-grandlizard/table.ini)
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -307,6 +319,8 @@ plungerIM.Strength = 75   ' <-- Change strength here!
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
@@ -321,6 +335,8 @@ In order to use an AltSound it needs to be enabled in the tablename.ini under th
 AltSound = 1
 ```
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -351,6 +367,8 @@ Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
@@ -362,6 +380,8 @@ Try turning on the b2s grill by adding the following to the ini:
 B2SHideGrill = 0
 ```
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -415,6 +435,8 @@ WindowRenderMode = 0
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
@@ -430,6 +452,8 @@ And add the line `.hidden = 1` to the list of settings for that tables initializ
 
 <img width="843" alt="Screenshot_2025-03-16_at_10 03 26_PM" src="https://github.com/user-attachments/assets/97efcf8f-46eb-404c-b663-7fd6d2dc6204" />
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -454,6 +478,8 @@ _Examples:_
 
 ![20250315_205202](https://github.com/user-attachments/assets/ef202cfa-a561-46f3-a400-292db7214389)
 
+<br>
+<br>
 <br>
 <br>
 <br>

@@ -471,6 +471,22 @@ If link reporting is available on your cabinet, use the <b style="color: var(--t
 
 </details>
 <details>
+<summary>ℹ️ The link doesn't work?</summary>
+
+<br>
+
+Sometimes there are multiple links available, if you will see a dropdown arrow. <br><br>
+If you are struggling to find or use the first link, click the dropdown and try the second link! <br><br>
+
+<img alt="image" src="https://github.com/user-attachments/assets/6c8cd7e3-f7e2-46b0-942a-60290ef3c699" />
+
+<br>
+<br>
+<br>
+<br>
+
+</details>
+<details>
 <summary>ℹ️ What do you do if the version is different on the link?</summary>
 
 <br>

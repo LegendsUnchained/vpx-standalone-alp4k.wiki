@@ -7,15 +7,15 @@
 ![bg](https://github.com/user-attachments/assets/472228ae-ab21-4f82-bdcc-a3c9ab88ffeb)
 
 
-# Table FAQs:
+# <b style="color: var(--tm-accent);">Table FAQs:</b>
 
 <br>
 
-## Table is REALLY dark
+## <b style="color: var(--tm-accent);">Table is REALLY dark</b>
 
 <br>
 
-**Day / Night | Emission Scale settings:**
+<b style="color: var(--tm-accent);">Day / Night | Emission Scale settings:</b>
 
 First thing to check is the Day/Night brightness, this can be changed via the `.ini` file:
 
@@ -32,7 +32,7 @@ or via the table itself. Start the table, click return `<<` button. Go down to `
 <br>
 <br>
 
-**LUTs**
+<b style="color: var(--tm-accent);">LUTs</b>
 
 LUTs are a feature on some tables that change the light profiles.
 
@@ -60,7 +60,7 @@ Typically, it will either be saved in the `.ini` file, or in the `.vbs` file as 
 <br>
 <br>
 
-**VBS example (Hook):**
+<b>VBS example (Hook):</b>
 ```
 119 | Dim LUTset, DisableLUTSelector, LutToggleSound
 120 | LUTset = 4
@@ -72,7 +72,7 @@ Update `LUTset = 4` to change the default.
 <br>
 <br>
 
-**INI example (GOT):**
+<b>INI example (GOT):</b>
 ```
 39 | [TableOption]
 .. | ...
@@ -89,7 +89,7 @@ Update `LUT = 4.000000` to change the default.
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 
-## Table is missing Music / Flex.DMD / Ultra.DMD / PUP - Where do I put it?
+## <b style="color: var(--tm-accent);">Table is missing Music / Flex.DMD / Ultra.DMD / PUP - Where do I put it?</b>
 
 Anything that the table needs goes in its `File Manager/external/vpx-{table}/` folder. 
 
@@ -113,7 +113,7 @@ So for us, you'd put the MP3 files in: `File Manager/external/vpx-bloodmachines/
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
 
-## Table says to 'Update Script' - How do I do that?
+## <b style="color: var(--tm-accent);">Table says to 'Update Script' - How do I do that?</b>
 
 
 Some tables require you to edit options / settings in the script. By 'script' they mean the `.vbs` script found inside every `.vpx` file. 
@@ -125,7 +125,7 @@ Click on the `.vpx` file, and at the top right hit `VPX Tools` > `Extract VBS`. 
 Once the file has been extracted, you can open it and search for the section you want. 
 
 
-**Example request from Total Nuclear Annihilation: **
+<b style="color: var(--tm-accent);">Example request from Total Nuclear Annihilation:</b>
 
 Description ask you to: 
 ```
@@ -146,26 +146,26 @@ Then search for `Const bMusicOn = ` and change the value from `False` to `True`
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## Table Won't Start - I Can Add Coins But No Lights
+## <b style="color: var(--tm-accent);">Table Won't Start - I Can Add Coins But No Lights</b>
 
 This is always a ROM issue. 
 
 Run through the below troubleshooting steps: 
 
-1) **You are missing a ROM** <br>
+1) <b style="color: var(--tm-accent);">You are missing a ROM</b> <br>
    Please re-install the table and make sure to include the ROM zip file <br>
    or add it manually into the `/external/vpx-{table}/pinmame/roms` folder
 
-2) **The ROM is incorrectly named** <br>
+2) <b style="color: var(--tm-accent);">The ROM is incorrectly named</b> <br>
    Sometimes we see ROM zip files called `romname (1).zip` etc. <br>
    It is very important that the rom name is correct.<br>
    You can manually update the ROM name in the `/external/vpx-{table}/pinmame/roms` folder
 
-3) **The ROM file has been unzipped** <br>
+3) <b style="color: var(--tm-accent);">The ROM file has been unzipped</b> <br>
    The ROM files must __never__ be unzipped. <br>
    Please reinstall with the correctly zipped ROM file.
 
-4) **The cGameName variable in the `.vbs` is wrong** <br>
+4) <b style="color: var(--tm-accent);">The cGameName variable in the `.vbs` is wrong</b> <br>
    If you are adding a table yourself, you might use the correct ROM but the table `.vbs` is using a ROM alias.<br>
    That means that the `cGameName` variable in the `.vbs` is the wrong name. <br>
    Updating it in the `.vbs` will correct it.
@@ -178,7 +178,7 @@ Run through the below troubleshooting steps:
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## Increase / Lower Volume
+## <b style="color: var(--tm-accent);">Increase / Lower Volume</b>
 
 To update the volume, you'll need a USB keyboard. 
 
@@ -193,7 +193,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Bally / Midway / Williams:**
+<b style="color: var(--tm-accent);">Bally / Midway / Williams:</b>
 
 1\. Press END key to open coin door.
 
@@ -207,7 +207,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 ***
 
 
-**Capcom:**
+<b style="color: var(--tm-accent);">Capcom:</b>
 
 1\. Press 7 to enter menu system.
 
@@ -221,7 +221,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Data East / Early Segas:**
+<b style="color: var(--tm-accent);">Data East / Early Segas:</b>
 
 1\. Press 7 to enter the audits and adjustments menu
 
@@ -237,7 +237,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Sega / Stern:**
+<b style="color: var(--tm-accent);">Sega / Stern:</b>
 
 1\. Using the 8 and 9 keys, adjust the volume. 
 
@@ -245,7 +245,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ***
 
-**Alvin G tables:**
+<b style="color: var(--tm-accent);">Alvin G tables:</b>
 
 1\. Using the 9 and 0 (zero) keys, adjust the volume. The 0 key lowers the volume, the 9 key raises the volume
 
@@ -260,7 +260,7 @@ As well as the below guides, there is also a list of guides on altering the volu
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## Configure nudge buttons as magnasave
+## <b style="color: var(--tm-accent);">Configure nudge buttons as magnasave</b>
 
 Rebind the left and right nudge buttons using the following configuration in the ini:
 ```
@@ -279,7 +279,7 @@ JoyRMagnaSave                   = 15
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## Plunger is weak
+## <b style="color: var(--tm-accent);">Plunger is weak</b>
 
 Adjust the strength of the plunger object in the script:
 ```
@@ -307,7 +307,7 @@ plungerIM.Strength = 75   ' <-- Change strength here!
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## How do I add altsound / altcolor?
+## <b style="color: var(--tm-accent);">How do I add altsound / altcolor?</b>
 
 Alts, sound and color, always go: vpx-tablename/pinmame/alt(color/sound)/romname
 
@@ -326,12 +326,12 @@ AltSound = 1
 
 ![bg](https://github.com/user-attachments/assets/472228ae-ab21-4f82-bdcc-a3c9ab88ffeb)
 
-# Backglass FAQs:
+# <b style="color: var(--tm-accent);">Backglass FAQs:</b>
 
 
 <br>
 
-## I want to display the backglass at the appropriate aspect ratio
+## <b style="color: var(--tm-accent);">I want to display the backglass at the appropriate aspect ratio</b>
 
 Add configuration to override the b2s size in the ini:
 ```
@@ -351,7 +351,7 @@ Open the b2s in an editing tool (e.g. [B2SBackglassDesigner](https://github.com/
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## Part of my backglass is missing
+## <b style="color: var(--tm-accent);">Part of my backglass is missing</b>
 
 Try turning on the b2s grill by adding the following to the ini:
 ```
@@ -366,7 +366,7 @@ B2SHideGrill = 0
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## FullDMD is not working
+## <b style="color: var(--tm-accent);">FullDMD is not working</b>
 
 Try adding the following to the ini:
 ```
@@ -392,7 +392,7 @@ The last 2 lines are 100% required
 
 ![bg](https://github.com/user-attachments/assets/472228ae-ab21-4f82-bdcc-a3c9ab88ffeb)
 
-# DMD FAQs:
+# <b style="color: var(--tm-accent);">DMD FAQs:</b>
 
 <br>
 
@@ -415,7 +415,7 @@ WindowRenderMode = 0
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## I want to hide the DMD as it is duplicated on the backglass
+## <b style="color: var(--tm-accent);">I want to hide the DMD as it is duplicated on the backglass</b>
 
 **Note: This will not work on every table. If it doesn't work then there's nothing you can do.**
 
@@ -434,7 +434,7 @@ And add the line `.hidden = 1` to the list of settings for that tables initializ
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
 
-## How to add a custom DMD image to an empty DMD
+## <b style="color: var(--tm-accent);">How to add a custom DMD image to an empty DMD</b>
 
 If your DMD is empty (i.e. the table uses backglass scoring) then you will see the default 'Legends Unchained' logo as the image.
 
@@ -458,7 +458,7 @@ _Examples:_
 
 ![441229566-3c2b6374-337f-445a-9352-0501e2880361](https://github.com/user-attachments/assets/3fd3e2db-a822-4238-a410-71dd26c1d8ac)
  
-## My DMD is cut off on the left side
+## <b style="color: var(--tm-accent);">My DMD is cut off on the left side</b>
 
 `DMDLeftOffset` and `DMDRightOffset` can be defined under `[Standalone]` with pixel values.
 

@@ -14,7 +14,7 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mox's Game Room Server](https://discord.com/invite/moxs) 
 
 - ℹ️ For more information on the project as a whole, check out this page: <br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VPXS 4KP Project](https://wiki.legendsunchained.com/00-vpxs-4kp-hdp-project/)
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VPXS 4KP/HDP Project](https://wiki.legendsunchained.com/00-vpxs-4kp-hdp-project/)
 
 <br>
 <br>

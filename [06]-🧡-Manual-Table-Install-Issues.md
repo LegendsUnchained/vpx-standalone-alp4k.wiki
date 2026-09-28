@@ -100,10 +100,12 @@ So if a table asks for a `Music/{folder name}/` folder then you put it in the `v
 <br>
 <br>
 
-As an example, Blood Machines says the below in it's description:
+<b style="color: var(--tm-accent);">Example in the Blood Machines description:</b>
 
 ```
-In order to fully enjoy the table and play it as it was designed to be played, you will need to purchase the awesome soundtrack by Carpenter Brut (about £5/$5/5e) and place the MP3s in your vpinball music directory:
+In order to fully enjoy the table and play it as it was designed to be played, 
+you will need to purchase the awesome soundtrack by Carpenter Brut (about £5/$5/5e) 
+and place the MP3s in your vpinball music directory:
 C:\Visual Pinball\Music\BLOOD MACHINES OST
 ```
 
@@ -138,7 +140,7 @@ Once the file has been extracted, you can open it and search for the section you
 
 Description ask you to: 
 ```
-folder, then you must find and set bMusicOn to true in the script like this:
+... then you must find and set bMusicOn to true in the script like this:
         Const bMusicOn = True
 ```
 

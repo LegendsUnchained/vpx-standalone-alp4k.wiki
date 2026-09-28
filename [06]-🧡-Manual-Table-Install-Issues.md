@@ -170,6 +170,9 @@ Run through the below troubleshooting steps:
    That means that the `cGameName` variable in the `.vbs` is the wrong name. <br>
    Updating it in the `.vbs` will correct it.
 
+5) <b style="color: var(--tm-accent);">You might need to start the table twice</b> <br>
+   Some tables NEED a `.nvram` file, and on first launch it creates one <br>
+   Try booting the machine a second time now that the ROM has created the `.nvram` file.
 
 <br>
 <br>

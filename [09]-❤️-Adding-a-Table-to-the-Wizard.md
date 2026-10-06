@@ -53,14 +53,11 @@ applyFixes:                  | [Array]
 backglassAuthorsOverride:    | [Array]
 backglassBundled:            | [Bool]
 backglassChecksum:           | [String]
-backglassImageOverride       | [String]
 backglassNotes:              | [String]
-backglassUrlOverride:        | [String]
 backglassVPSId:              | [String]
 coloredROMBundled:           | [Bool]
 coloredROMChecksum:          | [String]
 coloredROMNotes:             | [String]
-coloredROMUrlOverride:       | [String]
 coloredROMVersionOverride:   | [String]
 coloredROMVPSId:             | [String]
 enabled:                     | [Bool]
@@ -69,14 +66,12 @@ mainNotes:                   | [String]
 pupArchiveFormat:            | [String]
 pupArchiveRoot:              | [String]
 pupChecksum:                 | [String]
-pupFileUrl:                  | [String]
 pupNotes:                    | [String]
 pupRequired:                 | [Bool]
 pupVersion:                  | [String]
 romBundled:                  | [Bool]
 romChecksum:                 | [String]
 romNotes:                    | [String]
-romUrlOverride:              | [String]
 romVersionOverride:          | [String]
 romVPSId:                    | [String]
 tableNameOverride:           | [String]
@@ -196,32 +191,6 @@ Gotchas:
 - I know this sounds silly... but double check you've definitely selected the right file in QuickHash!
   Often the biggest mistake on these checksum fields were from getting a checksum of the wrong file :)
 ```    
-  
-```
-########################
-backglassImageOverride
-########################
-
-Type: 
-------------
-String
-
-Description: 
-------------
-This is a field used to fix broken images when using a 'backglass.png', 
-as we wont have a backglassVpsId to get the image from.
-
-Example:
-------------
-backglassImageOverride: "https://virtualpinballspreadsheet.github.io/vps-db/img/b31KZ92B_b2s_1661263797943.webp"
-
-Gotchas:
-------------
-- These image urls are the common ones to run into 'line-length' validation issues.
-  If you do, check the "Line Length Issue" section below.
-- Only needs to be used if your backglass image is broken or missing in the wizard.
-- The image URL *has* to be from VPS, using a VPU or google image url will not work due to CORS.
-```    
 
 ```
 ########################
@@ -256,31 +225,6 @@ Gotchas:
 - If 'backglassBundled' is true, then this field is mandatory. 
 ```    
   
-```
-########################
-backglassUrlOverride
-########################
-
-Type: 
-------------
-String
-
-Description: 
-------------
-This is a URL override for the backglass file. 
-If the b2s is in VPS there is no need for this field.
-Only use it when the b2s isn't on VPS yet, and make sure to request the b2s is added on the 'Visual Pinball Chat' discord, #vps channel
-
-Example:
-------------
-backglassUrlOverride: "https://vpuniverse.com/files/file/24657-pink-floyd-back-catalogue-backglass/"
-
-Gotchas:
-------------
-- These URL fields are the common ones to run into 'line-length' validation issues.
-  If you do, check the "Line Length Issue" section below.
-```  
-
 ```
 ########################
 backglassVPSId
@@ -390,32 +334,6 @@ Gotchas:
 
 ```
 ########################
-coloredROMUrlOverride
-########################
-
-Type: 
-------------
-String
-
-Description: 
-------------
-This is a URL override for the serum file. 
-If the c7z is in VPS there is no need for this field.
-Only use it when the c7z isn't on VPS yet, and make sure to request the c7z is added on the 'Visual Pinball Chat' discord, #vps channel
-
-Example:
-------------
-coloredROMUrlOverride: "https://vpuniverse.com/files/file/25567-truck-stop-bally-1988-dmd-65k-serum-v2-format/"
-
-Gotchas:
-------------
-- These URL fields are the common ones to run into 'line-length' validation issues.
-  If you do, check the "Line Length Issue" section below.
-- If you set this field, then 'coloredROMVersionOverride' becomes mandatory
-```  
-
-```
-########################
 coloredROMVersionOverride
 ########################
 
@@ -425,7 +343,6 @@ String
 
 Description: 
 ------------
-This is mandatory when 'coloredROMUrlOverride' is used. 
 It is how we know what the ROM should be called, so that we can 
 update the name if they upload it with and altered name like 'romname (1)' etc.
 So this needs to be the romname, with no file extension like '.zip'.
@@ -616,30 +533,6 @@ Gotchas:
 - Do the checksum on the unaltered zip/rar file you get from the puppack download
 ``` 
 
-```
-########################
-pupFileUrl
-########################
-
-Type: 
-------------
-String
-
-Description: 
-------------
-This is the download URL for the puppack zip/rar. 
-Currently this is the only way to link a puppack, as there is no pupFileVpsId field.
-
-Example:
-------------
-pupFileUrl: "https://mega.nz/file/yZAEAawT#XlXXV5F_vwgCNGuQNfGKgbWjPha5C8CJP48QpfVcMiY"
-
-Gotchas:
-------------
-- These URL fields are the common ones to run into 'line-length' validation issues.
-  If you do, check the "Line Length Issue" section below.
-- The download urls are usually in the .vpx table description, so you can use the direct link from there here.
-``` 
 
 ```
 ########################
@@ -804,32 +697,6 @@ Gotchas:
 
 ```
 ########################
-romUrlOverride
-########################
-
-Type: 
-------------
-String
-
-Description: 
-------------
-This is a URL override for the rom file. 
-If the rom is in VPS there is no need for this field.
-Only use it when the rom isn't on VPS yet, and make sure to request the rom is added on the 'Visual Pinball Chat' discord, #vps channel
-
-Example:
-------------
-romUrlOverride: "https://vpuniverse.com/files/file/25567-truck-stop-bally-1988-dmd-65k-serum-v2-format/"
-
-Gotchas:
-------------
-- These URL fields are the common ones to run into 'line-length' validation issues.
-  If you do, check the "Line Length Issue" section below.
-- If you set this field, then 'romVersionOverride' becomes mandatory
-```  
-
-```
-########################
 romVersionOverride
 ########################
 
@@ -839,7 +706,6 @@ String
 
 Description: 
 ------------
-This is mandatory when 'coloredROMUrlOverride' is used. 
 It is how we know what the ROM should be called, so that we can 
 update the name if they upload it with and altered name like 'romname (1)' etc.
 So this needs to be the romname, with no file extension like '.zip'.
@@ -1108,13 +974,13 @@ tableNotes: >-
 <br>
 <br>
 
-_**Using a comment to disable the check. Great for URLs**_
+_**Using a comment to disable the check. Great for long strings**_
 
 Adding this line above the line you want excluded from the check will stop it checking the length.
 
 ```
 # yamllint disable-line rule:line-length
-romUrlOverride: "https://super-long-url-here"
+romNotes: "long string here"
 ```
 
 
